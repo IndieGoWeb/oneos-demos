@@ -24,20 +24,19 @@
       <div class="brand">
         <span class="brand-mark" aria-hidden="true">1O</span>
         <span>OneOs</span>
-        <span class="brand-sub">by IndieGoWeb</span>
       </div>
       <div class="nav-actions">
-        <a class="nav-link" href="#demos" data-i18n="nav.demos">6 Ζωντανά Demos</a>
-        <div class="seg" role="group" aria-label="Γλώσσα" data-lang-group data-i18n-aria="nav.langAria">
-          <button type="button" data-lang-choice="el" aria-pressed="true" title="Ελληνικά">EL</button>
-          <button type="button" data-lang-choice="en" aria-pressed="false" title="English">EN</button>
-          <button type="button" data-lang-choice="de" aria-pressed="false" title="Deutsch">DE</button>
-        </div>
-        <div class="seg" role="group" aria-label="Θέμα" data-theme-group data-i18n-aria="nav.themeAria">
-          <button type="button" data-theme-choice="system" aria-pressed="false" data-i18n="theme.system">Σύστημα</button>
-          <button type="button" data-theme-choice="light" aria-pressed="false" data-i18n="theme.light">Φωτεινό</button>
-          <button type="button" data-theme-choice="dark" aria-pressed="false" data-i18n="theme.dark">Σκοτεινό</button>
-        </div>
+        <button type="button" class="nav-link" data-scroll-to="demos" data-i18n="nav.demos">6 Ζωντανά Demos</button>
+        <select class="nav-select" id="lang-select" aria-label="Γλώσσα" data-i18n-aria="nav.langAria">
+          <option value="el">EL · Ελληνικά</option>
+          <option value="en">EN · English</option>
+          <option value="de">DE · Deutsch</option>
+        </select>
+        <select class="nav-select" id="theme-select" aria-label="Θέμα" data-i18n-aria="nav.themeAria">
+          <option value="system" data-i18n="theme.system">Σύστημα</option>
+          <option value="light" data-i18n="theme.light">Φωτεινό</option>
+          <option value="dark" data-i18n="theme.dark">Σκοτεινό</option>
+        </select>
       </div>
     </header>
 
@@ -47,7 +46,7 @@
         <h1 data-i18n="hero.h1">Διοικήστε την Επιχείρησή σας από την Πρώτη Οθόνη</h1>
         <p><span data-i18n="hero.desc1">Το OneOs μετατρέπει τα διάσπαρτα υπολογιστικά φύλλα και τις καρτέλες SaaS σε έναν ήρεμο, ενιαίο χώρο εργασίας. Κάθε demo ανοίγει απευθείας σε μια εκτελεστική</span> <strong data-i18n="hero.descStrong">Επισκόπηση</strong> <span data-i18n="hero.desc2">— ζωντανά KPIs, ραβδογράμματα, δείκτες υγείας, χάρτες αποστολών και άμεσες καρτέλες εγγραφών — self-hosted στη δική σας υποδομή χωρίς δέσμευση.</span></p>
         <div class="cta-row">
-          <a class="cta" href="#demos" data-i18n="hero.cta">Εξερευνήστε τις 6 Ζωντανές Επισκοπήσεις ↓</a>
+          <button type="button" class="cta" data-scroll-to="demos" data-i18n="hero.cta">Εξερευνήστε τις 6 Ζωντανές Επισκοπήσεις ↓</button>
           <span class="cta-note" data-i18n="hero.ctaNote">3 Φωτεινά + 3 Σκοτεινά θέματα · Έτοιμο για EUR · 100% διαδραστικά δεδομένα δείγματος</span>
         </div>
       </div>
@@ -268,7 +267,7 @@
         <h2 data-i18n="promo.h2">Σχεδιασμένο για Πραγματικές Λειτουργίες — Προσαρμοσμένο στην Επιχείρησή σας</h2>
         <p data-i18n="promo.p">Κάθε χώρος εργασίας OneOs παραπάνω βασίζεται στον ίδιο καθαρό πυρήνα React + TypeScript. Η IndieGoWeb Ltd προσαρμόζει τις ενότητες, τα δικαιώματα και τις διασυνδέσεις backend στις ακριβείς ροές εργασίας σας — φιλοξενούμενο στον δικό σας διακομιστή.</p>
       </div>
-      <a class="cta" href="#demos" data-i18n="promo.cta">Δοκιμάστε Οποιοδήποτε Demo Παραπάνω ↑</a>
+      <button type="button" class="cta" data-scroll-to="demos" data-i18n="promo.cta">Δοκιμάστε Οποιοδήποτε Demo Παραπάνω ↑</button>
     </section>
 
     <footer class="footer">

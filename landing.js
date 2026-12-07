@@ -288,8 +288,8 @@
 
   const root = document.documentElement;
   const media = window.matchMedia('(prefers-color-scheme: light)');
-  const themeButtons = Array.from(document.querySelectorAll('[data-theme-choice]'));
-  const langButtons = Array.from(document.querySelectorAll('[data-lang-choice]'));
+  const themeSelect = document.getElementById('theme-select');
+  const langSelect = document.getElementById('lang-select');
 
   function readMode() {
     try {
@@ -307,9 +307,7 @@
 
   function applyTheme(mode) {
     root.dataset.theme = resolveTheme(mode);
-    for (const btn of themeButtons) {
-      btn.setAttribute('aria-pressed', btn.dataset.themeChoice === mode ? 'true' : 'false');
-    }
+    if (themeSelect) themeSelect.value = mode;
   }
 
   function readLang() {
@@ -344,15 +342,13 @@
         el.setAttribute('aria-label', dict[key]);
       }
     }
-    for (const btn of langButtons) {
-      btn.setAttribute('aria-pressed', btn.dataset.langChoice === targetLang ? 'true' : 'false');
-    }
+    if (langSelect) langSelect.value = targetLang;
   }
 
-  for (const btn of themeButtons) {
-    btn.addEventListener('click', () => {
-      const choice = btn.dataset.themeChoice;
-      if (!choice || !VALID_THEMES.has(choice)) return;
+  if (themeSelect) {
+    themeSelect.addEventListener('change', () => {
+      const choice = themeSelect.value;
+      if (!VALID_THEMES.has(choice)) return;
       try {
         localStorage.setItem(THEME_KEY, choice);
       } catch {}
@@ -360,14 +356,22 @@
     });
   }
 
-  for (const btn of langButtons) {
-    btn.addEventListener('click', () => {
-      const choice = btn.dataset.langChoice;
-      if (!choice || !VALID_LANGS.has(choice)) return;
+  if (langSelect) {
+    langSelect.addEventListener('change', () => {
+      const choice = langSelect.value;
+      if (!VALID_LANGS.has(choice)) return;
       try {
         localStorage.setItem(LANG_KEY, choice);
       } catch {}
       applyLanguage(choice);
+    });
+  }
+
+  for (const trigger of document.querySelectorAll('[data-scroll-to]')) {
+    trigger.addEventListener('click', () => {
+      const id = trigger.dataset.scrollTo;
+      const target = id ? document.getElementById(id) : null;
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   }
 
