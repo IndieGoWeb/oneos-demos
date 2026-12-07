@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="en">
+<html lang="el">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OneOs by IndieGoWeb — Live SMB Control Panel Demos</title>
-  <meta name="description" content="Explore 6 live, self-hosted OneOs operations control panels with executive Overview dashboards, stacked bar charts, health gauges, dispatch maps, and EUR workflows.">
+  <title>OneOs by IndieGoWeb — Ζωντανά Demos Πινάκων Ελέγχου ΜΜΕ</title>
+  <meta name="description" content="Εξερευνήστε 6 ζωντανά, self-hosted demos του OneOs με πίνακες Επισκόπησης, ραβδογράμματα, δείκτες υγείας, χάρτες αποστολών και ροές EUR.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><circle cx='4' cy='4' r='4' fill='%237c8cff'/></svg>">
   <link rel="stylesheet" href="./landing.css">
   <script>
     try {
       var t = localStorage.getItem('oneos-landing-theme');
-      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      if (t !== 'system' && t !== 'light' && t !== 'dark') t = 'system';
+      var resolved = t === 'system'
+        ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+        : t;
+      document.documentElement.dataset.theme = resolved;
     } catch (e) {}
   </script>
 </head>
@@ -23,65 +27,74 @@
         <span class="brand-sub">by IndieGoWeb</span>
       </div>
       <div class="nav-actions">
-        <a class="nav-link" href="#demos">6 Live Demos</a>
-        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">Light mode</button>
+        <a class="nav-link" href="#demos" data-i18n="nav.demos">6 Ζωντανά Demos</a>
+        <div class="seg" role="group" aria-label="Γλώσσα" data-lang-group data-i18n-aria="nav.langAria">
+          <button type="button" data-lang-choice="el" aria-pressed="true" title="Ελληνικά">EL</button>
+          <button type="button" data-lang-choice="en" aria-pressed="false" title="English">EN</button>
+          <button type="button" data-lang-choice="de" aria-pressed="false" title="Deutsch">DE</button>
+        </div>
+        <div class="seg" role="group" aria-label="Θέμα" data-theme-group data-i18n-aria="nav.themeAria">
+          <button type="button" data-theme-choice="system" aria-pressed="false" data-i18n="theme.system">Σύστημα</button>
+          <button type="button" data-theme-choice="light" aria-pressed="false" data-i18n="theme.light">Φωτεινό</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" data-i18n="theme.dark">Σκοτεινό</button>
+        </div>
       </div>
     </header>
 
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">IndieGoWeb Ltd · Self-Hosted Operations Control Panels</span>
-        <h1>Command Your Business from the Very First Screen</h1>
-        <p>OneOs turns scattered spreadsheets and SaaS tabs into one calm, single-URL workspace. Every demo opens directly onto an executive <strong>Overview</strong> — live KPIs, stacked bar charts, health gauges, dispatch maps, and instant record drawers — self-hosted on your own infrastructure with zero lock-in.</p>
+        <span class="eyebrow" data-i18n="hero.eyebrow">IndieGoWeb Ltd · Self-Hosted Πίνακες Ελέγχου Λειτουργιών</span>
+        <h1 data-i18n="hero.h1">Διοικήστε την Επιχείρησή σας από την Πρώτη Οθόνη</h1>
+        <p><span data-i18n="hero.desc1">Το OneOs μετατρέπει τα διάσπαρτα υπολογιστικά φύλλα και τις καρτέλες SaaS σε έναν ήρεμο, ενιαίο χώρο εργασίας. Κάθε demo ανοίγει απευθείας σε μια εκτελεστική</span> <strong data-i18n="hero.descStrong">Επισκόπηση</strong> <span data-i18n="hero.desc2">— ζωντανά KPIs, ραβδογράμματα, δείκτες υγείας, χάρτες αποστολών και άμεσες καρτέλες εγγραφών — self-hosted στη δική σας υποδομή χωρίς δέσμευση.</span></p>
         <div class="cta-row">
-          <a class="cta" href="#demos">Explore the 6 Live Overviews ↓</a>
-          <span class="cta-note">3 Light + 3 Dark themes · EUR-ready · 100% interactive sample data</span>
+          <a class="cta" href="#demos" data-i18n="hero.cta">Εξερευνήστε τις 6 Ζωντανές Επισκοπήσεις ↓</a>
+          <span class="cta-note" data-i18n="hero.ctaNote">3 Φωτεινά + 3 Σκοτεινά θέματα · Έτοιμο για EUR · 100% διαδραστικά δεδομένα δείγματος</span>
         </div>
       </div>
       <div class="hero-stats" aria-label="Platform highlights">
         <div class="stat">
           <b>6</b>
-          <span>Industry Workspaces</span>
+          <span data-i18n="hero.stat1">Κλαδικοί Χώροι Εργασίας</span>
         </div>
         <div class="stat">
           <b>1</b>
-          <span>Docker Container</span>
+          <span data-i18n="hero.stat2">Docker Container</span>
         </div>
         <div class="stat">
           <b>0</b>
-          <span>Per-Seat SaaS Fees</span>
+          <span data-i18n="hero.stat3">Χρεώσεις SaaS ανά Θέση</span>
         </div>
       </div>
     </section>
 
     <section class="values" aria-label="Key capabilities">
       <div class="value">
-        <b>Executive Overview First</b>
-        <span>Open straight to KPIs, stacked bars, and live health gauges.</span>
+        <b data-i18n="val.1.title">Εκτελεστική Επισκόπηση Πρώτα</b>
+        <span data-i18n="val.1.desc">Ανοίξτε απευθείας σε KPIs, ραβδογράμματα και ζωντανούς δείκτες υγείας.</span>
       </div>
       <div class="value">
-        <b>Self-Hosted Docker</b>
-        <span>Single-container deploy on your own VPS or office server.</span>
+        <b data-i18n="val.2.title">Self-Hosted Docker</b>
+        <span data-i18n="val.2.desc">Ανάπτυξη σε ένα container στον δικό σας VPS ή διακομιστή γραφείου.</span>
       </div>
       <div class="value">
-        <b>Always HTTPS</b>
-        <span>Automatic TLS certificates out of the box via Caddy.</span>
+        <b data-i18n="val.3.title">Πάντα HTTPS</b>
+        <span data-i18n="val.3.desc">Αυτόματα πιστοποιητικά TLS έτοιμα από την αρχή μέσω Caddy.</span>
       </div>
       <div class="value">
-        <b>Accounts &amp; Permissions</b>
-        <span>Built-in login with page- and action-level access ticks.</span>
+        <b data-i18n="val.4.title">Λογαριασμοί &amp; Δικαιώματα</b>
+        <span data-i18n="val.4.desc">Ενσωματωμένη σύνδεση με δικαιώματα πρόσβασης ανά σελίδα και ενέργεια.</span>
       </div>
       <div class="value">
-        <b>European SMB Ready</b>
-        <span>EUR (€) accounting, VAT/AFM workflows, and multi-channel ops.</span>
+        <b data-i18n="val.5.title">Έτοιμο για Ευρωπαϊκές ΜΜΕ</b>
+        <span data-i18n="val.5.desc">Λογιστική σε EUR (€), ροές VAT/AFM και πολυκαναλικές λειτουργίες.</span>
       </div>
     </section>
 
     <section id="demos">
       <div class="section-head">
         <div>
-          <h2>6 Industries, 6 Distinct Themes — Built Around the Overview</h2>
-          <p>Every preview below is a live capture of the app’s opening screen. Click any card to interact with real charts, filters, drawers, and drag-and-drop boards.</p>
+          <h2 data-i18n="demos.h2">6 Κλάδοι, 6 Ξεχωριστά Θέματα — Σχεδιασμένα γύρω από την Επισκόπηση</h2>
+          <p data-i18n="demos.sub">Κάθε προεπισκόπηση παρακάτω είναι μια ζωντανή λήψη της αρχικής οθόνης της εφαρμογής. Κάντε κλικ σε οποιαδήποτε κάρτα για να αλληλεπιδράσετε με πραγματικά γραφήματα, φίλτρα, καρτέλες και πίνακες drag-and-drop.</p>
         </div>
       </div>
 
@@ -91,7 +104,7 @@
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">clinic.oneos · Medora Clinic</span>
-              <span class="frame-pill">Overview</span>
+              <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
               <img src="./previews/clinic.png" alt="Medora Clinic — live Overview dashboard with monthly billing bars and clinic health gauges" width="1440" height="960" loading="eager">
@@ -99,17 +112,17 @@
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge">Healthcare</span>
-              <span class="swatch"><i style="background:#059669"></i>Light · Emerald</span>
+              <span class="badge" data-i18n="card.clinic.badge">Υγεία</span>
+              <span class="swatch"><i style="background:#059669"></i><span data-i18n="card.clinic.swatch">Φωτεινό · Σμαραγδί</span></span>
             </div>
             <h3>Medora Clinic</h3>
-            <p class="card-desc">Outpatient medical practice command center — spot today’s queue, 6-month collection bars, and clinic health gauges at a glance.</p>
+            <p class="card-desc" data-i18n="card.clinic.desc">Κέντρο ελέγχου εξωτερικού ιατρείου — δείτε τη σημερινή αναμονή, 6μηνες μπάρες χρεώσεων και δείκτες υγείας κλινικής με μια ματιά.</p>
             <ul>
-              <li><b>Overview first view:</b> Monthly billing bars, collection &amp; queue gauges, and live check-in actions</li>
-              <li><b>Appointments:</b> Status filters, clinician schedule, and consultation details</li>
-              <li><b>Patients &amp; Billing:</b> Searchable roster, clinical notes, and EUR receipts</li>
+              <li><b data-i18n="card.clinic.li1b">Πρώτη όψη Επισκόπησης:</b> <span data-i18n="card.clinic.li1t">Μηνιαίες μπάρες χρέωσης, δείκτες είσπραξης &amp; αναμονής και ζωντανές ενέργειες check-in</span></li>
+              <li><b data-i18n="card.clinic.li2b">Ραντεβού:</b> <span data-i18n="card.clinic.li2t">Φίλτρα κατάστασης, πρόγραμμα ιατρών και λεπτομέρειες επίσκεψης</span></li>
+              <li><b data-i18n="card.clinic.li3b">Ασθενείς &amp; Χρεώσεις:</b> <span data-i18n="card.clinic.li3t">Αναζητήσιμο μητρώο, κλινικές σημειώσεις και αποδείξεις σε EUR</span></li>
             </ul>
-            <a class="card-link" href="./clinic/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
+            <a class="card-link" href="./clinic/"><span data-i18n="card.cta">Εξερεύνηση Ζωντανής Επισκόπησης</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
@@ -118,7 +131,7 @@
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">hospitality.oneos · Aegean Stay Ops</span>
-              <span class="frame-pill">Overview</span>
+              <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
               <img src="./previews/hospitality.png" alt="Aegean Stay Ops — live Overview dashboard with channel revenue bars, donut mix, and readiness gauges" width="1440" height="960" loading="eager">
@@ -126,17 +139,17 @@
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge">Hospitality</span>
-              <span class="swatch"><i style="background:#2563eb"></i>Light · Aegean Blue</span>
+              <span class="badge" data-i18n="card.hospitality.badge">Φιλοξενία</span>
+              <span class="swatch"><i style="background:#2563eb"></i><span data-i18n="card.hospitality.swatch">Φωτεινό · Μπλε Αιγαίου</span></span>
             </div>
             <h3>Aegean Stay Ops</h3>
-            <p class="card-desc">Boutique villa &amp; apartment operations across Greek islands and Athens — monitor RevPAR, channel revenue, and room readiness in one view.</p>
+            <p class="card-desc" data-i18n="card.hospitality.desc">Λειτουργίες boutique βιλών &amp; διαμερισμάτων σε ελληνικά νησιά και Αθήνα — παρακολουθήστε RevPAR, έσοδα καναλιών και ετοιμότητα δωματίων σε μία όψη.</p>
             <ul>
-              <li><b>Overview first view:</b> Channel revenue bars, mix donut, occupancy &amp; rooms-ready gauges</li>
-              <li><b>Bookings:</b> Direct, Booking.com &amp; Airbnb reservations with guest drawers</li>
-              <li><b>Turnovers:</b> Drag-and-drop housekeeping &amp; maintenance board</li>
+              <li><b data-i18n="card.hospitality.li1b">Πρώτη όψη Επισκόπησης:</b> <span data-i18n="card.hospitality.li1t">Μπάρες εσόδων καναλιών, γράφημα μεριδίων, δείκτες πληρότητας &amp; έτοιμων δωματίων</span></li>
+              <li><b data-i18n="card.hospitality.li2b">Κρατήσεις:</b> <span data-i18n="card.hospitality.li2t">Κρατήσεις Direct, Booking.com &amp; Airbnb με καρτέλες επισκεπτών</span></li>
+              <li><b data-i18n="card.hospitality.li3b">Προετοιμασίες:</b> <span data-i18n="card.hospitality.li3t">Πίνακας καθαριότητας &amp; συντήρησης με drag-and-drop</span></li>
             </ul>
-            <a class="card-link" href="./hospitality/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
+            <a class="card-link" href="./hospitality/"><span data-i18n="card.cta">Εξερεύνηση Ζωντανής Επισκόπησης</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
@@ -145,7 +158,7 @@
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">real-estate.oneos · Meridian Estates</span>
-              <span class="frame-pill">Overview</span>
+              <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
               <img src="./previews/real-estate.png" alt="Meridian Estates — live Overview dashboard with inquiries-to-closings funnel bars, regional donut, and pipeline gauges" width="1440" height="960" loading="lazy">
@@ -153,17 +166,17 @@
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge">Real Estate</span>
-              <span class="swatch"><i style="background:#f59e0b"></i>Dark · Amber Gold</span>
+              <span class="badge" data-i18n="card.realEstate.badge">Ακίνητα</span>
+              <span class="swatch"><i style="background:#f59e0b"></i><span data-i18n="card.realEstate.swatch">Σκοτεινό · Κεχριμπαρί Χρυσό</span></span>
             </div>
             <h3>Meridian Estates</h3>
-            <p class="card-desc">Prime residential &amp; commercial brokerage across Greece and EU partners — track €10.79M pipeline, regional split, and deal velocity immediately.</p>
+            <p class="card-desc" data-i18n="card.realEstate.desc">Μεσιτικό γραφείο οικιστικών &amp; επαγγελματικών ακινήτων σε Ελλάδα και ΕΕ — παρακολουθήστε χαρτοφυλάκιο €10,79M, γεωγραφική κατανομή και ταχύτητα συμφωνιών.</p>
             <ul>
-              <li><b>Overview first view:</b> Inquiries-to-closings bars, portfolio donut &amp; pipeline health gauges</li>
-              <li><b>Listings:</b> Interactive OpenStreetMap portfolio &amp; property drawers</li>
-              <li><b>Buyers &amp; Viewings:</b> Stage progression &amp; scheduled viewings</li>
+              <li><b data-i18n="card.realEstate.li1b">Πρώτη όψη Επισκόπησης:</b> <span data-i18n="card.realEstate.li1t">Μπάρες χωνιού αιτημάτων-κλεισιμάτων, δακτύλιος χαρτοφυλακίου &amp; δείκτες pipeline</span></li>
+              <li><b data-i18n="card.realEstate.li2b">Αγγελίες:</b> <span data-i18n="card.realEstate.li2t">Διαδραστικός χάρτης OpenStreetMap χαρτοφυλακίου &amp; καρτέλες ακινήτων</span></li>
+              <li><b data-i18n="card.realEstate.li3b">Αγοραστές &amp; Υποδείξεις:</b> <span data-i18n="card.realEstate.li3t">Εξέλιξη σταδίων &amp; προγραμματισμένες υποδείξεις</span></li>
             </ul>
-            <a class="card-link" href="./real-estate/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
+            <a class="card-link" href="./real-estate/"><span data-i18n="card.cta">Εξερεύνηση Ζωντανής Επισκόπησης</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
@@ -172,7 +185,7 @@
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">accounting.oneos · Krono Advisory</span>
-              <span class="frame-pill">Overview</span>
+              <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
               <img src="./previews/accounting.png" alt="Krono Advisory — live Overview dashboard with monthly retainer bars and compliance readiness gauges" width="1440" height="960" loading="lazy">
@@ -180,17 +193,17 @@
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge">Accounting</span>
-              <span class="swatch"><i style="background:#7c3aed"></i>Light · Royal Violet</span>
+              <span class="badge" data-i18n="card.accounting.badge">Λογιστική</span>
+              <span class="swatch"><i style="background:#7c3aed"></i><span data-i18n="card.accounting.swatch">Φωτεινό · Βασιλικό Βιολετί</span></span>
             </div>
             <h3>Krono Advisory</h3>
-            <p class="card-desc">Statutory tax deadlines, client document readiness, and monthly retainers — see compliance health and retainer cashflow before the first click.</p>
+            <p class="card-desc" data-i18n="card.accounting.desc">Φορολογικές προθεσμίες, ετοιμότητα εγγράφων πελατών και μηνιαίες συνδρομές — δείτε την υγεία συμμόρφωσης και τις ροές συνδρομών πριν το πρώτο κλικ.</p>
             <ul>
-              <li><b>Overview first view:</b> 6-month retainer bars, filing &amp; docs-ready gauges, and deadline table</li>
-              <li><b>Clients:</b> Legal regimes (IKE, SA, OE), AFM/VAT &amp; doc-status filters</li>
-              <li><b>Retainers:</b> Recurring EUR billing &amp; invoice line items</li>
+              <li><b data-i18n="card.accounting.li1b">Πρώτη όψη Επισκόπησης:</b> <span data-i18n="card.accounting.li1t">6μηνες μπάρες συνδρομών, δείκτες υποβολών &amp; ετοιμότητας εγγράφων και πίνακας προθεσμιών</span></li>
+              <li><b data-i18n="card.accounting.li2b">Πελάτες:</b> <span data-i18n="card.accounting.li2t">Νομικές μορφές (ΙΚΕ, ΑΕ, ΟΕ), φίλτρα VAT/AFM &amp; κατάστασης εγγράφων</span></li>
+              <li><b data-i18n="card.accounting.li3b">Συνδρομές:</b> <span data-i18n="card.accounting.li3t">Επαναλαμβανόμενη τιμολόγηση EUR &amp; αναλυτικές γραμμές τιμολογίων</span></li>
             </ul>
-            <a class="card-link" href="./accounting/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
+            <a class="card-link" href="./accounting/"><span data-i18n="card.cta">Εξερεύνηση Ζωντανής Επισκόπησης</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
@@ -199,7 +212,7 @@
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">field-ops.oneos · Helios Field Ops</span>
-              <span class="frame-pill">Overview</span>
+              <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
               <img src="./previews/field-ops.png" alt="Helios Field Ops — live Overview dashboard with monthly SLA bars, dispatch gauges, and live site map" width="1440" height="960" loading="lazy">
@@ -207,17 +220,17 @@
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge">Field Service</span>
-              <span class="swatch"><i style="background:#06b6d4"></i>Dark · Electric Cyan</span>
+              <span class="badge" data-i18n="card.fieldOps.badge">Τεχνικά Συνεργεία</span>
+              <span class="swatch"><i style="background:#06b6d4"></i><span data-i18n="card.fieldOps.swatch">Σκοτεινό · Ηλεκτρικό Κυανό</span></span>
             </div>
             <h3>Helios Field Ops</h3>
-            <p class="card-desc">Technical dispatch, live site map, and SLA contracts — pair monthly SLA performance bars and gauges right above your active crew map.</p>
+            <p class="card-desc" data-i18n="card.fieldOps.desc">Τεχνικές αποστολές, ζωντανός χάρτης εγκαταστάσεων και συμβάσεις SLA — συνδυάστε μηνιαίες μπάρες απόδοσης SLA και δείκτες ακριβώς πάνω από τον χάρτη συνεργείων.</p>
             <ul>
-              <li><b>Overview first view:</b> SLA completion bars, dispatch gauges, live site map &amp; urgent queue</li>
-              <li><b>Work Orders:</b> Crew assignments &amp; one-click on-site status updates</li>
-              <li><b>Contracts:</b> Maintenance SLAs, site counts &amp; renewal tracking</li>
+              <li><b data-i18n="card.fieldOps.li1b">Πρώτη όψη Επισκόπησης:</b> <span data-i18n="card.fieldOps.li1t">Μπάρες ολοκλήρωσης SLA, δείκτες αποστολών, ζωντανός χάρτης &amp; επείγουσα ουρά</span></li>
+              <li><b data-i18n="card.fieldOps.li2b">Εντολές Εργασίας:</b> <span data-i18n="card.fieldOps.li2t">Αναθέσεις συνεργείων &amp; ενημερώσεις κατάστασης πεδίου με ένα κλικ</span></li>
+              <li><b data-i18n="card.fieldOps.li3b">Συμβάσεις:</b> <span data-i18n="card.fieldOps.li3t">SLA συντήρησης, πλήθος εγκαταστάσεων &amp; παρακολούθηση ανανεώσεων</span></li>
             </ul>
-            <a class="card-link" href="./field-ops/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
+            <a class="card-link" href="./field-ops/"><span data-i18n="card.cta">Εξερεύνηση Ζωντανής Επισκόπησης</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
@@ -226,7 +239,7 @@
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">commerce.oneos · Veloce Commerce</span>
-              <span class="frame-pill">Overview</span>
+              <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
               <img src="./previews/commerce.png" alt="Veloce Commerce — live Overview dashboard with 30-day revenue curve, fulfilment gauges, and channel order bars" width="1440" height="960" loading="lazy">
@@ -234,17 +247,17 @@
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge">E-Commerce</span>
-              <span class="swatch"><i style="background:#ec4899"></i>Dark · Vivid Rose</span>
+              <span class="badge" data-i18n="card.commerce.badge">Ηλεκτρονικό Εμπόριο</span>
+              <span class="swatch"><i style="background:#ec4899"></i><span data-i18n="card.commerce.swatch">Σκοτεινό · Ζωηρό Ροζ</span></span>
             </div>
             <h3>Veloce Commerce</h3>
-            <p class="card-desc">Multi-channel order fulfilment, courier dispatch, and SKU inventory — command 30-day revenue, channel bars, and stock health from one screen.</p>
+            <p class="card-desc" data-i18n="card.commerce.desc">Πολυκαναλική διεκπεραίωση παραγγελιών, αποστολές courier και απόθεμα SKU — ελέγξτε έσοδα 30 ημερών, μπάρες καναλιών και υγεία αποθέματος από μία οθόνη.</p>
             <ul>
-              <li><b>Overview first view:</b> 30-day revenue curve, SLA &amp; stock gauges, channel order bars &amp; alerts</li>
-              <li><b>Orders:</b> Shopify, WooCommerce &amp; B2B order drawers with courier status</li>
-              <li><b>Inventory:</b> Reorder points, supplier lead times &amp; one-click restock POs</li>
+              <li><b data-i18n="card.commerce.li1b">Πρώτη όψη Επισκόπησης:</b> <span data-i18n="card.commerce.li1t">Καμπύλη εσόδων 30 ημερών, δείκτες SLA &amp; αποθέματος, μπάρες παραγγελιών &amp; ειδοποιήσεις</span></li>
+              <li><b data-i18n="card.commerce.li2b">Παραγγελίες:</b> <span data-i18n="card.commerce.li2t">Καρτέλες παραγγελιών Shopify, WooCommerce &amp; B2B με κατάσταση courier</span></li>
+              <li><b data-i18n="card.commerce.li3b">Απόθεμα:</b> <span data-i18n="card.commerce.li3t">Όρια αναπαραγγελίας, χρόνοι προμηθευτών &amp; εντολές αναπλήρωσης με ένα κλικ</span></li>
             </ul>
-            <a class="card-link" href="./commerce/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
+            <a class="card-link" href="./commerce/"><span data-i18n="card.cta">Εξερεύνηση Ζωντανής Επισκόπησης</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
       </div>
@@ -252,34 +265,18 @@
 
     <section class="promo-band" aria-label="Custom deployment">
       <div>
-        <h2>Built for Real Operations — Tailored to Your Business</h2>
-        <p>Every OneOs workspace above runs on the same clean React + TypeScript core. IndieGoWeb Ltd adapts the modules, permissions, and backend integrations to match your exact workflows — hosted on your own server.</p>
+        <h2 data-i18n="promo.h2">Σχεδιασμένο για Πραγματικές Λειτουργίες — Προσαρμοσμένο στην Επιχείρησή σας</h2>
+        <p data-i18n="promo.p">Κάθε χώρος εργασίας OneOs παραπάνω βασίζεται στον ίδιο καθαρό πυρήνα React + TypeScript. Η IndieGoWeb Ltd προσαρμόζει τις ενότητες, τα δικαιώματα και τις διασυνδέσεις backend στις ακριβείς ροές εργασίας σας — φιλοξενούμενο στον δικό σας διακομιστή.</p>
       </div>
-      <a class="cta" href="#demos">Try Any Demo Above ↑</a>
+      <a class="cta" href="#demos" data-i18n="promo.cta">Δοκιμάστε Οποιοδήποτε Demo Παραπάνω ↑</a>
     </section>
 
     <footer class="footer">
-      <span>© IndieGoWeb Ltd · OneOs</span>
-      <span>Interactive static showcases with sample EUR data — no backend or real customer records.</span>
+      <span data-i18n="footer.copy">© IndieGoWeb Ltd · OneOs</span>
+      <span data-i18n="footer.disclaimer">Διαδραστικές στατικές παρουσιάσεις με δεδομένα δείγματος EUR — χωρίς backend ή πραγματικά στοιχεία πελατών.</span>
     </footer>
   </div>
 
-  <script>
-    (function () {
-      var btn = document.getElementById('theme-toggle');
-      var root = document.documentElement;
-      function sync() {
-        var light = root.dataset.theme === 'light';
-        btn.textContent = light ? 'Dark mode' : 'Light mode';
-      }
-      btn.addEventListener('click', function () {
-        var next = root.dataset.theme === 'light' ? 'dark' : 'light';
-        root.dataset.theme = next;
-        try { localStorage.setItem('oneos-landing-theme', next); } catch (e) {}
-        sync();
-      });
-      sync();
-    })();
-  </script>
+  <script src="./landing.js" defer></script>
 </body>
 </html>
