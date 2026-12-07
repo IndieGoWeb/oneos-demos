@@ -1,0 +1,12 @@
+{
+  "name": "Krono Advisory",
+  "label": "Live demo",
+  "theme": "light",
+  "accent": "#3b82f6",
+  "nav": [
+    ["Practice", ["deadlines", "clients", "retainers"]],
+    ["System", ["prefs"]]
+  ],
+  "labels": {},
+  "modules": {}
+}

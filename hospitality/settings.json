@@ -1,0 +1,12 @@
+{
+  "name": "Aegean Stay Ops",
+  "label": "Live demo",
+  "theme": "light",
+  "accent": "#0ea5e9",
+  "nav": [
+    ["Operations", ["overview", "bookings", "turnovers"]],
+    ["System", ["prefs"]]
+  ],
+  "labels": {},
+  "modules": {}
+}

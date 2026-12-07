@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting…</title>
+  <script>
+    (function () {
+      var slugs = ['clinic', 'hospitality', 'real-estate', 'accounting', 'field-ops', 'commerce'];
+      var prefix = '/oneos-demos/';
+      var p = location.pathname;
+      if (p.indexOf(prefix) === 0) {
+        var rest = p.slice(prefix.length);
+        var slash = rest.indexOf('/');
+        var slug = slash === -1 ? rest : rest.slice(0, slash);
+        if (slugs.indexOf(slug) !== -1) {
+          var sub = slash === -1 ? '/' : rest.slice(slash) || '/';
+          var q = location.search ? location.search.slice(1) : '';
+          var params = new URLSearchParams(q);
+          params.set('__p', sub);
+          location.replace(prefix + slug + '/?' + params.toString() + location.hash);
+          return;
+        }
+      }
+      location.replace(prefix);
+    })();
+  </script>
+</head>
+<body></body>
+</html>

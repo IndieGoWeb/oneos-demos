@@ -1,0 +1,12 @@
+{
+  "name": "Helios Field Ops",
+  "label": "Live demo",
+  "theme": "dark",
+  "accent": "#06b6d4",
+  "nav": [
+    ["Field Ops", ["dispatch", "orders", "contracts"]],
+    ["System", ["prefs"]]
+  ],
+  "labels": {},
+  "modules": {}
+}

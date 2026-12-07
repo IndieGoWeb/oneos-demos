@@ -1,0 +1,12 @@
+{
+  "name": "Meridian Estates",
+  "label": "Live demo",
+  "theme": "dark",
+  "accent": "#6366f1",
+  "nav": [
+    ["Portfolio", ["overview", "listings", "buyers"]],
+    ["System", ["prefs"]]
+  ],
+  "labels": {},
+  "modules": {}
+}

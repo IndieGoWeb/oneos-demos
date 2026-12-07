@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><circle cx='4' cy='4' r='4' fill='%230b6e8a'/></svg>">
+  <title>OneOs</title>
+  <!-- Theme and accent before the first paint, so light users see no dark flash. src/prefs.ts owns these settings. -->
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('oneos-prefs') || '{}') || {};
+      var install = JSON.parse(localStorage.getItem('oneos-accent') || '{}') || {};
+      var theme = install.theme || saved.theme;
+      var light = theme === 'light' || (theme === 'system' && matchMedia('(prefers-color-scheme: light)').matches);
+      document.documentElement.dataset.theme = light ? 'light' : 'dark';
+      var accent = install.accent || saved.accent;
+      if (/^#[0-9a-f]{6}$/i.test(accent)) document.documentElement.style.setProperty('--accent', accent);
+    } catch (e) { /* storage blocked: the app sets the theme when it starts */ }
+  </script>
+  <script type="module" crossorigin src="/oneos-demos/hospitality/assets/index-BY2qyDrx.js"></script>
+  <link rel="stylesheet" crossorigin href="/oneos-demos/hospitality/assets/index-CgTb0sL7.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

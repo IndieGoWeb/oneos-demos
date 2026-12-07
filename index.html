@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OneOs by IndieGoWeb — Live SMB Control Panel Demos</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><circle cx='4' cy='4' r='4' fill='%237c8cff'/></svg>">
+  <link rel="stylesheet" href="./landing.css">
+  <script>
+    try {
+      var t = localStorage.getItem('oneos-landing-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">1O</span>
+        <span>OneOs</span>
+        <span class="brand-sub">by IndieGoWeb</span>
+      </div>
+      <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">Light / Dark</button>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">IndieGoWeb Ltd · Self-Hosted Business Control Panels</span>
+      <h1>Private, Self-Hosted Operations Control Panels for SMBs</h1>
+      <p>OneOs gives small and mid-sized businesses a fast, calm, single-URL workspace for daily operations, schedules, billing, and field dispatch — deployed on your own infrastructure with zero third-party SaaS lock-in.</p>
+      <div class="cta-row">
+        <a class="cta" href="#demos">Explore Live Demos ↓</a>
+        <span class="cta-note">6 interactive industries · EUR-ready · 100% client-side sample data</span>
+      </div>
+    </section>
+
+    <section class="values" aria-label="Key capabilities">
+      <div class="value">
+        <b>Self-Hosted Docker</b>
+        <span>Single-container deploy on your own VPS or office server.</span>
+      </div>
+      <div class="value">
+        <b>Always HTTPS</b>
+        <span>Automatic TLS certificates out of the box via Caddy.</span>
+      </div>
+      <div class="value">
+        <b>Accounts &amp; Permissions</b>
+        <span>Built-in login with page- and action-level access ticks.</span>
+      </div>
+      <div class="value">
+        <b>Modular &amp; Fast</b>
+        <span>Clean React + TypeScript modules with instant keyboard search.</span>
+      </div>
+      <div class="value">
+        <b>European SMB Ready</b>
+        <span>EUR (€) accounting, VAT/AFM workflows, and multi-channel ops.</span>
+      </div>
+    </section>
+
+    <section id="demos">
+      <div class="section-head">
+        <h2>Interactive Industry Showcases</h2>
+        <p>Click any panel to explore live tables, charts, drawers, and maps.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Healthcare</span>
+            <span class="swatch"><i style="background:#14b8a6"></i>Light · Teal</span>
+          </div>
+          <h3>Medora Clinic</h3>
+          <p class="card-desc">Outpatient medical practice queue, clinician schedule, and patient billing.</p>
+          <ul>
+            <li><b>Today:</b> Live queue, check-in actions &amp; patient drawer</li>
+            <li><b>Appointments:</b> Status filters &amp; consultation details</li>
+            <li><b>Patients &amp; Billing:</b> Searchable roster &amp; EUR receipts</li>
+          </ul>
+          <a class="card-link" href="./clinic/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Hospitality</span>
+            <span class="swatch"><i style="background:#0ea5e9"></i>Light · Sky</span>
+          </div>
+          <h3>Aegean Stay Ops</h3>
+          <p class="card-desc">Boutique villa &amp; apartment operations across Greek islands and Athens.</p>
+          <ul>
+            <li><b>Overview:</b> Occupancy, RevPAR &amp; channel revenue mix</li>
+            <li><b>Bookings:</b> Direct, Booking.com &amp; Airbnb reservations</li>
+            <li><b>Turnovers:</b> Drag-and-drop housekeeping &amp; maintenance board</li>
+          </ul>
+          <a class="card-link" href="./hospitality/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Real Estate</span>
+            <span class="swatch"><i style="background:#6366f1"></i>Dark · Indigo</span>
+          </div>
+          <h3>Meridian Estates</h3>
+          <p class="card-desc">Prime residential &amp; commercial brokerage across Greece and EU partners.</p>
+          <ul>
+            <li><b>Overview:</b> Pipeline value &amp; inquiries-to-closings funnel</li>
+            <li><b>Listings:</b> Interactive Leaflet map &amp; property drawers</li>
+            <li><b>Buyers &amp; Viewings:</b> Lead stages &amp; scheduled viewings</li>
+          </ul>
+          <a class="card-link" href="./real-estate/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Accounting</span>
+            <span class="swatch"><i style="background:#3b82f6"></i>Light · Blue</span>
+          </div>
+          <h3>Krono Advisory</h3>
+          <p class="card-desc">Statutory tax deadlines, client document readiness, and monthly retainers.</p>
+          <ul>
+            <li><b>Deadlines:</b> VAT, EFKA, myDATA &amp; Payroll filing tracker</li>
+            <li><b>Clients:</b> Legal regimes, AFM/VAT &amp; doc-status filters</li>
+            <li><b>Retainers:</b> Recurring EUR billing &amp; revenue chart</li>
+          </ul>
+          <a class="card-link" href="./accounting/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Field Service</span>
+            <span class="swatch"><i style="background:#06b6d4"></i>Dark · Cyan</span>
+          </div>
+          <h3>Helios Field Ops</h3>
+          <p class="card-desc">Technical dispatch, live site map, work orders, and SLA contracts.</p>
+          <ul>
+            <li><b>Dispatch:</b> Interactive site map &amp; urgent ticket queue</li>
+            <li><b>Work Orders:</b> Crew assignments &amp; on-site status updates</li>
+            <li><b>Contracts:</b> Maintenance SLAs &amp; completion trend</li>
+          </ul>
+          <a class="card-link" href="./field-ops/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">E-Commerce</span>
+            <span class="swatch"><i style="background:#8b5cf6"></i>Dark · Violet</span>
+          </div>
+          <h3>Veloce Commerce</h3>
+          <p class="card-desc">Multi-channel order fulfilment, courier dispatch, and SKU inventory.</p>
+          <ul>
+            <li><b>Overview:</b> 30-day net revenue &amp; low-stock alert list</li>
+            <li><b>Orders:</b> Shopify, WooCommerce &amp; B2B order drawers</li>
+            <li><b>Inventory:</b> Reorder points, supplier lead times &amp; POs</li>
+          </ul>
+          <a class="card-link" href="./commerce/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© IndieGoWeb Ltd · OneOs</span>
+      <span>Interactive static showcases with sample EUR data — no backend or real customer records.</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      var root = document.documentElement;
+      function sync() {
+        var light = root.dataset.theme === 'light';
+        btn.textContent = light ? 'Dark mode' : 'Light mode';
+      }
+      btn.addEventListener('click', function () {
+        var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+        root.dataset.theme = next;
+        try { localStorage.setItem('oneos-landing-theme', next); } catch (e) {}
+        sync();
+      });
+      sync();
+    })();
+  </script>
+</body>
+</html>
