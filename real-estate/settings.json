@@ -2,7 +2,7 @@
   "name": "Meridian Estates",
   "label": "Live demo",
   "theme": "dark",
-  "accent": "#6366f1",
+  "accent": "#f59e0b",
   "nav": [
     ["Portfolio", ["overview", "listings", "buyers"]],
     ["System", ["prefs"]]

@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OneOs by IndieGoWeb — Live SMB Control Panel Demos</title>
+  <meta name="description" content="Explore 6 live, self-hosted OneOs operations control panels with executive Overview dashboards, stacked bar charts, health gauges, dispatch maps, and EUR workflows.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><circle cx='4' cy='4' r='4' fill='%237c8cff'/></svg>">
   <link rel="stylesheet" href="./landing.css">
   <script>
@@ -21,20 +22,43 @@
         <span>OneOs</span>
         <span class="brand-sub">by IndieGoWeb</span>
       </div>
-      <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">Light / Dark</button>
+      <div class="nav-actions">
+        <a class="nav-link" href="#demos">6 Live Demos</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">Light mode</button>
+      </div>
     </header>
 
     <section class="hero">
-      <span class="eyebrow">IndieGoWeb Ltd · Self-Hosted Business Control Panels</span>
-      <h1>Private, Self-Hosted Operations Control Panels for SMBs</h1>
-      <p>OneOs gives small and mid-sized businesses a fast, calm, single-URL workspace for daily operations, schedules, billing, and field dispatch — deployed on your own infrastructure with zero third-party SaaS lock-in.</p>
-      <div class="cta-row">
-        <a class="cta" href="#demos">Explore Live Demos ↓</a>
-        <span class="cta-note">6 interactive industries · EUR-ready · 100% client-side sample data</span>
+      <div class="hero-copy">
+        <span class="eyebrow">IndieGoWeb Ltd · Self-Hosted Operations Control Panels</span>
+        <h1>Command Your Business from the Very First Screen</h1>
+        <p>OneOs turns scattered spreadsheets and SaaS tabs into one calm, single-URL workspace. Every demo opens directly onto an executive <strong>Overview</strong> — live KPIs, stacked bar charts, health gauges, dispatch maps, and instant record drawers — self-hosted on your own infrastructure with zero lock-in.</p>
+        <div class="cta-row">
+          <a class="cta" href="#demos">Explore the 6 Live Overviews ↓</a>
+          <span class="cta-note">3 Light + 3 Dark themes · EUR-ready · 100% interactive sample data</span>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Platform highlights">
+        <div class="stat">
+          <b>6</b>
+          <span>Industry Workspaces</span>
+        </div>
+        <div class="stat">
+          <b>1</b>
+          <span>Docker Container</span>
+        </div>
+        <div class="stat">
+          <b>0</b>
+          <span>Per-Seat SaaS Fees</span>
+        </div>
       </div>
     </section>
 
     <section class="values" aria-label="Key capabilities">
+      <div class="value">
+        <b>Executive Overview First</b>
+        <span>Open straight to KPIs, stacked bars, and live health gauges.</span>
+      </div>
       <div class="value">
         <b>Self-Hosted Docker</b>
         <span>Single-container deploy on your own VPS or office server.</span>
@@ -48,10 +72,6 @@
         <span>Built-in login with page- and action-level access ticks.</span>
       </div>
       <div class="value">
-        <b>Modular &amp; Fast</b>
-        <span>Clean React + TypeScript modules with instant keyboard search.</span>
-      </div>
-      <div class="value">
         <b>European SMB Ready</b>
         <span>EUR (€) accounting, VAT/AFM workflows, and multi-channel ops.</span>
       </div>
@@ -59,101 +79,183 @@
 
     <section id="demos">
       <div class="section-head">
-        <h2>Interactive Industry Showcases</h2>
-        <p>Click any panel to explore live tables, charts, drawers, and maps.</p>
+        <div>
+          <h2>6 Industries, 6 Distinct Themes — Built Around the Overview</h2>
+          <p>Every preview below is a live capture of the app’s opening screen. Click any card to interact with real charts, filters, drawers, and drag-and-drop boards.</p>
+        </div>
       </div>
 
       <div class="grid">
-        <article class="card">
-          <div class="card-top">
-            <span class="badge">Healthcare</span>
-            <span class="swatch"><i style="background:#14b8a6"></i>Light · Teal</span>
+        <article class="card" style="--card-accent:#059669">
+          <a class="preview-frame" href="./clinic/" aria-label="Open Medora Clinic live demo">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">clinic.oneos · Medora Clinic</span>
+              <span class="frame-pill">Overview</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/clinic.png" alt="Medora Clinic — live Overview dashboard with monthly billing bars and clinic health gauges" width="1440" height="960" loading="eager">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">Healthcare</span>
+              <span class="swatch"><i style="background:#059669"></i>Light · Emerald</span>
+            </div>
+            <h3>Medora Clinic</h3>
+            <p class="card-desc">Outpatient medical practice command center — spot today’s queue, 6-month collection bars, and clinic health gauges at a glance.</p>
+            <ul>
+              <li><b>Overview first view:</b> Monthly billing bars, collection &amp; queue gauges, and live check-in actions</li>
+              <li><b>Appointments:</b> Status filters, clinician schedule, and consultation details</li>
+              <li><b>Patients &amp; Billing:</b> Searchable roster, clinical notes, and EUR receipts</li>
+            </ul>
+            <a class="card-link" href="./clinic/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
           </div>
-          <h3>Medora Clinic</h3>
-          <p class="card-desc">Outpatient medical practice queue, clinician schedule, and patient billing.</p>
-          <ul>
-            <li><b>Today:</b> Live queue, check-in actions &amp; patient drawer</li>
-            <li><b>Appointments:</b> Status filters &amp; consultation details</li>
-            <li><b>Patients &amp; Billing:</b> Searchable roster &amp; EUR receipts</li>
-          </ul>
-          <a class="card-link" href="./clinic/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="badge">Hospitality</span>
-            <span class="swatch"><i style="background:#0ea5e9"></i>Light · Sky</span>
+        <article class="card" style="--card-accent:#2563eb">
+          <a class="preview-frame" href="./hospitality/" aria-label="Open Aegean Stay Ops live demo">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">hospitality.oneos · Aegean Stay Ops</span>
+              <span class="frame-pill">Overview</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/hospitality.png" alt="Aegean Stay Ops — live Overview dashboard with channel revenue bars, donut mix, and readiness gauges" width="1440" height="960" loading="eager">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">Hospitality</span>
+              <span class="swatch"><i style="background:#2563eb"></i>Light · Aegean Blue</span>
+            </div>
+            <h3>Aegean Stay Ops</h3>
+            <p class="card-desc">Boutique villa &amp; apartment operations across Greek islands and Athens — monitor RevPAR, channel revenue, and room readiness in one view.</p>
+            <ul>
+              <li><b>Overview first view:</b> Channel revenue bars, mix donut, occupancy &amp; rooms-ready gauges</li>
+              <li><b>Bookings:</b> Direct, Booking.com &amp; Airbnb reservations with guest drawers</li>
+              <li><b>Turnovers:</b> Drag-and-drop housekeeping &amp; maintenance board</li>
+            </ul>
+            <a class="card-link" href="./hospitality/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
           </div>
-          <h3>Aegean Stay Ops</h3>
-          <p class="card-desc">Boutique villa &amp; apartment operations across Greek islands and Athens.</p>
-          <ul>
-            <li><b>Overview:</b> Occupancy, RevPAR &amp; channel revenue mix</li>
-            <li><b>Bookings:</b> Direct, Booking.com &amp; Airbnb reservations</li>
-            <li><b>Turnovers:</b> Drag-and-drop housekeeping &amp; maintenance board</li>
-          </ul>
-          <a class="card-link" href="./hospitality/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="badge">Real Estate</span>
-            <span class="swatch"><i style="background:#6366f1"></i>Dark · Indigo</span>
+        <article class="card" style="--card-accent:#f59e0b">
+          <a class="preview-frame" href="./real-estate/" aria-label="Open Meridian Estates live demo">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">real-estate.oneos · Meridian Estates</span>
+              <span class="frame-pill">Overview</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/real-estate.png" alt="Meridian Estates — live Overview dashboard with inquiries-to-closings funnel bars, regional donut, and pipeline gauges" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">Real Estate</span>
+              <span class="swatch"><i style="background:#f59e0b"></i>Dark · Amber Gold</span>
+            </div>
+            <h3>Meridian Estates</h3>
+            <p class="card-desc">Prime residential &amp; commercial brokerage across Greece and EU partners — track €10.79M pipeline, regional split, and deal velocity immediately.</p>
+            <ul>
+              <li><b>Overview first view:</b> Inquiries-to-closings bars, portfolio donut &amp; pipeline health gauges</li>
+              <li><b>Listings:</b> Interactive OpenStreetMap portfolio &amp; property drawers</li>
+              <li><b>Buyers &amp; Viewings:</b> Stage progression &amp; scheduled viewings</li>
+            </ul>
+            <a class="card-link" href="./real-estate/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
           </div>
-          <h3>Meridian Estates</h3>
-          <p class="card-desc">Prime residential &amp; commercial brokerage across Greece and EU partners.</p>
-          <ul>
-            <li><b>Overview:</b> Pipeline value &amp; inquiries-to-closings funnel</li>
-            <li><b>Listings:</b> Interactive Leaflet map &amp; property drawers</li>
-            <li><b>Buyers &amp; Viewings:</b> Lead stages &amp; scheduled viewings</li>
-          </ul>
-          <a class="card-link" href="./real-estate/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="badge">Accounting</span>
-            <span class="swatch"><i style="background:#3b82f6"></i>Light · Blue</span>
+        <article class="card" style="--card-accent:#7c3aed">
+          <a class="preview-frame" href="./accounting/" aria-label="Open Krono Advisory live demo">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">accounting.oneos · Krono Advisory</span>
+              <span class="frame-pill">Overview</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/accounting.png" alt="Krono Advisory — live Overview dashboard with monthly retainer bars and compliance readiness gauges" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">Accounting</span>
+              <span class="swatch"><i style="background:#7c3aed"></i>Light · Royal Violet</span>
+            </div>
+            <h3>Krono Advisory</h3>
+            <p class="card-desc">Statutory tax deadlines, client document readiness, and monthly retainers — see compliance health and retainer cashflow before the first click.</p>
+            <ul>
+              <li><b>Overview first view:</b> 6-month retainer bars, filing &amp; docs-ready gauges, and deadline table</li>
+              <li><b>Clients:</b> Legal regimes (IKE, SA, OE), AFM/VAT &amp; doc-status filters</li>
+              <li><b>Retainers:</b> Recurring EUR billing &amp; invoice line items</li>
+            </ul>
+            <a class="card-link" href="./accounting/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
           </div>
-          <h3>Krono Advisory</h3>
-          <p class="card-desc">Statutory tax deadlines, client document readiness, and monthly retainers.</p>
-          <ul>
-            <li><b>Deadlines:</b> VAT, EFKA, myDATA &amp; Payroll filing tracker</li>
-            <li><b>Clients:</b> Legal regimes, AFM/VAT &amp; doc-status filters</li>
-            <li><b>Retainers:</b> Recurring EUR billing &amp; revenue chart</li>
-          </ul>
-          <a class="card-link" href="./accounting/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="badge">Field Service</span>
-            <span class="swatch"><i style="background:#06b6d4"></i>Dark · Cyan</span>
+        <article class="card" style="--card-accent:#06b6d4">
+          <a class="preview-frame" href="./field-ops/" aria-label="Open Helios Field Ops live demo">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">field-ops.oneos · Helios Field Ops</span>
+              <span class="frame-pill">Overview</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/field-ops.png" alt="Helios Field Ops — live Overview dashboard with monthly SLA bars, dispatch gauges, and live site map" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">Field Service</span>
+              <span class="swatch"><i style="background:#06b6d4"></i>Dark · Electric Cyan</span>
+            </div>
+            <h3>Helios Field Ops</h3>
+            <p class="card-desc">Technical dispatch, live site map, and SLA contracts — pair monthly SLA performance bars and gauges right above your active crew map.</p>
+            <ul>
+              <li><b>Overview first view:</b> SLA completion bars, dispatch gauges, live site map &amp; urgent queue</li>
+              <li><b>Work Orders:</b> Crew assignments &amp; one-click on-site status updates</li>
+              <li><b>Contracts:</b> Maintenance SLAs, site counts &amp; renewal tracking</li>
+            </ul>
+            <a class="card-link" href="./field-ops/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
           </div>
-          <h3>Helios Field Ops</h3>
-          <p class="card-desc">Technical dispatch, live site map, work orders, and SLA contracts.</p>
-          <ul>
-            <li><b>Dispatch:</b> Interactive site map &amp; urgent ticket queue</li>
-            <li><b>Work Orders:</b> Crew assignments &amp; on-site status updates</li>
-            <li><b>Contracts:</b> Maintenance SLAs &amp; completion trend</li>
-          </ul>
-          <a class="card-link" href="./field-ops/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="badge">E-Commerce</span>
-            <span class="swatch"><i style="background:#8b5cf6"></i>Dark · Violet</span>
+        <article class="card" style="--card-accent:#ec4899">
+          <a class="preview-frame" href="./commerce/" aria-label="Open Veloce Commerce live demo">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">commerce.oneos · Veloce Commerce</span>
+              <span class="frame-pill">Overview</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/commerce.png" alt="Veloce Commerce — live Overview dashboard with 30-day revenue curve, fulfilment gauges, and channel order bars" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">E-Commerce</span>
+              <span class="swatch"><i style="background:#ec4899"></i>Dark · Vivid Rose</span>
+            </div>
+            <h3>Veloce Commerce</h3>
+            <p class="card-desc">Multi-channel order fulfilment, courier dispatch, and SKU inventory — command 30-day revenue, channel bars, and stock health from one screen.</p>
+            <ul>
+              <li><b>Overview first view:</b> 30-day revenue curve, SLA &amp; stock gauges, channel order bars &amp; alerts</li>
+              <li><b>Orders:</b> Shopify, WooCommerce &amp; B2B order drawers with courier status</li>
+              <li><b>Inventory:</b> Reorder points, supplier lead times &amp; one-click restock POs</li>
+            </ul>
+            <a class="card-link" href="./commerce/"><span>Explore Live Overview</span><span aria-hidden="true">→</span></a>
           </div>
-          <h3>Veloce Commerce</h3>
-          <p class="card-desc">Multi-channel order fulfilment, courier dispatch, and SKU inventory.</p>
-          <ul>
-            <li><b>Overview:</b> 30-day net revenue &amp; low-stock alert list</li>
-            <li><b>Orders:</b> Shopify, WooCommerce &amp; B2B order drawers</li>
-            <li><b>Inventory:</b> Reorder points, supplier lead times &amp; POs</li>
-          </ul>
-          <a class="card-link" href="./commerce/"><span>Open Live Demo</span><span aria-hidden="true">→</span></a>
         </article>
       </div>
+    </section>
+
+    <section class="promo-band" aria-label="Custom deployment">
+      <div>
+        <h2>Built for Real Operations — Tailored to Your Business</h2>
+        <p>Every OneOs workspace above runs on the same clean React + TypeScript core. IndieGoWeb Ltd adapts the modules, permissions, and backend integrations to match your exact workflows — hosted on your own server.</p>
+      </div>
+      <a class="cta" href="#demos">Try Any Demo Above ↑</a>
     </section>
 
     <footer class="footer">

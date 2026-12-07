@@ -2,7 +2,7 @@
   "name": "Medora Clinic",
   "label": "Live demo",
   "theme": "light",
-  "accent": "#14b8a6",
+  "accent": "#059669",
   "nav": [
     ["Clinic", ["today", "appointments", "patients"]],
     ["System", ["prefs"]]

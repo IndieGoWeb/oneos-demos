@@ -2,7 +2,7 @@
   "name": "Aegean Stay Ops",
   "label": "Live demo",
   "theme": "light",
-  "accent": "#0ea5e9",
+  "accent": "#2563eb",
   "nav": [
     ["Operations", ["overview", "bookings", "turnovers"]],
     ["System", ["prefs"]]

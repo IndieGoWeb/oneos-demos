@@ -2,7 +2,7 @@
   "name": "Krono Advisory",
   "label": "Live demo",
   "theme": "light",
-  "accent": "#3b82f6",
+  "accent": "#7c3aed",
   "nav": [
     ["Practice", ["deadlines", "clients", "retainers"]],
     ["System", ["prefs"]]
