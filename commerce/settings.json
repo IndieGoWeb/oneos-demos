@@ -4,7 +4,7 @@
   "theme": "dark",
   "accent": "#ec4899",
   "nav": [
-    ["Storefront", ["overview", "orders", "inventory"]],
+    ["Storefront", ["commerce-overview", "commerce-orders", "commerce-inventory"]],
     ["System", ["prefs"]]
   ],
   "labels": {},

@@ -4,7 +4,7 @@
   "theme": "dark",
   "accent": "#f59e0b",
   "nav": [
-    ["Portfolio", ["overview", "listings", "buyers"]],
+    ["Portfolio", ["real-estate-overview", "real-estate-listings", "real-estate-buyers"]],
     ["System", ["prefs"]]
   ],
   "labels": {},

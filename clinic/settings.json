@@ -4,7 +4,7 @@
   "theme": "light",
   "accent": "#059669",
   "nav": [
-    ["Clinic", ["today", "appointments", "patients"]],
+    ["Clinic", ["clinic-today", "clinic-appointments", "clinic-patients"]],
     ["System", ["prefs"]]
   ],
   "labels": {},

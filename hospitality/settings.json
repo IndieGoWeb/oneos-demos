@@ -4,7 +4,7 @@
   "theme": "light",
   "accent": "#2563eb",
   "nav": [
-    ["Operations", ["overview", "bookings", "turnovers"]],
+    ["Operations", ["hospitality-overview", "hospitality-bookings", "hospitality-turnovers"]],
     ["System", ["prefs"]]
   ],
   "labels": {},
