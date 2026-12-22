@@ -1,0 +1,1298 @@
+[
+  {
+    "demo": "clinic",
+    "page": "clinic-today",
+    "title": "Today",
+    "theme": "dark",
+    "width": 1440,
+    "file": "clinic/clinic-today-dark-1440.webp",
+    "bytes": 38088
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-appointments",
+    "title": "Appointments",
+    "theme": "dark",
+    "width": 1440,
+    "file": "clinic/clinic-appointments-dark-1440.webp",
+    "bytes": 47578
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-patients",
+    "title": "Patients & Billing",
+    "theme": "dark",
+    "width": 1440,
+    "file": "clinic/clinic-patients-dark-1440.webp",
+    "bytes": 39200
+  },
+  {
+    "demo": "clinic",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1440,
+    "file": "clinic/prefs-dark-1440.webp",
+    "bytes": 21044
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-today",
+    "title": "Today",
+    "theme": "dark",
+    "width": 1024,
+    "file": "clinic/clinic-today-dark-1024.webp",
+    "bytes": 24372
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-appointments",
+    "title": "Appointments",
+    "theme": "dark",
+    "width": 1024,
+    "file": "clinic/clinic-appointments-dark-1024.webp",
+    "bytes": 42998
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-patients",
+    "title": "Patients & Billing",
+    "theme": "dark",
+    "width": 1024,
+    "file": "clinic/clinic-patients-dark-1024.webp",
+    "bytes": 30676
+  },
+  {
+    "demo": "clinic",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1024,
+    "file": "clinic/prefs-dark-1024.webp",
+    "bytes": 19828
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-today",
+    "title": "Today",
+    "theme": "dark",
+    "width": 390,
+    "file": "clinic/clinic-today-dark-390.webp",
+    "bytes": 15040
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-appointments",
+    "title": "Appointments",
+    "theme": "dark",
+    "width": 390,
+    "file": "clinic/clinic-appointments-dark-390.webp",
+    "bytes": 23304
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-patients",
+    "title": "Patients & Billing",
+    "theme": "dark",
+    "width": 390,
+    "file": "clinic/clinic-patients-dark-390.webp",
+    "bytes": 19546
+  },
+  {
+    "demo": "clinic",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 390,
+    "file": "clinic/prefs-dark-390.webp",
+    "bytes": 15050
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-today",
+    "title": "Today",
+    "theme": "light",
+    "width": 1440,
+    "file": "clinic/clinic-today-light-1440.webp",
+    "bytes": 40402
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-appointments",
+    "title": "Appointments",
+    "theme": "light",
+    "width": 1440,
+    "file": "clinic/clinic-appointments-light-1440.webp",
+    "bytes": 48538
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-patients",
+    "title": "Patients & Billing",
+    "theme": "light",
+    "width": 1440,
+    "file": "clinic/clinic-patients-light-1440.webp",
+    "bytes": 39982
+  },
+  {
+    "demo": "clinic",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1440,
+    "file": "clinic/prefs-light-1440.webp",
+    "bytes": 21230
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-today",
+    "title": "Today",
+    "theme": "light",
+    "width": 1024,
+    "file": "clinic/clinic-today-light-1024.webp",
+    "bytes": 25678
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-appointments",
+    "title": "Appointments",
+    "theme": "light",
+    "width": 1024,
+    "file": "clinic/clinic-appointments-light-1024.webp",
+    "bytes": 43466
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-patients",
+    "title": "Patients & Billing",
+    "theme": "light",
+    "width": 1024,
+    "file": "clinic/clinic-patients-light-1024.webp",
+    "bytes": 31474
+  },
+  {
+    "demo": "clinic",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1024,
+    "file": "clinic/prefs-light-1024.webp",
+    "bytes": 20352
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-today",
+    "title": "Today",
+    "theme": "light",
+    "width": 390,
+    "file": "clinic/clinic-today-light-390.webp",
+    "bytes": 15524
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-appointments",
+    "title": "Appointments",
+    "theme": "light",
+    "width": 390,
+    "file": "clinic/clinic-appointments-light-390.webp",
+    "bytes": 23158
+  },
+  {
+    "demo": "clinic",
+    "page": "clinic-patients",
+    "title": "Patients & Billing",
+    "theme": "light",
+    "width": 390,
+    "file": "clinic/clinic-patients-light-390.webp",
+    "bytes": 20080
+  },
+  {
+    "demo": "clinic",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 390,
+    "file": "clinic/prefs-light-390.webp",
+    "bytes": 15168
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 1440,
+    "file": "hospitality/hospitality-overview-dark-1440.webp",
+    "bytes": 43656
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-bookings",
+    "title": "Bookings",
+    "theme": "dark",
+    "width": 1440,
+    "file": "hospitality/hospitality-bookings-dark-1440.webp",
+    "bytes": 37300
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-turnovers",
+    "title": "Turnovers",
+    "theme": "dark",
+    "width": 1440,
+    "file": "hospitality/hospitality-turnovers-dark-1440.webp",
+    "bytes": 33112
+  },
+  {
+    "demo": "hospitality",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1440,
+    "file": "hospitality/prefs-dark-1440.webp",
+    "bytes": 21564
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 1024,
+    "file": "hospitality/hospitality-overview-dark-1024.webp",
+    "bytes": 26448
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-bookings",
+    "title": "Bookings",
+    "theme": "dark",
+    "width": 1024,
+    "file": "hospitality/hospitality-bookings-dark-1024.webp",
+    "bytes": 33626
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-turnovers",
+    "title": "Turnovers",
+    "theme": "dark",
+    "width": 1024,
+    "file": "hospitality/hospitality-turnovers-dark-1024.webp",
+    "bytes": 29514
+  },
+  {
+    "demo": "hospitality",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1024,
+    "file": "hospitality/prefs-dark-1024.webp",
+    "bytes": 20492
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 390,
+    "file": "hospitality/hospitality-overview-dark-390.webp",
+    "bytes": 16466
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-bookings",
+    "title": "Bookings",
+    "theme": "dark",
+    "width": 390,
+    "file": "hospitality/hospitality-bookings-dark-390.webp",
+    "bytes": 25174
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-turnovers",
+    "title": "Turnovers",
+    "theme": "dark",
+    "width": 390,
+    "file": "hospitality/hospitality-turnovers-dark-390.webp",
+    "bytes": 17968
+  },
+  {
+    "demo": "hospitality",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 390,
+    "file": "hospitality/prefs-dark-390.webp",
+    "bytes": 15466
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 1440,
+    "file": "hospitality/hospitality-overview-light-1440.webp",
+    "bytes": 45082
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-bookings",
+    "title": "Bookings",
+    "theme": "light",
+    "width": 1440,
+    "file": "hospitality/hospitality-bookings-light-1440.webp",
+    "bytes": 38064
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-turnovers",
+    "title": "Turnovers",
+    "theme": "light",
+    "width": 1440,
+    "file": "hospitality/hospitality-turnovers-light-1440.webp",
+    "bytes": 34754
+  },
+  {
+    "demo": "hospitality",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1440,
+    "file": "hospitality/prefs-light-1440.webp",
+    "bytes": 21794
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 1024,
+    "file": "hospitality/hospitality-overview-light-1024.webp",
+    "bytes": 27466
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-bookings",
+    "title": "Bookings",
+    "theme": "light",
+    "width": 1024,
+    "file": "hospitality/hospitality-bookings-light-1024.webp",
+    "bytes": 34360
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-turnovers",
+    "title": "Turnovers",
+    "theme": "light",
+    "width": 1024,
+    "file": "hospitality/hospitality-turnovers-light-1024.webp",
+    "bytes": 31110
+  },
+  {
+    "demo": "hospitality",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1024,
+    "file": "hospitality/prefs-light-1024.webp",
+    "bytes": 20920
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 390,
+    "file": "hospitality/hospitality-overview-light-390.webp",
+    "bytes": 16668
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-bookings",
+    "title": "Bookings",
+    "theme": "light",
+    "width": 390,
+    "file": "hospitality/hospitality-bookings-light-390.webp",
+    "bytes": 25174
+  },
+  {
+    "demo": "hospitality",
+    "page": "hospitality-turnovers",
+    "title": "Turnovers",
+    "theme": "light",
+    "width": 390,
+    "file": "hospitality/hospitality-turnovers-light-390.webp",
+    "bytes": 18798
+  },
+  {
+    "demo": "hospitality",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 390,
+    "file": "hospitality/prefs-light-390.webp",
+    "bytes": 15710
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 1440,
+    "file": "real-estate/real-estate-overview-dark-1440.webp",
+    "bytes": 43106
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-listings",
+    "title": "Listings",
+    "theme": "dark",
+    "width": 1440,
+    "file": "real-estate/real-estate-listings-dark-1440.webp",
+    "bytes": 67642
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-buyers",
+    "title": "Buyers & Viewings",
+    "theme": "dark",
+    "width": 1440,
+    "file": "real-estate/real-estate-buyers-dark-1440.webp",
+    "bytes": 54974
+  },
+  {
+    "demo": "real-estate",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1440,
+    "file": "real-estate/prefs-dark-1440.webp",
+    "bytes": 21812
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 1024,
+    "file": "real-estate/real-estate-overview-dark-1024.webp",
+    "bytes": 25564
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-listings",
+    "title": "Listings",
+    "theme": "dark",
+    "width": 1024,
+    "file": "real-estate/real-estate-listings-dark-1024.webp",
+    "bytes": 56880
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-buyers",
+    "title": "Buyers & Viewings",
+    "theme": "dark",
+    "width": 1024,
+    "file": "real-estate/real-estate-buyers-dark-1024.webp",
+    "bytes": 41672
+  },
+  {
+    "demo": "real-estate",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1024,
+    "file": "real-estate/prefs-dark-1024.webp",
+    "bytes": 20676
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 390,
+    "file": "real-estate/real-estate-overview-dark-390.webp",
+    "bytes": 15978
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-listings",
+    "title": "Listings",
+    "theme": "dark",
+    "width": 390,
+    "file": "real-estate/real-estate-listings-dark-390.webp",
+    "bytes": 26330
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-buyers",
+    "title": "Buyers & Viewings",
+    "theme": "dark",
+    "width": 390,
+    "file": "real-estate/real-estate-buyers-dark-390.webp",
+    "bytes": 26922
+  },
+  {
+    "demo": "real-estate",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 390,
+    "file": "real-estate/prefs-dark-390.webp",
+    "bytes": 15314
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 1440,
+    "file": "real-estate/real-estate-overview-light-1440.webp",
+    "bytes": 44598
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-listings",
+    "title": "Listings",
+    "theme": "light",
+    "width": 1440,
+    "file": "real-estate/real-estate-listings-light-1440.webp",
+    "bytes": 73868
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-buyers",
+    "title": "Buyers & Viewings",
+    "theme": "light",
+    "width": 1440,
+    "file": "real-estate/real-estate-buyers-light-1440.webp",
+    "bytes": 55424
+  },
+  {
+    "demo": "real-estate",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1440,
+    "file": "real-estate/prefs-light-1440.webp",
+    "bytes": 22192
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 1024,
+    "file": "real-estate/real-estate-overview-light-1024.webp",
+    "bytes": 26666
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-listings",
+    "title": "Listings",
+    "theme": "light",
+    "width": 1024,
+    "file": "real-estate/real-estate-listings-light-1024.webp",
+    "bytes": 60926
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-buyers",
+    "title": "Buyers & Viewings",
+    "theme": "light",
+    "width": 1024,
+    "file": "real-estate/real-estate-buyers-light-1024.webp",
+    "bytes": 42378
+  },
+  {
+    "demo": "real-estate",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1024,
+    "file": "real-estate/prefs-light-1024.webp",
+    "bytes": 21212
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 390,
+    "file": "real-estate/real-estate-overview-light-390.webp",
+    "bytes": 16176
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-listings",
+    "title": "Listings",
+    "theme": "light",
+    "width": 390,
+    "file": "real-estate/real-estate-listings-light-390.webp",
+    "bytes": 27976
+  },
+  {
+    "demo": "real-estate",
+    "page": "real-estate-buyers",
+    "title": "Buyers & Viewings",
+    "theme": "light",
+    "width": 390,
+    "file": "real-estate/real-estate-buyers-light-390.webp",
+    "bytes": 26866
+  },
+  {
+    "demo": "real-estate",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 390,
+    "file": "real-estate/prefs-light-390.webp",
+    "bytes": 15490
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-deadlines",
+    "title": "Deadlines",
+    "theme": "dark",
+    "width": 1440,
+    "file": "accounting/accounting-deadlines-dark-1440.webp",
+    "bytes": 40110
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-clients",
+    "title": "Clients",
+    "theme": "dark",
+    "width": 1440,
+    "file": "accounting/accounting-clients-dark-1440.webp",
+    "bytes": 32528
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-retainers",
+    "title": "Retainers",
+    "theme": "dark",
+    "width": 1440,
+    "file": "accounting/accounting-retainers-dark-1440.webp",
+    "bytes": 42684
+  },
+  {
+    "demo": "accounting",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1440,
+    "file": "accounting/prefs-dark-1440.webp",
+    "bytes": 21152
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-deadlines",
+    "title": "Deadlines",
+    "theme": "dark",
+    "width": 1024,
+    "file": "accounting/accounting-deadlines-dark-1024.webp",
+    "bytes": 24236
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-clients",
+    "title": "Clients",
+    "theme": "dark",
+    "width": 1024,
+    "file": "accounting/accounting-clients-dark-1024.webp",
+    "bytes": 31182
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-retainers",
+    "title": "Retainers",
+    "theme": "dark",
+    "width": 1024,
+    "file": "accounting/accounting-retainers-dark-1024.webp",
+    "bytes": 30820
+  },
+  {
+    "demo": "accounting",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1024,
+    "file": "accounting/prefs-dark-1024.webp",
+    "bytes": 20054
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-deadlines",
+    "title": "Deadlines",
+    "theme": "dark",
+    "width": 390,
+    "file": "accounting/accounting-deadlines-dark-390.webp",
+    "bytes": 14856
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-clients",
+    "title": "Clients",
+    "theme": "dark",
+    "width": 390,
+    "file": "accounting/accounting-clients-dark-390.webp",
+    "bytes": 21736
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-retainers",
+    "title": "Retainers",
+    "theme": "dark",
+    "width": 390,
+    "file": "accounting/accounting-retainers-dark-390.webp",
+    "bytes": 21670
+  },
+  {
+    "demo": "accounting",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 390,
+    "file": "accounting/prefs-dark-390.webp",
+    "bytes": 15128
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-deadlines",
+    "title": "Deadlines",
+    "theme": "light",
+    "width": 1440,
+    "file": "accounting/accounting-deadlines-light-1440.webp",
+    "bytes": 41738
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-clients",
+    "title": "Clients",
+    "theme": "light",
+    "width": 1440,
+    "file": "accounting/accounting-clients-light-1440.webp",
+    "bytes": 33338
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-retainers",
+    "title": "Retainers",
+    "theme": "light",
+    "width": 1440,
+    "file": "accounting/accounting-retainers-light-1440.webp",
+    "bytes": 43626
+  },
+  {
+    "demo": "accounting",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1440,
+    "file": "accounting/prefs-light-1440.webp",
+    "bytes": 21340
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-deadlines",
+    "title": "Deadlines",
+    "theme": "light",
+    "width": 1024,
+    "file": "accounting/accounting-deadlines-light-1024.webp",
+    "bytes": 25408
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-clients",
+    "title": "Clients",
+    "theme": "light",
+    "width": 1024,
+    "file": "accounting/accounting-clients-light-1024.webp",
+    "bytes": 32312
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-retainers",
+    "title": "Retainers",
+    "theme": "light",
+    "width": 1024,
+    "file": "accounting/accounting-retainers-light-1024.webp",
+    "bytes": 31880
+  },
+  {
+    "demo": "accounting",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1024,
+    "file": "accounting/prefs-light-1024.webp",
+    "bytes": 20312
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-deadlines",
+    "title": "Deadlines",
+    "theme": "light",
+    "width": 390,
+    "file": "accounting/accounting-deadlines-light-390.webp",
+    "bytes": 15116
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-clients",
+    "title": "Clients",
+    "theme": "light",
+    "width": 390,
+    "file": "accounting/accounting-clients-light-390.webp",
+    "bytes": 21872
+  },
+  {
+    "demo": "accounting",
+    "page": "accounting-retainers",
+    "title": "Retainers",
+    "theme": "light",
+    "width": 390,
+    "file": "accounting/accounting-retainers-light-390.webp",
+    "bytes": 22478
+  },
+  {
+    "demo": "accounting",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 390,
+    "file": "accounting/prefs-light-390.webp",
+    "bytes": 15330
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-dispatch",
+    "title": "Dispatch",
+    "theme": "dark",
+    "width": 1440,
+    "file": "field-ops/field-ops-dispatch-dark-1440.webp",
+    "bytes": 35772
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-orders",
+    "title": "Work Orders",
+    "theme": "dark",
+    "width": 1440,
+    "file": "field-ops/field-ops-orders-dark-1440.webp",
+    "bytes": 37666
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-contracts",
+    "title": "Contracts",
+    "theme": "dark",
+    "width": 1440,
+    "file": "field-ops/field-ops-contracts-dark-1440.webp",
+    "bytes": 37524
+  },
+  {
+    "demo": "field-ops",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1440,
+    "file": "field-ops/prefs-dark-1440.webp",
+    "bytes": 21592
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-dispatch",
+    "title": "Dispatch",
+    "theme": "dark",
+    "width": 1024,
+    "file": "field-ops/field-ops-dispatch-dark-1024.webp",
+    "bytes": 23738
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-orders",
+    "title": "Work Orders",
+    "theme": "dark",
+    "width": 1024,
+    "file": "field-ops/field-ops-orders-dark-1024.webp",
+    "bytes": 36908
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-contracts",
+    "title": "Contracts",
+    "theme": "dark",
+    "width": 1024,
+    "file": "field-ops/field-ops-contracts-dark-1024.webp",
+    "bytes": 28704
+  },
+  {
+    "demo": "field-ops",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1024,
+    "file": "field-ops/prefs-dark-1024.webp",
+    "bytes": 20476
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-dispatch",
+    "title": "Dispatch",
+    "theme": "dark",
+    "width": 390,
+    "file": "field-ops/field-ops-dispatch-dark-390.webp",
+    "bytes": 14696
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-orders",
+    "title": "Work Orders",
+    "theme": "dark",
+    "width": 390,
+    "file": "field-ops/field-ops-orders-dark-390.webp",
+    "bytes": 22650
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-contracts",
+    "title": "Contracts",
+    "theme": "dark",
+    "width": 390,
+    "file": "field-ops/field-ops-contracts-dark-390.webp",
+    "bytes": 19476
+  },
+  {
+    "demo": "field-ops",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 390,
+    "file": "field-ops/prefs-dark-390.webp",
+    "bytes": 15328
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-dispatch",
+    "title": "Dispatch",
+    "theme": "light",
+    "width": 1440,
+    "file": "field-ops/field-ops-dispatch-light-1440.webp",
+    "bytes": 37256
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-orders",
+    "title": "Work Orders",
+    "theme": "light",
+    "width": 1440,
+    "file": "field-ops/field-ops-orders-light-1440.webp",
+    "bytes": 38812
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-contracts",
+    "title": "Contracts",
+    "theme": "light",
+    "width": 1440,
+    "file": "field-ops/field-ops-contracts-light-1440.webp",
+    "bytes": 38284
+  },
+  {
+    "demo": "field-ops",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1440,
+    "file": "field-ops/prefs-light-1440.webp",
+    "bytes": 21736
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-dispatch",
+    "title": "Dispatch",
+    "theme": "light",
+    "width": 1024,
+    "file": "field-ops/field-ops-dispatch-light-1024.webp",
+    "bytes": 24600
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-orders",
+    "title": "Work Orders",
+    "theme": "light",
+    "width": 1024,
+    "file": "field-ops/field-ops-orders-light-1024.webp",
+    "bytes": 37920
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-contracts",
+    "title": "Contracts",
+    "theme": "light",
+    "width": 1024,
+    "file": "field-ops/field-ops-contracts-light-1024.webp",
+    "bytes": 29464
+  },
+  {
+    "demo": "field-ops",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1024,
+    "file": "field-ops/prefs-light-1024.webp",
+    "bytes": 20762
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-dispatch",
+    "title": "Dispatch",
+    "theme": "light",
+    "width": 390,
+    "file": "field-ops/field-ops-dispatch-light-390.webp",
+    "bytes": 15024
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-orders",
+    "title": "Work Orders",
+    "theme": "light",
+    "width": 390,
+    "file": "field-ops/field-ops-orders-light-390.webp",
+    "bytes": 22602
+  },
+  {
+    "demo": "field-ops",
+    "page": "field-ops-contracts",
+    "title": "Contracts",
+    "theme": "light",
+    "width": 390,
+    "file": "field-ops/field-ops-contracts-light-390.webp",
+    "bytes": 19922
+  },
+  {
+    "demo": "field-ops",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 390,
+    "file": "field-ops/prefs-light-390.webp",
+    "bytes": 15548
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 1440,
+    "file": "commerce/commerce-overview-dark-1440.webp",
+    "bytes": 40492
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-orders",
+    "title": "Orders",
+    "theme": "dark",
+    "width": 1440,
+    "file": "commerce/commerce-orders-dark-1440.webp",
+    "bytes": 32076
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-inventory",
+    "title": "Inventory",
+    "theme": "dark",
+    "width": 1440,
+    "file": "commerce/commerce-inventory-dark-1440.webp",
+    "bytes": 31954
+  },
+  {
+    "demo": "commerce",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1440,
+    "file": "commerce/prefs-dark-1440.webp",
+    "bytes": 21594
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 1024,
+    "file": "commerce/commerce-overview-dark-1024.webp",
+    "bytes": 26924
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-orders",
+    "title": "Orders",
+    "theme": "dark",
+    "width": 1024,
+    "file": "commerce/commerce-orders-dark-1024.webp",
+    "bytes": 30944
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-inventory",
+    "title": "Inventory",
+    "theme": "dark",
+    "width": 1024,
+    "file": "commerce/commerce-inventory-dark-1024.webp",
+    "bytes": 29358
+  },
+  {
+    "demo": "commerce",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 1024,
+    "file": "commerce/prefs-dark-1024.webp",
+    "bytes": 20408
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-overview",
+    "title": "Overview",
+    "theme": "dark",
+    "width": 390,
+    "file": "commerce/commerce-overview-dark-390.webp",
+    "bytes": 17526
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-orders",
+    "title": "Orders",
+    "theme": "dark",
+    "width": 390,
+    "file": "commerce/commerce-orders-dark-390.webp",
+    "bytes": 20348
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-inventory",
+    "title": "Inventory",
+    "theme": "dark",
+    "width": 390,
+    "file": "commerce/commerce-inventory-dark-390.webp",
+    "bytes": 19814
+  },
+  {
+    "demo": "commerce",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "dark",
+    "width": 390,
+    "file": "commerce/prefs-dark-390.webp",
+    "bytes": 15360
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 1440,
+    "file": "commerce/commerce-overview-light-1440.webp",
+    "bytes": 42102
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-orders",
+    "title": "Orders",
+    "theme": "light",
+    "width": 1440,
+    "file": "commerce/commerce-orders-light-1440.webp",
+    "bytes": 32718
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-inventory",
+    "title": "Inventory",
+    "theme": "light",
+    "width": 1440,
+    "file": "commerce/commerce-inventory-light-1440.webp",
+    "bytes": 32790
+  },
+  {
+    "demo": "commerce",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1440,
+    "file": "commerce/prefs-light-1440.webp",
+    "bytes": 21840
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 1024,
+    "file": "commerce/commerce-overview-light-1024.webp",
+    "bytes": 27962
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-orders",
+    "title": "Orders",
+    "theme": "light",
+    "width": 1024,
+    "file": "commerce/commerce-orders-light-1024.webp",
+    "bytes": 31686
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-inventory",
+    "title": "Inventory",
+    "theme": "light",
+    "width": 1024,
+    "file": "commerce/commerce-inventory-light-1024.webp",
+    "bytes": 30228
+  },
+  {
+    "demo": "commerce",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 1024,
+    "file": "commerce/prefs-light-1024.webp",
+    "bytes": 20754
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-overview",
+    "title": "Overview",
+    "theme": "light",
+    "width": 390,
+    "file": "commerce/commerce-overview-light-390.webp",
+    "bytes": 17748
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-orders",
+    "title": "Orders",
+    "theme": "light",
+    "width": 390,
+    "file": "commerce/commerce-orders-light-390.webp",
+    "bytes": 20502
+  },
+  {
+    "demo": "commerce",
+    "page": "commerce-inventory",
+    "title": "Inventory",
+    "theme": "light",
+    "width": 390,
+    "file": "commerce/commerce-inventory-light-390.webp",
+    "bytes": 20302
+  },
+  {
+    "demo": "commerce",
+    "page": "prefs",
+    "title": "Preferences",
+    "theme": "light",
+    "width": 390,
+    "file": "commerce/prefs-light-390.webp",
+    "bytes": 15602
+  }
+]

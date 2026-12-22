@@ -1,0 +1,15 @@
+{
+  "seller": null,
+  "currency": "EUR",
+  "tiers": {
+    "kit": {
+      "price": 990
+    },
+    "setup": {
+      "price": 4490
+    }
+  },
+  "checkoutUrl": null,
+  "siteUrl": "https://indiegoweb.github.io/oneos-demos",
+  "contactEmail": "contact@indiegoweb.com"
+}

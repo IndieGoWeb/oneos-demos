@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OneOs — Ζωντανά Demos Πινάκων Ελέγχου ΜΜΕ</title>
-  <meta name="description" content="Εξερευνήστε 6 ζωντανά, self-hosted demos του OneOs με πίνακες Επισκόπησης, ραβδογράμματα, δείκτες υγείας, χάρτες αποστολών και ροές EUR.">
+  <title>OneOs — Πίνακας ελέγχου επιχείρησης με έτοιμο server, ζωντανά demos</title>
+  <meta name="description" content="Πηγαίος κώδικας πίνακα ελέγχου με server, λογαριασμούς, κουμπί ενημέρωσης, mail και webhooks. 6 ζωντανά demos: κιτ ή πλήρης εγκατάσταση για την επιχείρησή σας.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><circle cx='4' cy='4' r='4' fill='%237c8cff'/></svg>">
+  <meta name="color-scheme" content="dark light">
   <link rel="stylesheet" href="./landing.css">
+  <noscript><style>.pv, #preview .section-head p, #tour-tabs, .tour-pdf, #tour-list, #changelog-list, #lang-select, #theme-select { display: none !important; }</style></noscript>
   <script>
     try {
       var t = localStorage.getItem('oneos-landing-theme');
@@ -15,10 +17,16 @@
         ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
         : t;
       document.documentElement.dataset.theme = resolved;
+      // the page is written in Greek: with another language saved, nothing shows until landing.js has changed it, or it would jump
+      if (localStorage.getItem('oneos-landing-lang') === 'en') {
+        document.documentElement.classList.add('translating');
+        setTimeout(function () { document.documentElement.classList.remove('translating'); }, 3000);
+      }
     } catch (e) {}
   </script>
 </head>
 <body>
+  <a class="skip" href="#main" data-i18n="nav.skip">Μετάβαση στο περιεχόμενο</a>
   <div class="wrap">
     <header class="nav">
       <div class="brand">
@@ -26,12 +34,16 @@
         <span>OneOs</span>
       </div>
       <div class="nav-actions">
-        <button type="button" class="nav-link" data-scroll-to="demos" data-i18n="nav.demos">6 Ζωντανά Demos</button>
+        <nav class="nav-links" aria-label="Ενότητες" data-i18n-aria="nav.sectionsAria">
+          <a class="nav-link" href="#demos" data-i18n="nav.demos">6 Ζωντανά Demos</a>
+          <a class="nav-link" href="#preview" data-i18n="nav.preview">Ζωντανή προεπισκόπηση</a>
+          <a class="nav-link" href="#licences" data-i18n="nav.licences">Προσφορές</a>
+          <a class="nav-link" href="#faq" data-i18n="nav.faq">Ερωτήσεις</a>
+        </nav>
         <select class="nav-select" id="lang-select" aria-label="Γλώσσα" data-i18n-aria="nav.langAria">
           <option value="el">EL · Ελληνικά</option>
           <option value="en">EN · English</option>
-          <option value="de">DE · Deutsch</option>
-        </select>
+                  </select>
         <select class="nav-select" id="theme-select" aria-label="Θέμα" data-i18n-aria="nav.themeAria">
           <option value="system" data-i18n="theme.system">Σύστημα</option>
           <option value="light" data-i18n="theme.light">Φωτεινό</option>
@@ -40,44 +52,46 @@
       </div>
     </header>
 
+    <main id="main" tabindex="-1">
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow" data-i18n="hero.eyebrow">Self-Hosted Πίνακες Ελέγχου Λειτουργιών</span>
-        <h1 data-i18n="hero.h1">Διοικήστε την Επιχείρησή σας από την Πρώτη Οθόνη</h1>
-        <p><span data-i18n="hero.desc1">Το OneOs μετατρέπει τα διάσπαρτα υπολογιστικά φύλλα και τις καρτέλες SaaS σε έναν ήρεμο, ενιαίο χώρο εργασίας. Κάθε demo ανοίγει απευθείας σε μια εκτελεστική</span> <strong data-i18n="hero.descStrong">Επισκόπηση</strong> <span data-i18n="hero.desc2">— ζωντανά KPIs, ραβδογράμματα, δείκτες υγείας, χάρτες αποστολών και άμεσες καρτέλες εγγραφών — self-hosted στη δική σας υποδομή χωρίς δέσμευση.</span></p>
+        <span class="eyebrow" data-i18n="hero.eyebrow">Κιτ πίνακα ελέγχου με πραγματικό server</span>
+        <h1 data-i18n="hero.h1">Πίνακας ελέγχου επιχείρησης με έτοιμο server, συνδέσεις και ενημερώσεις</h1>
+        <p><span data-i18n="hero.desc1">Το OneOs είναι ο πηγαίος κώδικας ενός πίνακα ελέγχου: front end σε React,</span> <strong data-i18n="hero.descStrong">παραγωγικός server, λογαριασμοί και δικαιώματα, κουμπί ενημέρωσης</strong><span data-i18n="hero.desc2">, αλληλογραφία και webhooks. Δοκιμάστε 6 ζωντανά demos και μετά επιλέξτε κιτ ή εγκατάσταση.</span></p>
         <div class="cta-row">
-          <button type="button" class="cta" data-scroll-to="demos" data-i18n="hero.cta">Εξερευνήστε τις 6 Ζωντανές Επισκοπήσεις ↓</button>
-          <span class="cta-note" data-i18n="hero.ctaNote">3 Φωτεινά + 3 Σκοτεινά θέματα · Έτοιμο για EUR · 100% διαδραστικά δεδομένα δείγματος</span>
+          <a class="cta" href="#preview" data-i18n="hero.cta">Δοκιμάστε το ζωντανά ↓</a>
+          <a class="cta ghost" href="#licences" data-i18n="hero.cta2">Δείτε τις προσφορές</a>
+          <span class="cta-note" data-i18n="hero.ctaNote">Χωρίς εγγραφή · χωρίς cookies · χωρίς analytics</span>
         </div>
       </div>
-      <div class="hero-stats" aria-label="Platform highlights">
+      <div class="hero-stats" role="group" aria-label="Βασικά στοιχεία" data-i18n-aria="hero.statsAria">
         <div class="stat">
-          <b>6</b>
+          <b data-fact="demos">6</b>
           <span data-i18n="hero.stat1">Κλαδικοί Χώροι Εργασίας</span>
         </div>
         <div class="stat">
           <b>1</b>
-          <span data-i18n="hero.stat2">Docker Container</span>
+          <span data-i18n="hero.stat2">Εγκατάσταση Docker Compose</span>
         </div>
         <div class="stat">
-          <b>0</b>
-          <span data-i18n="hero.stat3">Χρεώσεις SaaS ανά Θέση</span>
+          <b data-fact="modules">11</b>
+          <span data-i18n="hero.stat3">Modules στον κώδικα</span>
         </div>
       </div>
     </section>
 
-    <section class="values" aria-label="Key capabilities">
+    <section class="values" aria-label="Βασικές δυνατότητες" data-i18n-aria="val.aria">
       <div class="value">
         <b data-i18n="val.1.title">Εκτελεστική Επισκόπηση Πρώτα</b>
         <span data-i18n="val.1.desc">Ανοίξτε απευθείας σε KPIs, ραβδογράμματα και ζωντανούς δείκτες υγείας.</span>
       </div>
       <div class="value">
-        <b data-i18n="val.2.title">Self-Hosted Docker</b>
-        <span data-i18n="val.2.desc">Ανάπτυξη σε ένα container στον δικό σας VPS ή διακομιστή γραφείου.</span>
+        <b data-i18n="val.2.title">Docker στον δικό σας server</b>
+        <span data-i18n="val.2.desc">Μία εγκατάσταση Docker Compose (εφαρμογή, Caddy, updater) στον δικό σας VPS ή διακομιστή γραφείου.</span>
       </div>
       <div class="value">
-        <b data-i18n="val.3.title">Πάντα HTTPS</b>
-        <span data-i18n="val.3.desc">Αυτόματα πιστοποιητικά TLS έτοιμα από την αρχή μέσω Caddy.</span>
+        <b data-i18n="val.3.title">HTTPS μέσω Caddy</b>
+        <span data-i18n="val.3.desc">Με δημόσιο domain παίρνει πιστοποιητικό· αλλιώς τοπικό.</span>
       </div>
       <div class="value">
         <b data-i18n="val.4.title">Λογαριασμοί &amp; Δικαιώματα</b>
@@ -99,14 +113,14 @@
 
       <div class="grid">
         <article class="card" style="--card-accent:#059669">
-          <a class="preview-frame" href="./clinic/" target="_blank" rel="noopener noreferrer" aria-label="Open Medora Clinic live demo">
+          <a class="preview-frame" href="./clinic/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Medora Clinic" data-i18n-aria="card.clinic.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">clinic.oneos · Medora Clinic</span>
               <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/clinic.png" alt="Medora Clinic — live Overview dashboard with monthly billing bars and clinic health gauges" width="1440" height="960" loading="eager">
+              <img src="./previews/clinic.png" alt="Medora Clinic — ζωντανή οθόνη Επισκόπησης με μηνιαίες μπάρες χρέωσης και δείκτες υγείας της κλινικής" data-i18n-alt="card.clinic.alt" width="1440" height="960" loading="eager">
             </div>
           </a>
           <div class="card-body">
@@ -126,14 +140,14 @@
         </article>
 
         <article class="card" style="--card-accent:#2563eb">
-          <a class="preview-frame" href="./hospitality/" target="_blank" rel="noopener noreferrer" aria-label="Open Aegean Stay Ops live demo">
+          <a class="preview-frame" href="./hospitality/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Aegean Stay Ops" data-i18n-aria="card.hospitality.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">hospitality.oneos · Aegean Stay Ops</span>
               <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/hospitality.png" alt="Aegean Stay Ops — live Overview dashboard with channel revenue bars, donut mix, and readiness gauges" width="1440" height="960" loading="eager">
+              <img src="./previews/hospitality.png" alt="Aegean Stay Ops — ζωντανή οθόνη Επισκόπησης με μπάρες εσόδων ανά κανάλι, γράφημα μεριδίων και δείκτες ετοιμότητας" data-i18n-alt="card.hospitality.alt" width="1440" height="960" loading="eager">
             </div>
           </a>
           <div class="card-body">
@@ -153,14 +167,14 @@
         </article>
 
         <article class="card" style="--card-accent:#f59e0b">
-          <a class="preview-frame" href="./real-estate/" target="_blank" rel="noopener noreferrer" aria-label="Open Meridian Estates live demo">
+          <a class="preview-frame" href="./real-estate/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Meridian Estates" data-i18n-aria="card.realEstate.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">real-estate.oneos · Meridian Estates</span>
               <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/real-estate.png" alt="Meridian Estates — live Overview dashboard with inquiries-to-closings funnel bars, regional donut, and pipeline gauges" width="1440" height="960" loading="lazy">
+              <img src="./previews/real-estate.png" alt="Meridian Estates — ζωντανή οθόνη Επισκόπησης με μπάρες από αιτήματα ως κλεισίματα, δακτύλιο ανά περιοχή και δείκτες pipeline" data-i18n-alt="card.realEstate.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
@@ -169,7 +183,7 @@
               <span class="swatch"><i style="background:#f59e0b"></i><span data-i18n="card.realEstate.swatch">Σκοτεινό · Κεχριμπαρί Χρυσό</span></span>
             </div>
             <h3>Meridian Estates</h3>
-            <p class="card-desc" data-i18n="card.realEstate.desc">Μεσιτικό γραφείο οικιστικών &amp; επαγγελματικών ακινήτων σε Ελλάδα και ΕΕ — παρακολουθήστε χαρτοφυλάκιο €10,79M, γεωγραφική κατανομή και ταχύτητα συμφωνιών.</p>
+            <p class="card-desc" data-i18n="card.realEstate.desc">Μεσιτικό γραφείο οικιστικών &amp; επαγγελματικών ακινήτων σε Ελλάδα και ΕΕ — παρακολουθήστε αξία pipeline €10,79M, γεωγραφική κατανομή και ταχύτητα συμφωνιών.</p>
             <ul>
               <li><b data-i18n="card.realEstate.li1b">Πρώτη όψη Επισκόπησης:</b> <span data-i18n="card.realEstate.li1t">Μπάρες χωνιού αιτημάτων-κλεισιμάτων, δακτύλιος χαρτοφυλακίου &amp; δείκτες pipeline</span></li>
               <li><b data-i18n="card.realEstate.li2b">Αγγελίες:</b> <span data-i18n="card.realEstate.li2t">Διαδραστικός χάρτης OpenStreetMap χαρτοφυλακίου &amp; καρτέλες ακινήτων</span></li>
@@ -180,14 +194,14 @@
         </article>
 
         <article class="card" style="--card-accent:#7c3aed">
-          <a class="preview-frame" href="./accounting/" target="_blank" rel="noopener noreferrer" aria-label="Open Krono Advisory live demo">
+          <a class="preview-frame" href="./accounting/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Krono Advisory" data-i18n-aria="card.accounting.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">accounting.oneos · Krono Advisory</span>
               <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/accounting.png" alt="Krono Advisory — live Overview dashboard with monthly retainer bars and compliance readiness gauges" width="1440" height="960" loading="lazy">
+              <img src="./previews/accounting.png" alt="Krono Advisory — ζωντανή οθόνη Επισκόπησης με μηνιαίες μπάρες συνδρομών και δείκτες ετοιμότητας συμμόρφωσης" data-i18n-alt="card.accounting.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
@@ -207,14 +221,14 @@
         </article>
 
         <article class="card" style="--card-accent:#06b6d4">
-          <a class="preview-frame" href="./field-ops/" target="_blank" rel="noopener noreferrer" aria-label="Open Helios Field Ops live demo">
+          <a class="preview-frame" href="./field-ops/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Helios Field Ops" data-i18n-aria="card.fieldOps.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">field-ops.oneos · Helios Field Ops</span>
               <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/field-ops.png" alt="Helios Field Ops — live Overview dashboard with monthly SLA bars, dispatch gauges, and live site map" width="1440" height="960" loading="lazy">
+              <img src="./previews/field-ops.png" alt="Helios Field Ops — ζωντανή οθόνη Επισκόπησης με μηνιαίες μπάρες SLA, δείκτες αποστολών και ζωντανό χάρτη εγκαταστάσεων" data-i18n-alt="card.fieldOps.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
@@ -234,14 +248,14 @@
         </article>
 
         <article class="card" style="--card-accent:#ec4899">
-          <a class="preview-frame" href="./commerce/" target="_blank" rel="noopener noreferrer" aria-label="Open Veloce Commerce live demo">
+          <a class="preview-frame" href="./commerce/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Veloce Commerce" data-i18n-aria="card.commerce.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">commerce.oneos · Veloce Commerce</span>
               <span class="frame-pill" data-i18n="card.pill">Επισκόπηση</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/commerce.png" alt="Veloce Commerce — live Overview dashboard with 30-day revenue curve, fulfilment gauges, and channel order bars" width="1440" height="960" loading="lazy">
+              <img src="./previews/commerce.png" alt="Veloce Commerce — ζωντανή οθόνη Επισκόπησης με καμπύλη εσόδων 30 ημερών, δείκτες εκτέλεσης και μπάρες παραγγελιών ανά κανάλι" data-i18n-alt="card.commerce.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
@@ -262,20 +276,235 @@
       </div>
     </section>
 
-    <section class="promo-band" aria-label="Custom deployment">
-      <div>
-        <h2 data-i18n="promo.h2">Σχεδιασμένο για Πραγματικές Λειτουργίες — Προσαρμοσμένο στην Επιχείρησή σας</h2>
-        <p data-i18n="promo.p">Κάθε χώρος εργασίας OneOs παραπάνω βασίζεται στον ίδιο καθαρό πυρήνα React + TypeScript. Οι ενότητες, τα δικαιώματα και οι διασυνδέσεις backend προσαρμόζονται στις ακριβείς ροές εργασίας σας — φιλοξενούμενο στον δικό σας διακομιστή.</p>
+    <section id="preview" class="block" aria-labelledby="preview-h">
+      <div class="section-head">
+        <h2 id="preview-h" data-i18n="preview.h2">Ζωντανή προεπισκόπηση</h2>
+        <p data-i18n="preview.sub">Το πραγματικό demo τρέχει σε πλαίσιο. Αλλάξτε θέμα, χρώμα έμφασης, στυλ γραφήματος και πλάτος. Οι επιλογές σας μένουν μόνο σε αυτό το πρόγραμμα περιήγησης.</p>
       </div>
-      <button type="button" class="cta" data-scroll-to="demos" data-i18n="promo.cta">Δοκιμάστε Οποιοδήποτε Demo Παραπάνω ↑</button>
+      <noscript><p class="pv-note" data-noscript="preview.noscript">Η ζωντανή προεπισκόπηση χρειάζεται JavaScript, όπως και τα demos. · The live preview needs JavaScript, and so do the demos.<br><a href="./clinic/">Medora Clinic</a> · <a href="./hospitality/">Aegean Stay Ops</a> · <a href="./real-estate/">Meridian Estates</a> · <a href="./accounting/">Krono Advisory</a> · <a href="./field-ops/">Helios Field Ops</a> · <a href="./commerce/">Veloce Commerce</a></p></noscript>
+      <div class="pv">
+        <div class="pv-controls">
+          <div class="pv-group" role="group" aria-labelledby="pv-l-demo">
+            <span class="pv-label" id="pv-l-demo" data-i18n="preview.demo">Demo</span>
+            <div class="pv-row">
+              <button type="button" class="chip" data-demo="clinic" aria-pressed="true">Medora Clinic</button>
+              <button type="button" class="chip" data-demo="hospitality" aria-pressed="false">Aegean Stay Ops</button>
+              <button type="button" class="chip" data-demo="real-estate" aria-pressed="false">Meridian Estates</button>
+              <button type="button" class="chip" data-demo="accounting" aria-pressed="false">Krono Advisory</button>
+              <button type="button" class="chip" data-demo="field-ops" aria-pressed="false">Helios Field Ops</button>
+              <button type="button" class="chip" data-demo="commerce" aria-pressed="false">Veloce Commerce</button>
+            </div>
+          </div>
+          <div class="pv-group" role="group" aria-labelledby="pv-l-theme">
+            <span class="pv-label" id="pv-l-theme" data-i18n="preview.theme">Θέμα</span>
+            <div class="pv-row">
+              <button type="button" class="chip" data-theme-pick="dark" aria-pressed="false" data-i18n="theme.dark">Σκοτεινό</button>
+              <button type="button" class="chip" data-theme-pick="light" aria-pressed="false" data-i18n="theme.light">Φωτεινό</button>
+            </div>
+          </div>
+          <div class="pv-group" role="group" aria-labelledby="pv-l-accent">
+            <span class="pv-label" id="pv-l-accent" data-i18n="preview.accent">Χρώμα έμφασης</span>
+            <div class="pv-row" id="pv-accents"></div>
+          </div>
+          <div class="pv-group" role="group" aria-labelledby="pv-l-style">
+            <span class="pv-label" id="pv-l-style" data-i18n="preview.style">Στυλ γραφήματος</span>
+            <div class="pv-row" id="pv-styles"></div>
+          </div>
+          <div class="pv-group" role="group" aria-labelledby="pv-l-size">
+            <span class="pv-label" id="pv-l-size" data-i18n="preview.size">Πλάτος (px)</span>
+            <div class="pv-row">
+              <button type="button" class="chip" data-size="1440" aria-pressed="true">1440</button>
+              <button type="button" class="chip" data-size="1024" aria-pressed="false">1024</button>
+              <button type="button" class="chip" data-size="390" aria-pressed="false">390</button>
+            </div>
+          </div>
+          <div class="pv-row pv-actions">
+            <button type="button" class="chip" id="pv-reset" data-i18n="preview.reset">Επαναφορά του demo</button>
+            <a class="chip" id="pv-open" href="./clinic/" target="_blank" rel="noopener" data-i18n="preview.open">Άνοιγμα σε νέα καρτέλα ↗</a>
+          </div>
+        </div>
+        <p class="pv-note" id="pv-note" role="status"></p>
+        <div class="pv-stage" id="pv-stage">
+          <div class="pv-map" id="pv-map" hidden>
+            <p data-i18n="preview.map.notice">Ο χάρτης έρχεται από το OpenStreetMap: όταν φορτωθεί, η διεύθυνση IP σας φτάνει στους διακομιστές του.</p>
+            <button type="button" class="chip" id="pv-map-load" data-i18n="preview.map.load">Φόρτωση του χάρτη</button>
+          </div>
+          <div class="pv-frame" id="pv-frame-box">
+            <iframe id="pv-frame" title="Ζωντανό demo του OneOs" data-i18n-title="preview.frameTitle" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <section id="tour" class="block" aria-labelledby="tour-h">
+      <div class="section-head">
+        <h2 id="tour-h" data-i18n="tour.h2">Κάθε οθόνη, μία γραμμή</h2>
+        <p data-i18n="tour.sub">Τα στιγμιότυπα παράγονται από σενάριο για κάθε σελίδα των 6 demos, με το θέμα της σελίδας, σε πλάτος υπολογιστή και κινητού. Οι τίτλοι σελίδων είναι όπως στο demo, στα αγγλικά.</p>
+      </div>
+      <div class="pv-row tour-tabs" id="tour-tabs" role="group" aria-label="Demo" data-i18n-aria="preview.demo">
+        <button type="button" class="chip" data-demo="clinic" aria-pressed="true">Medora Clinic</button>
+        <button type="button" class="chip" data-demo="hospitality" aria-pressed="false">Aegean Stay Ops</button>
+        <button type="button" class="chip" data-demo="real-estate" aria-pressed="false">Meridian Estates</button>
+        <button type="button" class="chip" data-demo="accounting" aria-pressed="false">Krono Advisory</button>
+        <button type="button" class="chip" data-demo="field-ops" aria-pressed="false">Helios Field Ops</button>
+        <button type="button" class="chip" data-demo="commerce" aria-pressed="false">Veloce Commerce</button>
+      </div>
+      <p class="fine tour-pdf"><a id="tour-pdf" href="./pdf/clinic.pdf" download data-i18n="tour.pdf">Λήψη PDF</a></p>
+      <ol class="tour" id="tour-list"></ol>
+      <noscript data-tour><h3 class="sub-h">Medora Clinic</h3><p class="fine"><a href="./pdf/clinic.pdf" download>Λήψη PDF: Medora Clinic</a></p><ol class="tour"><li class="tour-row"><div class="tour-text"><h3 lang="en">Today</h3><p>Η μέρα με μια ματιά: ραντεβού, γράφημα ραντεβού ανά ημέρα με σημείωση και γραμμή πρότασης, μηνιαία χρέωση, δείκτες υγείας και η σημερινή αναμονή.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/clinic/clinic-today-dark-1440.webp" width="1440" height="900" alt="Medora Clinic, σελίδα «Today», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/clinic/clinic-today-dark-390.webp" width="390" height="844" alt="Medora Clinic, σελίδα «Today», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Appointments</h3><p>Φίλτρα κατάστασης, πρόγραμμα ιατρών και λεπτομέρειες κάθε επίσκεψης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/clinic/clinic-appointments-dark-1440.webp" width="1440" height="900" alt="Medora Clinic, σελίδα «Appointments», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/clinic/clinic-appointments-dark-390.webp" width="390" height="844" alt="Medora Clinic, σελίδα «Appointments», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Patients &amp; Billing</h3><p>Μηνιαία έσοδα, αναζητήσιμο μητρώο ασθενών, κλινικές σημειώσεις και αποδείξεις σε EUR.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/clinic/clinic-patients-dark-1440.webp" width="1440" height="900" alt="Medora Clinic, σελίδα «Patients &amp; Billing», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/clinic/clinic-patients-dark-390.webp" width="390" height="844" alt="Medora Clinic, σελίδα «Patients &amp; Billing», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3>Προτιμήσεις</h3><p>Προτιμήσεις: όνομα και λογότυπο, θέμα και χρώμα έμφασης, που κρατιούνται στο πρόγραμμα περιήγησης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/clinic/prefs-dark-1440.webp" width="1440" height="900" alt="Medora Clinic, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/clinic/prefs-dark-390.webp" width="390" height="844" alt="Medora Clinic, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li></ol>
+<h3 class="sub-h">Aegean Stay Ops</h3><p class="fine"><a href="./pdf/hospitality.pdf" download>Λήψη PDF: Aegean Stay Ops</a></p><ol class="tour"><li class="tour-row"><div class="tour-text"><h3 lang="en">Overview</h3><p>Πληρότητα, check-in και RevPAR, αφίξεις ανά ημέρα, έσοδα και μερίδια καναλιών, αφίξεις και αναχωρήσεις σήμερα, δείκτες ετοιμότητας.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/hospitality/hospitality-overview-dark-1440.webp" width="1440" height="900" alt="Aegean Stay Ops, σελίδα «Overview», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/hospitality/hospitality-overview-dark-390.webp" width="390" height="844" alt="Aegean Stay Ops, σελίδα «Overview», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Bookings</h3><p>Κρατήσεις Direct, Booking.com και Airbnb με καρτέλες επισκεπτών.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/hospitality/hospitality-bookings-dark-1440.webp" width="1440" height="900" alt="Aegean Stay Ops, σελίδα «Bookings», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/hospitality/hospitality-bookings-dark-390.webp" width="390" height="844" alt="Aegean Stay Ops, σελίδα «Bookings», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Turnovers</h3><p>Πίνακας καθαριότητας και συντήρησης με drag-and-drop και οδηγίες ανά μονάδα.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/hospitality/hospitality-turnovers-dark-1440.webp" width="1440" height="900" alt="Aegean Stay Ops, σελίδα «Turnovers», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/hospitality/hospitality-turnovers-dark-390.webp" width="390" height="844" alt="Aegean Stay Ops, σελίδα «Turnovers», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3>Προτιμήσεις</h3><p>Προτιμήσεις: όνομα και λογότυπο, θέμα και χρώμα έμφασης, που κρατιούνται στο πρόγραμμα περιήγησης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/hospitality/prefs-dark-1440.webp" width="1440" height="900" alt="Aegean Stay Ops, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/hospitality/prefs-dark-390.webp" width="390" height="844" alt="Aegean Stay Ops, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li></ol>
+<h3 class="sub-h">Meridian Estates</h3><p class="fine"><a href="./pdf/real-estate.pdf" download>Λήψη PDF: Meridian Estates</a></p><ol class="tour"><li class="tour-row"><div class="tour-text"><h3 lang="en">Overview</h3><p>Ενεργά ακίνητα, θεάσεις, προσφορές και αξία pipeline· θεάσεις ανά ημέρα, χαρτοφυλάκιο ανά περιοχή και υγεία του pipeline.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/real-estate/real-estate-overview-dark-1440.webp" width="1440" height="900" alt="Meridian Estates, σελίδα «Overview», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/real-estate/real-estate-overview-dark-390.webp" width="390" height="844" alt="Meridian Estates, σελίδα «Overview», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Listings</h3><p>Χάρτης χαρτοφυλακίου και πίνακας ακινήτων, με χαρακτηριστικά και αντιστοιχισμένους αγοραστές.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/real-estate/real-estate-listings-dark-1440.webp" width="1440" height="900" alt="Meridian Estates, σελίδα «Listings», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/real-estate/real-estate-listings-dark-390.webp" width="390" height="844" alt="Meridian Estates, σελίδα «Listings», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Buyers &amp; Viewings</h3><p>Το pipeline αγοραστών με σημειώσεις συμβούλου και οι προγραμματισμένες θεάσεις.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/real-estate/real-estate-buyers-dark-1440.webp" width="1440" height="900" alt="Meridian Estates, σελίδα «Buyers &amp; Viewings», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/real-estate/real-estate-buyers-dark-390.webp" width="390" height="844" alt="Meridian Estates, σελίδα «Buyers &amp; Viewings», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3>Προτιμήσεις</h3><p>Προτιμήσεις: όνομα και λογότυπο, θέμα και χρώμα έμφασης, που κρατιούνται στο πρόγραμμα περιήγησης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/real-estate/prefs-dark-1440.webp" width="1440" height="900" alt="Meridian Estates, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/real-estate/prefs-dark-390.webp" width="390" height="844" alt="Meridian Estates, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li></ol>
+<h3 class="sub-h">Krono Advisory</h3><p class="fine"><a href="./pdf/accounting.pdf" download>Λήψη PDF: Krono Advisory</a></p><ol class="tour"><li class="tour-row"><div class="tour-text"><h3 lang="en">Deadlines</h3><p>Νόμιμες προθεσμίες (ΦΠΑ, ΕΦΚΑ, myDATA, μισθοδοσία): τι λήγει, ποια έγγραφα λείπουν, υποβολές ανά ημερομηνία λήξης και ετοιμότητα συμμόρφωσης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/accounting/accounting-deadlines-dark-1440.webp" width="1440" height="900" alt="Krono Advisory, σελίδα «Deadlines», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/accounting/accounting-deadlines-dark-390.webp" width="390" height="844" alt="Krono Advisory, σελίδα «Deadlines», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Clients</h3><p>Το μητρώο πελατών με σημειώσεις και ανοιχτές υποχρεώσεις ανά πελάτη.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/accounting/accounting-clients-dark-1440.webp" width="1440" height="900" alt="Krono Advisory, σελίδα «Clients», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/accounting/accounting-clients-dark-390.webp" width="390" height="844" alt="Krono Advisory, σελίδα «Clients», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Retainers</h3><p>Επαναλαμβανόμενα έσοδα πάγιας αμοιβής έξι μηνών και μηνιαία τιμολόγηση.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/accounting/accounting-retainers-dark-1440.webp" width="1440" height="900" alt="Krono Advisory, σελίδα «Retainers», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/accounting/accounting-retainers-dark-390.webp" width="390" height="844" alt="Krono Advisory, σελίδα «Retainers», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3>Προτιμήσεις</h3><p>Προτιμήσεις: όνομα και λογότυπο, θέμα και χρώμα έμφασης, που κρατιούνται στο πρόγραμμα περιήγησης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/accounting/prefs-dark-1440.webp" width="1440" height="900" alt="Krono Advisory, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/accounting/prefs-dark-390.webp" width="390" height="844" alt="Krono Advisory, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li></ol>
+<h3 class="sub-h">Helios Field Ops</h3><p class="fine"><a href="./pdf/field-ops.pdf" download>Λήψη PDF: Helios Field Ops</a></p><ol class="tour"><li class="tour-row"><div class="tour-text"><h3 lang="en">Dispatch</h3><p>Εργασίες σήμερα, ενεργά συνεργεία και SLA, εργασίες ανά ημέρα, ζωντανός χάρτης και η ουρά προτεραιότητας.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/field-ops/field-ops-dispatch-dark-1440.webp" width="1440" height="900" alt="Helios Field Ops, σελίδα «Dispatch», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/field-ops/field-ops-dispatch-dark-390.webp" width="390" height="844" alt="Helios Field Ops, σελίδα «Dispatch», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Work Orders</h3><p>Εντολές εργασίας με ανάθεση συνεργείου και το αντικείμενο κάθε εργασίας.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/field-ops/field-ops-orders-dark-1440.webp" width="1440" height="900" alt="Helios Field Ops, σελίδα «Work Orders», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/field-ops/field-ops-orders-dark-390.webp" width="390" height="844" alt="Helios Field Ops, σελίδα «Work Orders», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Contracts</h3><p>Συμβάσεις συντήρησης και SLA, τάση ολοκλήρωσης έξι μηνών και αντικείμενο σύμβασης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/field-ops/field-ops-contracts-dark-1440.webp" width="1440" height="900" alt="Helios Field Ops, σελίδα «Contracts», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/field-ops/field-ops-contracts-dark-390.webp" width="390" height="844" alt="Helios Field Ops, σελίδα «Contracts», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3>Προτιμήσεις</h3><p>Προτιμήσεις: όνομα και λογότυπο, θέμα και χρώμα έμφασης, που κρατιούνται στο πρόγραμμα περιήγησης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/field-ops/prefs-dark-1440.webp" width="1440" height="900" alt="Helios Field Ops, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/field-ops/prefs-dark-390.webp" width="390" height="844" alt="Helios Field Ops, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li></ol>
+<h3 class="sub-h">Veloce Commerce</h3><p class="fine"><a href="./pdf/commerce.pdf" download>Λήψη PDF: Veloce Commerce</a></p><ol class="tour"><li class="tour-row"><div class="tour-text"><h3 lang="en">Overview</h3><p>Παραγγελίες, καθαρά έσοδα 30 ημερών, SLA εκτέλεσης και επιστροφές· παραγγελίες ανά ημέρα και κανάλι, υγεία αποθέματος και ειδοποιήσεις χαμηλού αποθέματος.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/commerce/commerce-overview-dark-1440.webp" width="1440" height="900" alt="Veloce Commerce, σελίδα «Overview», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/commerce/commerce-overview-dark-390.webp" width="390" height="844" alt="Veloce Commerce, σελίδα «Overview», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Orders</h3><p>Παραγγελίες Shopify, WooCommerce και B2B με κατάσταση courier.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/commerce/commerce-orders-dark-1440.webp" width="1440" height="900" alt="Veloce Commerce, σελίδα «Orders», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/commerce/commerce-orders-dark-390.webp" width="390" height="844" alt="Veloce Commerce, σελίδα «Orders», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3 lang="en">Inventory</h3><p>Όρια αναπαραγγελίας, χρόνοι προμηθευτών και εντολές αναπλήρωσης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/commerce/commerce-inventory-dark-1440.webp" width="1440" height="900" alt="Veloce Commerce, σελίδα «Inventory», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/commerce/commerce-inventory-dark-390.webp" width="390" height="844" alt="Veloce Commerce, σελίδα «Inventory», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li><li class="tour-row"><div class="tour-text"><h3>Προτιμήσεις</h3><p>Προτιμήσεις: όνομα και λογότυπο, θέμα και χρώμα έμφασης, που κρατιούνται στο πρόγραμμα περιήγησης.</p></div><div class="tour-shots"><figure class="shot desktop"><img src="./screens/commerce/prefs-dark-1440.webp" width="1440" height="900" alt="Veloce Commerce, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 1440 px" loading="lazy" decoding="async"><figcaption>Υπολογιστής, 1440 px</figcaption></figure><figure class="shot phone"><img src="./screens/commerce/prefs-dark-390.webp" width="390" height="844" alt="Veloce Commerce, σελίδα «Preferences», σκοτεινό θέμα, πλάτος 390 px" loading="lazy" decoding="async"><figcaption>Κινητό, 390 px</figcaption></figure></div></li></ol></noscript>
+    </section>
+
+    <section id="included" class="block" aria-labelledby="included-h">
+      <div class="section-head">
+        <h2 id="included-h" data-i18n="inc.h2">Τι παίρνετε</h2>
+        <p data-i18n="inc.sub">Όλα βρίσκονται στο αποθετήριο που παραλαμβάνετε. Τα demos παραπάνω είναι στατικά builds με δεδομένα δείγματος: ο server, οι λογαριασμοί και ο updater δεν τρέχουν εκεί, αλλά υπάρχουν στον κώδικα.</p>
+      </div>
+      <div class="inc-grid">
+        <div class="inc"><b data-i18n="inc.code.t">Κώδικας</b><span data-i18n="inc.code.d">React, TypeScript, Vite και απλό CSS. Χωρίς UI kit και χωρίς βάση δεδομένων. Κάθε λειτουργία είναι ένας φάκελος (module) που διαγράφεται χωρίς να σπάσει το υπόλοιπο.</span></div>
+        <div class="inc"><b data-i18n="inc.server.t">Server</b><span data-i18n="inc.server.d">Παραγωγικός server σε Docker, με HTTPS μέσω Caddy: τοπικά, σε δίκτυο γραφείου ή σε δημόσιο domain.</span></div>
+        <div class="inc"><b data-i18n="inc.accounts.t">Λογαριασμοί</b><span data-i18n="inc.accounts.d">Ενσωματωμένη σύνδεση, δικαιώματα ανά σελίδα και ενέργεια, και διαχείριση χρηστών από τον ίδιο τον πίνακα. Ο server αποφασίζει τι βλέπει ο καθένας.</span></div>
+        <div class="inc"><b data-i18n="inc.updater.t">Updater</b><span data-i18n="inc.updater.d">Κουμπί «Update now» με υπογεγραμμένα manifests. Δεν εγκαθιστά ποτέ major έκδοση και επαναφέρει την προηγούμενη αν η νέα δεν ξεκινήσει.</span></div>
+        <div class="inc"><b data-i18n="inc.mail.t">Mail και webhooks</b><span data-i18n="inc.mail.d">Αποστολή και ανάγνωση αλληλογραφίας (SMTP/IMAP) και προαιρετική σελίδα που λαμβάνει webhooks από άλλο λογισμικό.</span></div>
+        <div class="inc"><b data-i18n="inc.demos.t">6 demos</b><span data-i18n="inc.demos.d">Ιατρείο, φιλοξενία, ακίνητα, λογιστήριο, τεχνικές υπηρεσίες και e-commerce, με δεδομένα δείγματος, για να δείτε πώς προσαρμόζεται ο πυρήνας.</span></div>
+        <div class="inc"><b data-i18n="inc.docs.t">Τεκμηρίωση</b><span data-i18n="inc.docs.d">Οδηγός χρήστη, οδηγός για νέο module, οδηγοί mail και webhooks, και έγγραφα παράδοσης για τον πελάτη σας (εγκατάσταση, πρώτη μέρα, κάρτα λειτουργίας).</span></div>
+        <div class="inc"><b data-i18n="inc.a11y.t">Προσβασιμότητα</b><span data-i18n="inc.a11y.d">Πρόσβαση με πληκτρολόγιο σε κάθε σύρσιμο και υποστήριξη μειωμένης κίνησης, αυξημένης αντίθεσης και forced colors.</span></div>
+      </div>
+      <h3 class="sub-h" data-i18n="spec.h3">Στοιχεία από το αποθετήριο</h3>
+      <dl class="spec" id="spec"><div><dt>Τρέχουσα έκδοση</dt><dd>v3.12.0</dd></div><div><dt>Node για ανάπτυξη</dt><dd>24.x</dd></div><div><dt>Εξαρτήσεις εκτέλεσης</dt><dd>9</dd></div><div><dt>Modules στον κώδικα</dt><dd>11</dd></div><div><dt>Ζωντανά demos</dt><dd>6</dd></div><div><dt>Εκδόσεις με δημόσιες σημειώσεις</dt><dd>23</dd></div><div><dt>Αρχεία unit δοκιμών</dt><dd>86</dd></div><div><dt>Αρχεία δοκιμών browser</dt><dd>13</dd></div></dl>
+      <p class="fine" data-i18n="spec.note">Οι αριθμοί μετρώνται από το αποθετήριο όταν χτίζεται η σελίδα. Τα αρχεία δοκιμών είναι αρχεία, όχι πλήθος δοκιμών.</p>
+    </section>
+
+    <section id="compare" class="block" aria-labelledby="compare-h">
+      <div class="section-head">
+        <h2 id="compare-h" data-i18n="cmp.h2">Σύγκριση με τις εναλλακτικές</h2>
+        <p data-i18n="cmp.sub">Άλλοι τρεις τρόποι να αποκτήσετε πίνακα ελέγχου. Οι άλλοι αλλάζουν τιμές και περιεχόμενο: ελέγξτε τα στοιχεία τους πριν αποφασίσετε.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="compare-h">
+        <table class="cmp">
+          <caption class="visually-hidden" data-i18n="cmp.caption">Σύγκριση OneOs, δικής σας κατασκευής, προτύπου SaaS και UI kit</caption>
+          <thead>
+            <tr>
+              <th scope="col"><span class="visually-hidden" data-i18n="cmp.row">Κριτήριο</span></th>
+              <th scope="col" data-i18n="cmp.c.diy">Να τον φτιάξετε μόνοι</th>
+              <th scope="col" data-i18n="cmp.c.saas">Πρότυπο SaaS</th>
+              <th scope="col" data-i18n="cmp.c.kit">UI kit (Mullion)</th>
+              <th scope="col" class="us">OneOs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="cmp.r.server">Server και αποθήκευση δεδομένων</th><td data-i18n="cmp.diy.server">Τα γράφετε εσείς</td><td data-i18n="cmp.saas.server">Διαφέρει ανά πάροχο: ελέγξτε πού μένουν τα δεδομένα σας</td><td data-i18n="cmp.kit.server">Δεν ανήκει σε ένα UI kit, από τη φύση του</td><td class="us" data-i18n="cmp.us.server">Ναι: server σε Docker· τα δεδομένα στον δικό σας υπολογιστή</td></tr>
+            <tr><th scope="row" data-i18n="cmp.r.accounts">Λογαριασμοί και δικαιώματα</th><td data-i18n="cmp.diy.accounts">Τα γράφετε εσείς</td><td data-i18n="cmp.saas.accounts">Διαφέρει ανά πάροχο: ελέγξτε τη χρέωση ανά θέση</td><td data-i18n="cmp.kit.accounts">Δεν έχει ελεγχθεί</td><td class="us" data-i18n="cmp.us.accounts">Ναι, ενσωματωμένοι, με δικαιώματα ανά σελίδα και ενέργεια</td></tr>
+            <tr><th scope="row" data-i18n="cmp.r.updates">Ενημερώσεις</th><td data-i18n="cmp.diy.updates">Τις συντηρείτε εσείς</td><td data-i18n="cmp.saas.updates">Από τον πάροχο</td><td data-i18n="cmp.kit.updates">Δεν έχει ελεγχθεί</td><td class="us" data-i18n="cmp.us.updates">Κουμπί «Update now», ή git merge σε αποθετήριο που κρατάτε εσείς</td></tr>
+            <tr><th scope="row" data-i18n="cmp.r.owner">Ο κώδικας</th><td data-i18n="cmp.diy.owner">Δικός σας</td><td data-i18n="cmp.saas.owner">Του παρόχου</td><td data-i18n="cmp.kit.owner">Με τη δική του άδεια: δείτε τη σελίδα του</td><td class="us" data-i18n="cmp.us.owner">Πλήρης πηγαίος κώδικας, με τους όρους του συμβολαίου</td></tr>
+            <tr><th scope="row" data-i18n="cmp.r.cost">Κόστος</th><td data-i18n="cmp.diy.cost">Ο χρόνος σας</td><td data-i18n="cmp.saas.cost">Διαφέρει ανά πάροχο: συνδρομή, ανά θέση ή εφάπαξ</td><td data-i18n="cmp.kit.cost">Εφάπαξ, $69 έως $599 (στις 14 Δεκεμβρίου 2026)</td><td class="us" data-i18n="cmp.us.cost">Εφάπαξ, δείτε τις τιμές παραπάνω</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fine"><span data-i18n="cmp.note1">Το Mullion είναι UI kit: οθόνες και components. Ο τύπος και οι τιμές του διαβάστηκαν στη σελίδα του στις 14 Δεκεμβρίου 2026· όπου γράφει «δεν έχει ελεγχθεί», δεν το έχουμε ελέγξει.</span> <a href="https://www.dixi.agency/kit/mullion" target="_blank" rel="noopener noreferrer">dixi.agency/kit/mullion ↗</a> <span data-i18n="cmp.note2">Οι τιμές και τα περιεχόμενα όλων των προϊόντων αλλάζουν. Για τα πρότυπα SaaS η στήλη περιγράφει το τυπικό μοντέλο, όχι ένα συγκεκριμένο προϊόν.</span></p>
+    </section>
+
+    <section id="licences" class="block" aria-labelledby="lic-h">
+      <div class="section-head">
+        <h2 id="lic-h" data-i18n="lic.h2">Προσφορές</h2>
+        <p data-i18n="lic.sub">Δύο προσφορές: το κιτ, για να το στήσετε μόνοι σας, και η εγκατάσταση, όπου τα στήνουμε όλα για την επιχείρησή σας.</p>
+      </div>
+      <p class="sales-status" id="sales-status" role="status" hidden></p>
+      <div class="tiers">
+        <article class="tier">
+          <h3 data-i18n="lic.kit.t">Κιτ</h3>
+          <p class="tier-for" data-i18n="lic.kit.d">Ο πλήρης πηγαίος κώδικας, ο server, οι λογαριασμοί, ο updater, τα 6 demos και η τεκμηρίωση, για τη δική σας επιχείρηση.</p>
+          <p class="price" data-price="kit">990 €</p>
+          <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Αγορά</a>
+        </article>
+        <article class="tier tier-setup">
+          <h3 data-i18n="lic.setup.t">Εγκατάσταση</h3>
+          <p class="tier-for" data-i18n="lic.setup.d">Στήνουμε τα πάντα για την επιχείρησή σας: συνδέουμε το backend σας, ρυθμίζουμε σελίδες και λογαριασμούς και κάνουμε την εγκατάσταση. Το κιτ περιλαμβάνεται· το πεδίο εργασιών ορίζεται γραπτά.</p>
+          <p class="price" data-price="setup">4.490 €</p>
+          <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Αγορά</a>
+        </article>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="matrix-h">
+        <table class="cmp matrix">
+          <caption id="matrix-h" class="visually-hidden" data-i18n="mx.caption">Τι περιλαμβάνει κάθε προσφορά</caption>
+          <thead>
+            <tr>
+              <th scope="col"><span class="visually-hidden" data-i18n="cmp.row">Κριτήριο</span></th>
+              <th scope="col" data-i18n="lic.kit.t">Κιτ</th><th scope="col" data-i18n="lic.setup.t">Εγκατάσταση</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="mx.own">Εγκατάσταση για τη δική σας επιχείρηση</th><td data-mx="y"><span aria-hidden="true" class="mx-y">✓</span><span class="visually-hidden">Περιλαμβάνεται</span></td><td data-mx="y"><span aria-hidden="true" class="mx-y">✓</span><span class="visually-hidden">Περιλαμβάνεται</span></td></tr>
+            <tr><th scope="row" data-i18n="mx.registry">Στοιχεία registry για το «Update now»</th><td data-mx="y"><span aria-hidden="true" class="mx-y">✓</span><span class="visually-hidden">Περιλαμβάνεται</span></td><td data-mx="y"><span aria-hidden="true" class="mx-y">✓</span><span class="visually-hidden">Περιλαμβάνεται</span></td></tr>
+            <tr><th scope="row" data-i18n="mx.setup">Τα στήνουμε και τα συνδέουμε εμείς</th><td data-mx="n"><span aria-hidden="true" class="mx-n">—</span><span class="visually-hidden">Δεν περιλαμβάνεται</span></td><td data-mx="y"><span aria-hidden="true" class="mx-y">✓</span><span class="visually-hidden">Περιλαμβάνεται</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fine" data-i18n="lic.agree">Έργα για πελάτες και μεταπώληση προϊόντος πάνω στο OneOs γίνονται με γραπτή συμφωνία.</p>
+      <p class="fine" data-i18n="lic.note">Ο κώδικας του αποθετηρίου είναι «all rights reserved»: καμία άδεια χρήσης, αντιγραφής ή διανομής δεν παρέχεται χωρίς γραπτή συμφωνία. Κάθε πελάτης έχει σταθερό συμβόλαιο, χωρίς ειδικούς κανόνες.</p>
+    </section>
+
+    <section id="delivery" class="block" aria-labelledby="del-h">
+      <div class="section-head">
+        <h2 id="del-h" data-i18n="del.h2">Παράδοση σε τέσσερα βήματα</h2>
+      </div>
+      <ol class="steps">
+        <li><b data-i18n="del.1.t">Συμφωνία</b><span data-i18n="del.1.d">Μας λέτε τι χρειάζεστε και υπογράφετε το σταθερό συμβόλαιο.</span></li>
+        <li><b data-i18n="del.2.t">Πληρωμή</b><span data-i18n="del.2.d">Πληρώνετε όπως ορίζει το συμβόλαιο.</span></li>
+        <li><b data-i18n="del.3.t">Παραλαβή</b><span data-i18n="del.3.d">Παίρνετε τον πηγαίο κώδικα και δικά σας στοιχεία registry, ώστε να λειτουργεί το «Update now» στις εγκαταστάσεις σας.</span></li>
+        <li><b data-i18n="del.4.t">Εγκατάσταση</b><span data-i18n="del.4.d">Ακολουθείτε τα έγγραφα παράδοσης: το install.sh ρωτά πώς θα προσπελάζεται ο πίνακας και στήνει τον server. Με την υπηρεσία εγκατάστασης το κάνουμε εμείς.</span></li>
+      </ol>
+    </section>
+
+    <section id="faq" class="block" aria-labelledby="faq-h">
+      <div class="section-head">
+        <h2 id="faq-h" data-i18n="faq.h2">Συχνές ερωτήσεις</h2>
+      </div>
+      <div class="faq">
+        <details><summary data-i18n="faq.1.q">Τι ακριβώς παραλαμβάνω;</summary><p data-i18n="faq.1.a">Τον πλήρη πηγαίο κώδικα του OneOs (πίνακας, server, updater, mail, webhooks, 6 demos, τεκμηρίωση και έγγραφα παράδοσης) και στοιχεία registry για τις ενημερώσεις.</p></details>
+        <details><summary data-i18n="faq.2.q">Πώς γίνονται οι ενημερώσεις και τι κοστίζουν;</summary><p><span data-i18n="faq.2.a">Μια εγκατάσταση Docker βλέπει τη νέα έκδοση από υπογεγραμμένο manifest και τη βάζει με «Update now»· μια major έκδοση δεν εγκαθίσταται ποτέ από το κουμπί. Αν κρατάτε τον κώδικα σε δικό σας αποθετήριο git, ενημερώνετε με merge της έκδοσης· χωρίς αποθετήριο, αντικαθιστάτε το αντίγραφο με τον νέο κώδικα. Οι σημειώσεις κάθε έκδοσης είναι δημόσιες παρακάτω.</span> <span id="faq-update-cost" data-i18n="faq.2.cost">Το κόστος των επόμενων εκδόσεων γράφεται στο συμβόλαιό σας.</span></p></details>
+        <details><summary data-i18n="faq.3.q">Κιτ ή εγκατάσταση;</summary><p data-i18n="faq.3.a">Κιτ, αν έχετε προγραμματιστή ή θέλετε να το στήσετε μόνοι σας. Εγκατάσταση, αν θέλετε να το παραλάβετε έτοιμο, συνδεδεμένο με το backend σας και ρυθμισμένο για την επιχείρησή σας.</p></details>
+        <details><summary data-i18n="faq.4.q">Τι χρειάζεται για να το τρέξω μόνος μου;</summary><p data-i18n="faq.4.a">Node 24 για ανάπτυξη, και Docker σε Linux ή macOS για την εγκατάσταση που ενημερώνεται με το κουμπί (δεν υποστηρίζεται ακόμη στα Windows). Για δημόσια πρόσβαση με HTTPS χρειάζεστε domain και ανοιχτές τις θύρες 80 και 443· για τοπικό δίκτυο ή έναν υπολογιστή δεν χρειάζεστε domain. Δεν χρειάζεται βάση δεδομένων.</p></details>
+        <details><summary data-i18n="faq.5.q">Σε τι διαφέρει από ένα UI kit;</summary><p data-i18n="faq.5.a">Ένα UI kit δίνει οθόνες και components. Το OneOs δίνει και την εφαρμογή που τρέχει: server, σύνδεση, δικαιώματα, ενημερώσεις, mail. Αν θέλετε μόνο εμφάνιση και έχετε ήδη backend, ένα UI kit μπορεί να σας αρκεί.</p></details>
+        <details><summary data-i18n="faq.6.q">Τι ισχύει για επιστροφές και υποστήριξη;</summary><p data-i18n="faq.6.a">Κάθε πελάτης έχει σταθερό συμβόλαιο: οι όροι, η υποστήριξη και ό,τι άλλο ισχύει γράφονται εκεί. Αυτή η σελίδα δεν ορίζει χωριστούς κανόνες επιστροφών.</p></details>
+        <details><summary data-i18n="faq.7.q">Τι γίνεται με τα δεδομένα και το GDPR;</summary><p data-i18n="faq.7.a">Ο πίνακας τρέχει στον δικό σας server: τα δεδομένα της επιχείρησής σας μένουν εκεί. Αυτή η σελίδα δεν χρησιμοποιεί trackers ούτε cookies. Ο μόνος τρίτος είναι το OpenStreetMap: τα πλακίδια του χάρτη του φορτώνονται μόνο αφού πατήσετε «Φόρτωση του χάρτη» στην προεπισκόπηση ή ανοίξετε ένα demo που δείχνει χάρτη. Ο αποθηκευτικός χώρος του προγράμματος περιήγησής σας κρατά τη γλώσσα, το θέμα, τις επιλογές της προεπισκόπησης και τις ρυθμίσεις του ίδιου του demo (την εγγραφή oneos-branding και την προτίμηση για τη συμπτυγμένη πλευρική στήλη). Τι θα αποθηκεύεται κατά την αγορά θα δηλωθεί εδώ πριν από κάθε πώληση· το σχέδιο είναι το ελάχιστο (email, επίπεδο άδειας, ημερομηνία).</p></details>
+      </div>
+    </section>
+
+    <section id="changelog" class="block" aria-labelledby="chg-h">
+      <div class="section-head">
+        <h2 id="chg-h" data-i18n="chg.h2">Δημόσιο ιστορικό εκδόσεων</h2>
+        <p data-i18n="chg.sub">Οι σημειώσεις κάθε κυκλοφορίας, όπως τις βλέπουν οι χρήστες στο «Update now». Παράγονται από το αποθετήριο και είναι στα αγγλικά.</p>
+      </div>
+      <ol class="changelog" id="changelog-list"></ol>
+      <noscript><p class="fine" data-noscript="chg.noscript">Το ιστορικό εκδόσεων χρειάζεται JavaScript, όπως και τα demos. · The changelog needs JavaScript, and so do the demos.<br><a href="./clinic/">Medora Clinic</a> · <a href="./hospitality/">Aegean Stay Ops</a> · <a href="./real-estate/">Meridian Estates</a> · <a href="./accounting/">Krono Advisory</a> · <a href="./field-ops/">Helios Field Ops</a> · <a href="./commerce/">Veloce Commerce</a></p></noscript>
+      <details class="older" id="changelog-older" hidden><summary data-i18n="chg.older">Παλαιότερες εκδόσεις</summary><ol class="changelog" id="changelog-old-list"></ol></details>
+    </section>
+
+    <section class="promo-band" aria-labelledby="promo-h">
+      <div>
+        <h2 id="promo-h" data-i18n="promo.h2">Σχεδιασμένο για Πραγματικές Λειτουργίες — Προσαρμοσμένο στην Επιχείρησή σας</h2>
+        <p data-i18n="promo.p">Κάθε χώρος εργασίας OneOs παραπάνω βασίζεται στον ίδιο καθαρό πυρήνα React + TypeScript. Οι ενότητες, τα δικαιώματα και οι διασυνδέσεις backend προσαρμόζονται στις ακριβείς ροές εργασίας σας — φιλοξενούμενο στον δικό σας διακομιστή.</p>
+      </div>
+      <a class="cta" href="#licences" data-i18n="promo.cta">Δείτε τις προσφορές ↑</a>
+    </section>
+    </main>
+
     <footer class="footer">
+      <div class="seller" id="seller"><b data-i18n="seller.h">Επικοινωνία</b> <span id="seller-text"></span> <a id="seller-mail" href="mailto:contact@indiegoweb.com">contact@indiegoweb.com</a></div>
       <span data-i18n="footer.copy">© OneOs</span>
       <span data-i18n="footer.disclaimer">Διαδραστικές στατικές παρουσιάσεις με δεδομένα δείγματος EUR — χωρίς backend ή πραγματικά στοιχεία πελατών.</span>
+      <span data-i18n="footer.privacy">Χωρίς trackers και χωρίς cookies. Ο μόνος τρίτος είναι το OpenStreetMap: τα πλακίδια του χάρτη του φορτώνονται μόνο αφού πατήσετε «Φόρτωση του χάρτη» ή ανοίξετε ένα demo που δείχνει χάρτη. Στο πρόγραμμα περιήγησής σας μένουν η γλώσσα, το θέμα, οι επιλογές της προεπισκόπησης και οι ρυθμίσεις του ίδιου του demo (oneos-branding, συμπτυγμένη πλευρική στήλη).</span>
     </footer>
   </div>
 
+  <script src="./landing-more.js"></script>
   <script src="./landing.js" defer></script>
+  <script src="./landing-render.js" defer></script>
+  <script src="./preview.js" defer></script>
 </body>
 </html>

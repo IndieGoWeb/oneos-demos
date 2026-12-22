@@ -1,0 +1,176 @@
+{
+  "facts": {
+    "version": "3.12.0",
+    "node": "24.x",
+    "runtimeDependencies": 9,
+    "modules": 11,
+    "demos": 6,
+    "lightDemos": 3,
+    "darkDemos": 3,
+    "releases": 23,
+    "firstRelease": "2026-12-01",
+    "unitTestFiles": 86,
+    "browserSpecFiles": 13
+  },
+  "preview": {
+    "prefsKey": "oneos-prefs",
+    "prefsVersion": 1,
+    "chartKey": "oneos-chart-styles",
+    "chartVersion": 1,
+    "accents": [
+      "#7c8cff",
+      "#0ea5e9",
+      "#3b82f6",
+      "#6366f1",
+      "#8b5cf6",
+      "#a855f7",
+      "#d946ef",
+      "#ec4899",
+      "#06b6d4",
+      "#14b8a6"
+    ],
+    "styles": [
+      {
+        "id": "skyline",
+        "label": "Skyline"
+      },
+      {
+        "id": "dots",
+        "label": "Dot field"
+      },
+      {
+        "id": "ridges",
+        "label": "Ridgelines"
+      },
+      {
+        "id": "line",
+        "label": "Line"
+      }
+    ],
+    "charts": {
+      "accounting": "accounting-deadlines",
+      "clinic": "clinic-appointments",
+      "commerce": "commerce-orders",
+      "field-ops": "field-ops-jobs",
+      "hospitality": "hospitality-arrivals",
+      "real-estate": "real-estate-viewings"
+    }
+  },
+  "releases": [
+    {
+      "version": "3.12.0",
+      "date": "2026-12-22",
+      "notes": "Charts that tell a story: a chart can mark now and what is expected, with notes on the points, and four new looks (dots, ridgelines, skyline bars, a strip of runs) with a switch the browser remembers. Today shows spikes as bars. No change to settings.json, data/ or the install files; Update now installs it."
+    },
+    {
+      "version": "3.11.0",
+      "date": "2026-12-15",
+      "notes": "Webhooks, an optional page: other software (payments, forms, n8n) can send events to a secret address and you see each one arrive. Off until your supplier turns it on. No change to settings.json, data/ or the install files; Update now installs it."
+    },
+    {
+      "version": "3.10.2",
+      "date": "2026-12-09",
+      "notes": "Better side panels: long names, emails and references wrap instead of pushing the close button off the screen; panels with a table are wider; on a phone they fill the screen; the title and close button stay at the top while you scroll. No change to settings.json, data/ or the install files; Update now installs it."
+    },
+    {
+      "version": "3.10.1",
+      "date": "2026-12-09",
+      "notes": "Layout fixes for phones and tablets: a wide table no longer makes the page scroll sideways; bar chart totals no longer overlap (they hide when they do not fit); invoice lines in a side panel show every column. No change to settings.json, data/ or the install files; Update now installs it."
+    },
+    {
+      "version": "3.10.0",
+      "date": "2026-12-08",
+      "notes": "Static demo builds can be served under a path (BASE_PATH), with their own saved browser data; gauges can sit side by side. Nothing changes for an install served at the root. No change to settings.json, data/ or the install files; Update now installs it."
+    },
+    {
+      "version": "3.9.2",
+      "date": "2026-12-08",
+      "notes": "Update now applies more by itself: a changed HTTPS proxy setting takes effect (a few seconds without HTTPS during an update) and is rolled back if it fails; changes to the updater's own settings apply too. The HTTPS proxy is pinned to Caddy 2.11.9. If you edited compose.yaml, the update is refused and changes nothing: send the message to whoever installed OneOs for you."
+    },
+    {
+      "version": "3.9.1",
+      "date": "2026-12-08",
+      "notes": "Fixes for copies and client changes: the Components page keeps its mail layout without the mail module; a switched-off mail module no longer asks the server for its accounts; tests, the browser suite and the new-module guide now work on a rebranded or trimmed copy. No change to settings.json, data/, the install files or the updater; Update now installs it."
+    },
+    {
+      "version": "3.9.0",
+      "date": "2026-12-07",
+      "notes": "Ops hardening, static demo builds, per-client registry tooling, and pre-client runbooks: setup preserves custom ONEOS_TLS=tls <cert> <key>; Caddy serves /root.crt over HTTP on the LAN site; install.sh prints the URL, trusts the CA on Linux hosts as root, and unsets ONEOS_* after setup; README and tests cover moving an install folder and Tailscale Serve; npm run build:static builds static demos with config theme/accent/logo defaults; and scripts/registry-clients.mjs plus docs/signing-key.md and docs/wsl-checklist.md prepare per-client registry hosting. No change to settings.json, data/, or the updater; Update now installs it (Caddyfile applies at the next ./install.sh)."
+    },
+    {
+      "version": "3.8.0",
+      "date": "2026-12-05",
+      "notes": "Module seams and decoupled tests: module server routes now live in src/modules/<m>/api.ts and are discovered automatically in dev, preview and production; mail-only CSS moved to src/modules/mail/mail.css; the production server sets HTML <title> from settings.name (and admin overrides) at serve time; shell tests and the browser harness are decoupled from shipped modules and project/*; and CI now checks that deleting any shipped module keeps tests and builds green, alongside a new module-authoring guide (docs/new-module.md). No change to settings.json, data/, the install files, or the updater; Update now installs it."
+    },
+    {
+      "version": "3.7.1",
+      "date": "2026-12-05",
+      "notes": "Docs and two small tooling fixes: tsconfig.json gains \"types\": [\"node\"] so copies that remove the mail packages still type-check, and BROWSER_PORT sets the port for browser tests (default 18490). The README updates settings, module removal, customising and source-copy upgrade docs, alongside CLAUDE.md, AGENTS.md and docs/handover/README.md. No behaviour change, no change to settings.json, data/, or the install files; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.7.0",
+      "date": "2026-12-03",
+      "notes": "A signature for each From address: an admin types plain text (up to 500 characters, 8 lines) under an address in Mail, From addresses, and the server adds it after a \"-- \" line to every message sent from that address, for new mail, replies and the web hook (inside the text). The compose form shows it before sending. Nothing changes until a signature is written. No change to settings.json or the install files; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.6.0",
+      "date": "2026-12-03",
+      "notes": "Mail accounts are now added in the browser by an admin (Mail, Accounts), with passwords sealed under a new MAIL_KEY, and a stored password never goes to a changed server or user. BEFORE YOU UPDATE: MAIL_ACCOUNTS and MAIL_ACCOUNT_<NAME>_* stop working, so add those accounts again in the browser; set MAIL_KEY (openssl rand -base64 32) before the first account; back up data/ and MAIL_KEY together. No change to settings.json or the install files; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.5.0",
+      "date": "2026-12-03",
+      "notes": "Several mail accounts: name more in MAIL_ACCOUNTS (IMAP and SMTP), tick them per user, pick one above the Inbox. A one-mailbox install changes in nothing, but once you add a second account, users holding only the Mail page need an account tick (and alert tokens need mail.account.default). Extra accounts are not on webhooks. No new required settings; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.4.0",
+      "date": "2026-12-03",
+      "notes": "Sidebar groups open and close (kept per browser), the icon-only sidebar keeps every icon with a flyout, pages can have sections, and Mail moves onto sections (Inbox, From addresses) with Compose in a dialog and the connection state as a dot in the top bar. No new settings or permissions; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.3.0",
+      "date": "2026-12-03",
+      "notes": "The Inbox shows every message of the last 30 days (up to 1000) instead of the newest 50, with a range filter (Last 30 days, Last 7 days, Today) and a search over everything loaded. Each check fetches more, so the automatic check is heavier: lengthen or switch it off in the Inbox card if it is slow. No new settings or permissions; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.2.1",
+      "date": "2026-12-03",
+      "notes": "Mail polish and a button for the update notice: HTML-only mail reads cleanly (image and tracker addresses hidden, other addresses shortened, with Show original text), a wider slide-in for opened mail, a plain Inbox search box, a tidier From addresses card, and Check now in Preferences. No new settings or permissions; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.2.0",
+      "date": "2026-12-03",
+      "notes": "Mail comfort and a width rule for wide windows: links and folded quotes in opened mail, plain sentences for mail errors, Cc and Bcc (20 recipients in total), Inbox search, and an Inbox that checks itself every 5 minutes by default (change it in the Inbox card). Sidebar and page now sit in one centred frame on very wide windows. A send webhook made before this release ignores Cc and Bcc. No new required settings; Update now installs it, and the updater is unchanged."
+    },
+    {
+      "version": "3.1.1",
+      "date": "2026-12-02",
+      "notes": "A fix: Update now no longer refuses an install that came from v3.0.0 because an install file such as the Caddyfile differs from the release's copy. Such files are now left as they are. No new settings, and nothing else to do. The updater is replaced first."
+    },
+    {
+      "version": "3.1.0",
+      "date": "2026-12-02",
+      "notes": "No new settings, and nothing to do. The Mail page can now change its From addresses in the browser: tick Change the From addresses (with Mail) for whoever may. The saved list wins over MAIL_FROM until you go back to it. Addresses must already exist at your mail provider. The updater is replaced first and now keeps the install files up to date; this release changes none of them. Mail errors name their cause. A copy with its own code: read docs/releases.md first."
+    },
+    {
+      "version": "3.0.0",
+      "date": "2026-12-01",
+      "notes": "A major release: the update button does not install it, and it needs a few steps by hand (README, \"Upgrading from v2 to v3\").\n\nThe operations pages (Overview, Services, Incidents, Events, Automations, Costs) are replaced by a medical practice example: Today, Appointments, Contacts and Revenue. The server sends each person only the sections of the pages they hold. Sample mail shows a mailbox that sends nothing.\n\nBy hand: back up config/ and data/; in config/settings.json replace nav and modules with the new pages; change the image lines in .env; set TZ in config/oneos.env; run ./install.sh; tick users again (ticks for removed pages do nothing) and replace access tokens that read /api/dashboard. Set TZ in config/oneos.env so that Today names the right day.\n\nNo new compose.yaml or install.sh: the ones from v2.2.0 work. A copy with its own operations backend should stay on v2.x. A copy with its own code: read docs/releases.md first."
+    },
+    {
+      "version": "2.2.0",
+      "date": "2026-12-01",
+      "notes": "Check before updating. Access tokens and users with Send mail but not Mail can no longer send: make a new token with both ticked first (it can then also read the inbox). The app can no longer be put in a frame.\n\nNot delivered by Update now: install.sh (compose.yaml is unchanged). Replace it with this release's and run it to get: removal of a switched-off updater, a check that this machine can reach the app, and the HTTPS port in the printed address.\n\nAlso: setup remembers a \"no\" to the update button; actions are ticked only with their page; Sign in again in place when a session ends; a dot on the icon-only sidebar; old images are removed after later updates. A copy with its own code: read docs/releases.md first."
+    },
+    {
+      "version": "2.1.0",
+      "date": "2026-12-01",
+      "notes": "The admin picks one theme for everyone. Everyone has Preferences, with their password there. The update card is at its top, with a marker in the sidebar. Sign out moved to the foot of the sidebar. Spacing and alignment fixes. A copy with its own code: read docs/releases.md first."
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-12-01",
+      "notes": "A major release: upgrade by hand. Get the new compose.yaml, install.sh, Caddyfile and .env.example, set the new image digest in .env (both digests with the update button on), and run ./install.sh. It asks how the app is reached and for an admin: sign-in replaces the access token. Details: docs/releases.md in your copy."
+    }
+  ]
+}
