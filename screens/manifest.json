@@ -6,7 +6,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "clinic/clinic-today-dark-1440.webp",
-    "bytes": 38088
+    "bytes": 38394
   },
   {
     "demo": "clinic",
@@ -24,7 +24,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "clinic/clinic-patients-dark-1440.webp",
-    "bytes": 39200
+    "bytes": 39010
   },
   {
     "demo": "clinic",
@@ -33,7 +33,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "clinic/prefs-dark-1440.webp",
-    "bytes": 21044
+    "bytes": 21048
   },
   {
     "demo": "clinic",
@@ -42,7 +42,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "clinic/clinic-today-dark-1024.webp",
-    "bytes": 24372
+    "bytes": 24336
   },
   {
     "demo": "clinic",
@@ -60,7 +60,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "clinic/clinic-patients-dark-1024.webp",
-    "bytes": 30676
+    "bytes": 30518
   },
   {
     "demo": "clinic",
@@ -69,7 +69,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "clinic/prefs-dark-1024.webp",
-    "bytes": 19828
+    "bytes": 19838
   },
   {
     "demo": "clinic",
@@ -78,7 +78,7 @@
     "theme": "dark",
     "width": 390,
     "file": "clinic/clinic-today-dark-390.webp",
-    "bytes": 15040
+    "bytes": 15132
   },
   {
     "demo": "clinic",
@@ -96,7 +96,7 @@
     "theme": "dark",
     "width": 390,
     "file": "clinic/clinic-patients-dark-390.webp",
-    "bytes": 19546
+    "bytes": 19424
   },
   {
     "demo": "clinic",
@@ -105,7 +105,7 @@
     "theme": "dark",
     "width": 390,
     "file": "clinic/prefs-dark-390.webp",
-    "bytes": 15050
+    "bytes": 15056
   },
   {
     "demo": "clinic",
@@ -114,7 +114,7 @@
     "theme": "light",
     "width": 1440,
     "file": "clinic/clinic-today-light-1440.webp",
-    "bytes": 40402
+    "bytes": 39862
   },
   {
     "demo": "clinic",
@@ -132,7 +132,7 @@
     "theme": "light",
     "width": 1440,
     "file": "clinic/clinic-patients-light-1440.webp",
-    "bytes": 39982
+    "bytes": 39794
   },
   {
     "demo": "clinic",
@@ -141,7 +141,7 @@
     "theme": "light",
     "width": 1440,
     "file": "clinic/prefs-light-1440.webp",
-    "bytes": 21230
+    "bytes": 21232
   },
   {
     "demo": "clinic",
@@ -150,7 +150,7 @@
     "theme": "light",
     "width": 1024,
     "file": "clinic/clinic-today-light-1024.webp",
-    "bytes": 25678
+    "bytes": 25550
   },
   {
     "demo": "clinic",
@@ -168,7 +168,7 @@
     "theme": "light",
     "width": 1024,
     "file": "clinic/clinic-patients-light-1024.webp",
-    "bytes": 31474
+    "bytes": 31142
   },
   {
     "demo": "clinic",
@@ -177,7 +177,7 @@
     "theme": "light",
     "width": 1024,
     "file": "clinic/prefs-light-1024.webp",
-    "bytes": 20352
+    "bytes": 20356
   },
   {
     "demo": "clinic",
@@ -186,7 +186,7 @@
     "theme": "light",
     "width": 390,
     "file": "clinic/clinic-today-light-390.webp",
-    "bytes": 15524
+    "bytes": 15538
   },
   {
     "demo": "clinic",
@@ -204,7 +204,7 @@
     "theme": "light",
     "width": 390,
     "file": "clinic/clinic-patients-light-390.webp",
-    "bytes": 20080
+    "bytes": 19848
   },
   {
     "demo": "clinic",
@@ -213,7 +213,7 @@
     "theme": "light",
     "width": 390,
     "file": "clinic/prefs-light-390.webp",
-    "bytes": 15168
+    "bytes": 15172
   },
   {
     "demo": "hospitality",
@@ -222,7 +222,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "hospitality/hospitality-overview-dark-1440.webp",
-    "bytes": 43656
+    "bytes": 44750
   },
   {
     "demo": "hospitality",
@@ -249,7 +249,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "hospitality/prefs-dark-1440.webp",
-    "bytes": 21564
+    "bytes": 21566
   },
   {
     "demo": "hospitality",
@@ -258,7 +258,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "hospitality/hospitality-overview-dark-1024.webp",
-    "bytes": 26448
+    "bytes": 27354
   },
   {
     "demo": "hospitality",
@@ -285,7 +285,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "hospitality/prefs-dark-1024.webp",
-    "bytes": 20492
+    "bytes": 20496
   },
   {
     "demo": "hospitality",
@@ -294,7 +294,7 @@
     "theme": "dark",
     "width": 390,
     "file": "hospitality/hospitality-overview-dark-390.webp",
-    "bytes": 16466
+    "bytes": 16558
   },
   {
     "demo": "hospitality",
@@ -321,7 +321,7 @@
     "theme": "dark",
     "width": 390,
     "file": "hospitality/prefs-dark-390.webp",
-    "bytes": 15466
+    "bytes": 15440
   },
   {
     "demo": "hospitality",
@@ -330,7 +330,7 @@
     "theme": "light",
     "width": 1440,
     "file": "hospitality/hospitality-overview-light-1440.webp",
-    "bytes": 45082
+    "bytes": 46272
   },
   {
     "demo": "hospitality",
@@ -357,7 +357,7 @@
     "theme": "light",
     "width": 1440,
     "file": "hospitality/prefs-light-1440.webp",
-    "bytes": 21794
+    "bytes": 21806
   },
   {
     "demo": "hospitality",
@@ -366,7 +366,7 @@
     "theme": "light",
     "width": 1024,
     "file": "hospitality/hospitality-overview-light-1024.webp",
-    "bytes": 27466
+    "bytes": 28218
   },
   {
     "demo": "hospitality",
@@ -393,7 +393,7 @@
     "theme": "light",
     "width": 1024,
     "file": "hospitality/prefs-light-1024.webp",
-    "bytes": 20920
+    "bytes": 20924
   },
   {
     "demo": "hospitality",
@@ -402,7 +402,7 @@
     "theme": "light",
     "width": 390,
     "file": "hospitality/hospitality-overview-light-390.webp",
-    "bytes": 16668
+    "bytes": 16748
   },
   {
     "demo": "hospitality",
@@ -429,7 +429,7 @@
     "theme": "light",
     "width": 390,
     "file": "hospitality/prefs-light-390.webp",
-    "bytes": 15710
+    "bytes": 15714
   },
   {
     "demo": "real-estate",
@@ -438,7 +438,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "real-estate/real-estate-overview-dark-1440.webp",
-    "bytes": 43106
+    "bytes": 44876
   },
   {
     "demo": "real-estate",
@@ -465,7 +465,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "real-estate/prefs-dark-1440.webp",
-    "bytes": 21812
+    "bytes": 21814
   },
   {
     "demo": "real-estate",
@@ -474,7 +474,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "real-estate/real-estate-overview-dark-1024.webp",
-    "bytes": 25564
+    "bytes": 26300
   },
   {
     "demo": "real-estate",
@@ -483,7 +483,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "real-estate/real-estate-listings-dark-1024.webp",
-    "bytes": 56880
+    "bytes": 57100
   },
   {
     "demo": "real-estate",
@@ -501,7 +501,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "real-estate/prefs-dark-1024.webp",
-    "bytes": 20676
+    "bytes": 20680
   },
   {
     "demo": "real-estate",
@@ -510,7 +510,7 @@
     "theme": "dark",
     "width": 390,
     "file": "real-estate/real-estate-overview-dark-390.webp",
-    "bytes": 15978
+    "bytes": 16056
   },
   {
     "demo": "real-estate",
@@ -537,7 +537,7 @@
     "theme": "dark",
     "width": 390,
     "file": "real-estate/prefs-dark-390.webp",
-    "bytes": 15314
+    "bytes": 15292
   },
   {
     "demo": "real-estate",
@@ -546,7 +546,7 @@
     "theme": "light",
     "width": 1440,
     "file": "real-estate/real-estate-overview-light-1440.webp",
-    "bytes": 44598
+    "bytes": 45548
   },
   {
     "demo": "real-estate",
@@ -555,7 +555,7 @@
     "theme": "light",
     "width": 1440,
     "file": "real-estate/real-estate-listings-light-1440.webp",
-    "bytes": 73868
+    "bytes": 73858
   },
   {
     "demo": "real-estate",
@@ -573,7 +573,7 @@
     "theme": "light",
     "width": 1440,
     "file": "real-estate/prefs-light-1440.webp",
-    "bytes": 22192
+    "bytes": 22190
   },
   {
     "demo": "real-estate",
@@ -582,7 +582,7 @@
     "theme": "light",
     "width": 1024,
     "file": "real-estate/real-estate-overview-light-1024.webp",
-    "bytes": 26666
+    "bytes": 27254
   },
   {
     "demo": "real-estate",
@@ -591,7 +591,7 @@
     "theme": "light",
     "width": 1024,
     "file": "real-estate/real-estate-listings-light-1024.webp",
-    "bytes": 60926
+    "bytes": 60932
   },
   {
     "demo": "real-estate",
@@ -609,7 +609,7 @@
     "theme": "light",
     "width": 1024,
     "file": "real-estate/prefs-light-1024.webp",
-    "bytes": 21212
+    "bytes": 21214
   },
   {
     "demo": "real-estate",
@@ -618,7 +618,7 @@
     "theme": "light",
     "width": 390,
     "file": "real-estate/real-estate-overview-light-390.webp",
-    "bytes": 16176
+    "bytes": 16224
   },
   {
     "demo": "real-estate",
@@ -645,7 +645,7 @@
     "theme": "light",
     "width": 390,
     "file": "real-estate/prefs-light-390.webp",
-    "bytes": 15490
+    "bytes": 15492
   },
   {
     "demo": "accounting",
@@ -654,7 +654,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "accounting/accounting-deadlines-dark-1440.webp",
-    "bytes": 40110
+    "bytes": 40600
   },
   {
     "demo": "accounting",
@@ -672,7 +672,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "accounting/accounting-retainers-dark-1440.webp",
-    "bytes": 42684
+    "bytes": 42700
   },
   {
     "demo": "accounting",
@@ -690,7 +690,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "accounting/accounting-deadlines-dark-1024.webp",
-    "bytes": 24236
+    "bytes": 24840
   },
   {
     "demo": "accounting",
@@ -708,7 +708,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "accounting/accounting-retainers-dark-1024.webp",
-    "bytes": 30820
+    "bytes": 30748
   },
   {
     "demo": "accounting",
@@ -717,7 +717,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "accounting/prefs-dark-1024.webp",
-    "bytes": 20054
+    "bytes": 20056
   },
   {
     "demo": "accounting",
@@ -726,7 +726,7 @@
     "theme": "dark",
     "width": 390,
     "file": "accounting/accounting-deadlines-dark-390.webp",
-    "bytes": 14856
+    "bytes": 14984
   },
   {
     "demo": "accounting",
@@ -744,7 +744,7 @@
     "theme": "dark",
     "width": 390,
     "file": "accounting/accounting-retainers-dark-390.webp",
-    "bytes": 21670
+    "bytes": 21898
   },
   {
     "demo": "accounting",
@@ -753,7 +753,7 @@
     "theme": "dark",
     "width": 390,
     "file": "accounting/prefs-dark-390.webp",
-    "bytes": 15128
+    "bytes": 15134
   },
   {
     "demo": "accounting",
@@ -762,7 +762,7 @@
     "theme": "light",
     "width": 1440,
     "file": "accounting/accounting-deadlines-light-1440.webp",
-    "bytes": 41738
+    "bytes": 42514
   },
   {
     "demo": "accounting",
@@ -780,7 +780,7 @@
     "theme": "light",
     "width": 1440,
     "file": "accounting/accounting-retainers-light-1440.webp",
-    "bytes": 43626
+    "bytes": 43664
   },
   {
     "demo": "accounting",
@@ -789,7 +789,7 @@
     "theme": "light",
     "width": 1440,
     "file": "accounting/prefs-light-1440.webp",
-    "bytes": 21340
+    "bytes": 21342
   },
   {
     "demo": "accounting",
@@ -798,7 +798,7 @@
     "theme": "light",
     "width": 1024,
     "file": "accounting/accounting-deadlines-light-1024.webp",
-    "bytes": 25408
+    "bytes": 26268
   },
   {
     "demo": "accounting",
@@ -816,7 +816,7 @@
     "theme": "light",
     "width": 1024,
     "file": "accounting/accounting-retainers-light-1024.webp",
-    "bytes": 31880
+    "bytes": 31890
   },
   {
     "demo": "accounting",
@@ -825,7 +825,7 @@
     "theme": "light",
     "width": 1024,
     "file": "accounting/prefs-light-1024.webp",
-    "bytes": 20312
+    "bytes": 20320
   },
   {
     "demo": "accounting",
@@ -834,7 +834,7 @@
     "theme": "light",
     "width": 390,
     "file": "accounting/accounting-deadlines-light-390.webp",
-    "bytes": 15116
+    "bytes": 15362
   },
   {
     "demo": "accounting",
@@ -852,7 +852,7 @@
     "theme": "light",
     "width": 390,
     "file": "accounting/accounting-retainers-light-390.webp",
-    "bytes": 22478
+    "bytes": 22328
   },
   {
     "demo": "accounting",
@@ -861,7 +861,7 @@
     "theme": "light",
     "width": 390,
     "file": "accounting/prefs-light-390.webp",
-    "bytes": 15330
+    "bytes": 15340
   },
   {
     "demo": "field-ops",
@@ -870,7 +870,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "field-ops/field-ops-dispatch-dark-1440.webp",
-    "bytes": 35772
+    "bytes": 36536
   },
   {
     "demo": "field-ops",
@@ -888,7 +888,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "field-ops/field-ops-contracts-dark-1440.webp",
-    "bytes": 37524
+    "bytes": 37740
   },
   {
     "demo": "field-ops",
@@ -897,7 +897,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "field-ops/prefs-dark-1440.webp",
-    "bytes": 21592
+    "bytes": 21594
   },
   {
     "demo": "field-ops",
@@ -906,7 +906,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "field-ops/field-ops-dispatch-dark-1024.webp",
-    "bytes": 23738
+    "bytes": 24464
   },
   {
     "demo": "field-ops",
@@ -924,7 +924,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "field-ops/field-ops-contracts-dark-1024.webp",
-    "bytes": 28704
+    "bytes": 28804
   },
   {
     "demo": "field-ops",
@@ -933,7 +933,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "field-ops/prefs-dark-1024.webp",
-    "bytes": 20476
+    "bytes": 20472
   },
   {
     "demo": "field-ops",
@@ -942,7 +942,7 @@
     "theme": "dark",
     "width": 390,
     "file": "field-ops/field-ops-dispatch-dark-390.webp",
-    "bytes": 14696
+    "bytes": 14798
   },
   {
     "demo": "field-ops",
@@ -960,7 +960,7 @@
     "theme": "dark",
     "width": 390,
     "file": "field-ops/field-ops-contracts-dark-390.webp",
-    "bytes": 19476
+    "bytes": 19684
   },
   {
     "demo": "field-ops",
@@ -969,7 +969,7 @@
     "theme": "dark",
     "width": 390,
     "file": "field-ops/prefs-dark-390.webp",
-    "bytes": 15328
+    "bytes": 15382
   },
   {
     "demo": "field-ops",
@@ -978,7 +978,7 @@
     "theme": "light",
     "width": 1440,
     "file": "field-ops/field-ops-dispatch-light-1440.webp",
-    "bytes": 37256
+    "bytes": 37202
   },
   {
     "demo": "field-ops",
@@ -996,7 +996,7 @@
     "theme": "light",
     "width": 1440,
     "file": "field-ops/field-ops-contracts-light-1440.webp",
-    "bytes": 38284
+    "bytes": 38218
   },
   {
     "demo": "field-ops",
@@ -1005,7 +1005,7 @@
     "theme": "light",
     "width": 1440,
     "file": "field-ops/prefs-light-1440.webp",
-    "bytes": 21736
+    "bytes": 21740
   },
   {
     "demo": "field-ops",
@@ -1014,7 +1014,7 @@
     "theme": "light",
     "width": 1024,
     "file": "field-ops/field-ops-dispatch-light-1024.webp",
-    "bytes": 24600
+    "bytes": 25108
   },
   {
     "demo": "field-ops",
@@ -1032,7 +1032,7 @@
     "theme": "light",
     "width": 1024,
     "file": "field-ops/field-ops-contracts-light-1024.webp",
-    "bytes": 29464
+    "bytes": 29340
   },
   {
     "demo": "field-ops",
@@ -1041,7 +1041,7 @@
     "theme": "light",
     "width": 1024,
     "file": "field-ops/prefs-light-1024.webp",
-    "bytes": 20762
+    "bytes": 20770
   },
   {
     "demo": "field-ops",
@@ -1050,7 +1050,7 @@
     "theme": "light",
     "width": 390,
     "file": "field-ops/field-ops-dispatch-light-390.webp",
-    "bytes": 15024
+    "bytes": 14954
   },
   {
     "demo": "field-ops",
@@ -1068,7 +1068,7 @@
     "theme": "light",
     "width": 390,
     "file": "field-ops/field-ops-contracts-light-390.webp",
-    "bytes": 19922
+    "bytes": 19838
   },
   {
     "demo": "field-ops",
@@ -1077,7 +1077,7 @@
     "theme": "light",
     "width": 390,
     "file": "field-ops/prefs-light-390.webp",
-    "bytes": 15548
+    "bytes": 15552
   },
   {
     "demo": "commerce",
@@ -1086,7 +1086,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "commerce/commerce-overview-dark-1440.webp",
-    "bytes": 40492
+    "bytes": 40690
   },
   {
     "demo": "commerce",
@@ -1113,7 +1113,7 @@
     "theme": "dark",
     "width": 1440,
     "file": "commerce/prefs-dark-1440.webp",
-    "bytes": 21594
+    "bytes": 21598
   },
   {
     "demo": "commerce",
@@ -1122,7 +1122,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "commerce/commerce-overview-dark-1024.webp",
-    "bytes": 26924
+    "bytes": 26582
   },
   {
     "demo": "commerce",
@@ -1149,7 +1149,7 @@
     "theme": "dark",
     "width": 1024,
     "file": "commerce/prefs-dark-1024.webp",
-    "bytes": 20408
+    "bytes": 20412
   },
   {
     "demo": "commerce",
@@ -1158,7 +1158,7 @@
     "theme": "dark",
     "width": 390,
     "file": "commerce/commerce-overview-dark-390.webp",
-    "bytes": 17526
+    "bytes": 17542
   },
   {
     "demo": "commerce",
@@ -1185,7 +1185,7 @@
     "theme": "dark",
     "width": 390,
     "file": "commerce/prefs-dark-390.webp",
-    "bytes": 15360
+    "bytes": 15366
   },
   {
     "demo": "commerce",
@@ -1194,7 +1194,7 @@
     "theme": "light",
     "width": 1440,
     "file": "commerce/commerce-overview-light-1440.webp",
-    "bytes": 42102
+    "bytes": 41928
   },
   {
     "demo": "commerce",
@@ -1221,7 +1221,7 @@
     "theme": "light",
     "width": 1440,
     "file": "commerce/prefs-light-1440.webp",
-    "bytes": 21840
+    "bytes": 21842
   },
   {
     "demo": "commerce",
@@ -1230,7 +1230,7 @@
     "theme": "light",
     "width": 1024,
     "file": "commerce/commerce-overview-light-1024.webp",
-    "bytes": 27962
+    "bytes": 27498
   },
   {
     "demo": "commerce",
@@ -1257,7 +1257,7 @@
     "theme": "light",
     "width": 1024,
     "file": "commerce/prefs-light-1024.webp",
-    "bytes": 20754
+    "bytes": 20760
   },
   {
     "demo": "commerce",
@@ -1266,7 +1266,7 @@
     "theme": "light",
     "width": 390,
     "file": "commerce/commerce-overview-light-390.webp",
-    "bytes": 17748
+    "bytes": 17694
   },
   {
     "demo": "commerce",
