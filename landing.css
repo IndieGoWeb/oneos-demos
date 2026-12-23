@@ -365,7 +365,7 @@ body {
 }
 
 /* ---- sales sections ---- */
-main:focus { outline: none; }
+main:focus, section:focus { outline: none; }
 .skip {
   position: absolute;
   left: 12px;

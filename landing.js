@@ -185,11 +185,17 @@
     });
   }
 
-  for (const trigger of document.querySelectorAll('[data-scroll-to]')) {
-    trigger.addEventListener('click', () => {
-      const id = trigger.dataset.scrollTo;
-      const target = id ? document.getElementById(id) : null;
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // Section links scroll without adding #section to the address; their href still serves visitors without scripts. CSS decides
+  // how the page scrolls (smooth, or not under reduced motion) and keeps the target clear of the header.
+  for (const link of document.querySelectorAll('a[href^="#"]')) {
+    link.addEventListener('click', (e) => {
+      const target = document.getElementById(link.getAttribute('href').slice(1));
+      if (!target || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      // keyboard users carry on from the section, as after following a # link
+      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+      target.scrollIntoView();
     });
   }
 
