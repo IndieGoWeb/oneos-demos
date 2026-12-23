@@ -15,4 +15,4 @@ Software for your daily work: appointments or orders, money, and what needs atte
 | Field service | [Helios Field Ops](https://indiegoweb.github.io/oneos-demos/field-ops/) |
 | E-commerce | [Veloce Commerce](https://indiegoweb.github.io/oneos-demos/commerce/) |
 
-The demos use made-up data and are in English; with our set-up you get the program in Greek.
+The demos use made-up data and are in English; with our set-up you get the program in German.

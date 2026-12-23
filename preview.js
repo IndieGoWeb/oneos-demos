@@ -12,7 +12,7 @@
     node.append(...kids);
     return node;
   };
-  const lang = () => window.oneosLang || 'el';
+  const lang = () => window.oneosLang || 'de';
   const getJson = (url) => fetch(url, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
   let data = null; // changelog.json

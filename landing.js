@@ -2,48 +2,48 @@
   const THEME_KEY = 'oneos-landing-theme';
   const VALID_THEMES = new Set(['system', 'light', 'dark']);
   const LANG_KEY = 'oneos-landing-lang';
-  const VALID_LANGS = new Set(['el', 'en']);
+  const VALID_LANGS = new Set(['de', 'en']);
 
   const TRANSLATIONS = {
-    el: {
-      'meta.title': 'OneOs — η επιχείρησή σας σε μία οθόνη, στον δικό σας server',
-      'meta.description': 'Πίνακας ελέγχου για την επιχείρησή σας, στον δικό σας server. Δοκιμάστε τα demos. Τον στήνουμε εμείς ή παίρνετε το κιτ.',
+    de: {
+      'meta.title': 'OneOs — Ihr Unternehmen auf einem Bildschirm, auf Ihrem eigenen Server',
+      'meta.description': 'Eine Steuerzentrale für Ihr Unternehmen, auf Ihrem eigenen Server. Testen Sie die Demos. Wir richten sie für Sie ein, oder Sie nehmen das Kit.',
       'nav.demos': 'Demos',
-      'nav.langAria': 'Γλώσσα',
-      'nav.themeAria': 'Θέμα',
-      'theme.system': 'Σύστημα',
-      'theme.light': 'Φωτεινό',
-      'theme.dark': 'Σκοτεινό',
-      'hero.h1': 'Η επιχείρησή σας σε μία οθόνη.',
-      'hero.h1b': 'Στον δικό σας server.',
-      'hero.desc': 'Το OneOs είναι πρόγραμμα για την καθημερινή δουλειά: ραντεβού ή παραγγελίες, χρήματα και όσα θέλουν προσοχή. Με την εγκατάσταση, το συνδέουμε με τα συστήματά σας και το στήνουμε εμείς.',
-      'demos.h2': 'Βρείτε το πιο κοντινό στη δουλειά σας',
-      'demos.sub': 'Παραδείγματα με φανταστικά δεδομένα. Τα demos και το πρόγραμμα είναι στα αγγλικά· με την εγκατάσταση το παραλαμβάνετε στα ελληνικά.',
-      'card.cta': 'Άνοιγμα demo',
-      'card.clinic.alt': 'Medora Clinic — ζωντανή οθόνη Επισκόπησης με μηνιαίες μπάρες χρέωσης και δείκτες υγείας της κλινικής',
-      'card.clinic.open': 'Άνοιγμα του ζωντανού demo Medora Clinic',
-      'card.clinic.badge': 'Υγεία',
-      'card.clinic.desc': 'Η σημερινή σειρά αναμονής, ραντεβού και χρεώσεις.',
-      'card.hospitality.alt': 'Aegean Stay Ops — ζωντανή οθόνη Επισκόπησης με μπάρες εσόδων ανά κανάλι, γράφημα μεριδίων και δείκτες ετοιμότητας',
-      'card.hospitality.open': 'Άνοιγμα του ζωντανού demo Aegean Stay Ops',
-      'card.hospitality.badge': 'Φιλοξενία',
-      'card.hospitality.desc': 'Κρατήσεις, καθαριότητα και έσοδα για δωμάτια και βίλες.',
-      'card.realEstate.alt': 'Meridian Estates — ζωντανή οθόνη Επισκόπησης με μπάρες από αιτήματα ως κλεισίματα, δακτύλιο ανά περιοχή και δείκτες pipeline',
-      'card.realEstate.open': 'Άνοιγμα του ζωντανού demo Meridian Estates',
-      'card.realEstate.badge': 'Ακίνητα',
-      'card.realEstate.desc': 'Ακίνητα, αγοραστές και υποδείξεις.',
-      'card.accounting.alt': 'Krono Advisory — οθόνη προθεσμιών με γράφημα υποβολών ανά ημέρα και μπάρες συνδρομών',
-      'card.accounting.open': 'Άνοιγμα του ζωντανού demo Krono Advisory',
-      'card.accounting.badge': 'Λογιστική',
-      'card.accounting.desc': 'Προθεσμίες, έγγραφα πελατών και πάγιες αμοιβές.',
-      'card.fieldOps.alt': 'Helios Field Ops — οθόνη αποστολών με γράφημα εργασιών ανά ημέρα και μηνιαίες μπάρες SLA',
-      'card.fieldOps.open': 'Άνοιγμα του ζωντανού demo Helios Field Ops',
-      'card.fieldOps.badge': 'Τεχνικά Συνεργεία',
-      'card.fieldOps.desc': 'Εργασίες, συνεργεία και χάρτης εγκαταστάσεων.',
-      'card.commerce.alt': 'Veloce Commerce — ζωντανή οθόνη Επισκόπησης με καμπύλη εσόδων 30 ημερών, δείκτες εκτέλεσης και μπάρες παραγγελιών ανά κανάλι',
-      'card.commerce.open': 'Άνοιγμα του ζωντανού demo Veloce Commerce',
-      'card.commerce.badge': 'Ηλεκτρονικό Εμπόριο',
-      'card.commerce.desc': 'Παραγγελίες, απόθεμα και έσοδα.',
+      'nav.langAria': 'Sprache',
+      'nav.themeAria': 'Design',
+      'theme.system': 'System',
+      'theme.light': 'Hell',
+      'theme.dark': 'Dunkel',
+      'hero.h1': 'Ihr Unternehmen auf einem Bildschirm.',
+      'hero.h1b': 'Auf Ihrem eigenen Server.',
+      'hero.desc': 'OneOs ist Software für Ihren Arbeitsalltag: Termine oder Bestellungen, Geld und alles, was Aufmerksamkeit braucht. Wenn wir die Einrichtung übernehmen, verbinden wir es mit Ihren Systemen und installieren es für Sie.',
+      'demos.h2': 'Finden Sie, was Ihrem Betrieb am nächsten kommt',
+      'demos.sub': 'Beispiele mit erfundenen Daten. Die Demos und das Programm sind auf Englisch; mit unserer Einrichtung erhalten Sie es auf Deutsch.',
+      'card.cta': 'Demo öffnen',
+      'card.clinic.alt': 'Medora Clinic — Übersicht mit monatlichen Abrechnungsbalken und Kennzahlen der Praxis',
+      'card.clinic.open': 'Live-Demo Medora Clinic öffnen',
+      'card.clinic.badge': 'Gesundheit',
+      'card.clinic.desc': 'Die heutige Warteschlange, Termine und Abrechnung.',
+      'card.hospitality.alt': 'Aegean Stay Ops — Übersicht mit Umsatzbalken je Kanal, Ringdiagramm und Anzeigen zur Bezugsfertigkeit',
+      'card.hospitality.open': 'Live-Demo Aegean Stay Ops öffnen',
+      'card.hospitality.badge': 'Gastgewerbe',
+      'card.hospitality.desc': 'Buchungen, Reinigung und Umsatz für Zimmer und Villen.',
+      'card.realEstate.alt': 'Meridian Estates — Übersicht mit Balken von der Anfrage bis zum Abschluss, Ringdiagramm nach Region und Pipeline-Anzeigen',
+      'card.realEstate.open': 'Live-Demo Meridian Estates öffnen',
+      'card.realEstate.badge': 'Immobilien',
+      'card.realEstate.desc': 'Objekte, Kaufinteressenten und Besichtigungen.',
+      'card.accounting.alt': 'Krono Advisory — Fristenansicht mit Einreichungen nach Fälligkeit und monatlichen Honorarbalken',
+      'card.accounting.open': 'Live-Demo Krono Advisory öffnen',
+      'card.accounting.badge': 'Buchhaltung',
+      'card.accounting.desc': 'Fristen, Mandantenunterlagen und Pauschalhonorare.',
+      'card.fieldOps.alt': 'Helios Field Ops — Einsatzplanung mit Aufträgen je Tag und monatlichen SLA-Balken',
+      'card.fieldOps.open': 'Live-Demo Helios Field Ops öffnen',
+      'card.fieldOps.badge': 'Außendienst',
+      'card.fieldOps.desc': 'Aufträge, Teams und eine Karte der Standorte.',
+      'card.commerce.alt': 'Veloce Commerce — Übersicht mit 30-Tage-Umsatzkurve, Anzeigen zur Auftragsabwicklung und Bestellbalken je Kanal',
+      'card.commerce.open': 'Live-Demo Veloce Commerce öffnen',
+      'card.commerce.badge': 'Onlinehandel',
+      'card.commerce.desc': 'Bestellungen, Lager und Umsatz.',
     },
     en: {
       'meta.title': 'OneOs — your business on one screen, on your own server',
@@ -58,7 +58,7 @@
       'hero.h1b': 'On your own server.',
       'hero.desc': 'OneOs is software for your daily work: appointments or orders, money, and what needs attention. With our set-up, we connect it to your systems and install it for you.',
       'demos.h2': 'Find the one closest to your business',
-      'demos.sub': 'Examples with made-up data. The demos and the program are in English; with our set-up you get it in Greek.',
+      'demos.sub': 'Examples with made-up data. The demos and the program are in English; with our set-up you get it in German.',
       'card.cta': 'Open the demo',
       'card.clinic.alt': 'Medora Clinic — live Overview dashboard with monthly billing bars and clinic health gauges',
       'card.clinic.open': 'Open Medora Clinic live demo',
@@ -87,9 +87,9 @@
     },
   };
 
-  // Newer sections keep their strings in landing-more.js (el, en), laid over these.
+  // Newer sections keep their strings in landing-more.js (de, en), laid over these.
   const MORE = window.ONEOS_MORE || {};
-  for (const lang of ['el', 'en']) Object.assign(TRANSLATIONS[lang], MORE[lang] || {});
+  for (const lang of ['de', 'en']) Object.assign(TRANSLATIONS[lang], MORE[lang] || {});
 
 
   const root = document.documentElement;
@@ -119,14 +119,14 @@
   function readLang() {
     try {
       const saved = localStorage.getItem(LANG_KEY);
-      return saved && VALID_LANGS.has(saved) ? saved : 'el';
+      return saved && VALID_LANGS.has(saved) ? saved : 'de';
     } catch {
-      return 'el';
+      return 'de';
     }
   }
 
   function applyLanguage(lang) {
-    const targetLang = VALID_LANGS.has(lang) ? lang : 'el';
+    const targetLang = VALID_LANGS.has(lang) ? lang : 'de';
     const dict = { ...TRANSLATIONS.en, ...TRANSLATIONS[targetLang] };
     root.lang = targetLang;
     if (dict['meta.title']) {
