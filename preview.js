@@ -64,7 +64,7 @@
   const MAP_FIRST = 'field-ops';
   let maps = false;
   const pv = {
-    demo: 'clinic', size: 1440, theme: null, accent: null, style: null,
+    demo: 'clinic', size: window.innerWidth < 1100 ? 1024 : 1440, theme: null, accent: null, style: null,
     frame: $('#pv-frame'), stage: $('#pv-stage'), box: $('#pv-frame-box'), map: $('#pv-map'), note: $('#pv-note'), usable: true, foreign: false,
   };
   const baseOf = (demo) => new URL(`./${demo}/`, location.href).pathname; // the demo's build base path, which it adds to its storage keys

@@ -341,21 +341,13 @@ body {
   background: color-mix(in srgb, var(--card-accent, var(--accent)) 22%, var(--glass-2));
 }
 
-.footer {
-  margin-top: 40px;
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  color: var(--mute);
-  font-size: 12.5px;
+@media (max-width: 700px) {
+  .values { grid-template-columns: minmax(0, 1fr); }
 }
 
-@media (max-width: 860px) {
-  .grid, .values { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 600px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .frame-img { aspect-ratio: 16 / 9; }
 }
 
 @media (max-width: 760px) {
@@ -364,8 +356,11 @@ body {
 
 @media (max-width: 640px) {
   .hero { padding: 28px 0; }
-  .nav-actions { width: 100%; justify-content: space-between; gap: 8px; }
-  .nav-select { flex: 1 1 auto; padding: 7px 26px 7px 11px; font-size: 12.5px; }
+  .nav { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+  .nav-actions { display: contents; }
+  .brand { grid-area: 1 / 1; }
+  .cta.small { grid-area: 1 / 2; justify-self: end; }
+  .nav-select { width: 100%; min-width: 0; padding: 7px 26px 7px 11px; }
   .cta { white-space: normal; text-align: center; }
 }
 
@@ -498,8 +493,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .faq summary { cursor: pointer; padding: 13px 0; font-weight: 600; font-size: 14.5px; }
 .faq p { margin: 0 0 14px; color: var(--mute); font-size: 14px; max-width: 72ch; }
 
-.seller { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--ink); }
-.footer { row-gap: 8px; }
+.footer { margin-top: 56px; border-top: 1px solid var(--line); color: var(--mute); font-size: 12.5px; }
+.foot-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+.seller { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; color: var(--ink); font-size: 14px; }
+.seller a, .foot-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 24px; font: 13px var(--mono); }
+.foot-links a { color: var(--ink); text-decoration: none; }
+.foot-links a:hover { color: var(--link); }
+.footer p { margin: 0 0 10px; max-width: 92ch; line-height: 1.6; }
+.footer .foot-end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; max-width: none; margin: 16px 0 0; }
 
 @media (max-width: 640px) {
   .tiers { grid-template-columns: minmax(0, 1fr); }
@@ -516,4 +518,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 @media (forced-colors: active) {
   .chip[aria-pressed="true"], .swatch-btn[aria-pressed="true"] { outline: 2px solid Highlight; }
+}
+
+/* fingers need more than a pointer does */
+@media (pointer: coarse) {
+  .nav-link, .nav-select, .cta.small, .chip, .pv-more summary { min-height: 44px; }
+  .nav-link, .pv-more summary { display: inline-flex; align-items: center; }
+  .swatch-btn { width: 44px; height: 44px; }
+  .seller a, .foot-links a { min-height: 44px; }
+}
+@media (pointer: coarse) and (max-width: 760px) {
+  .nav-link { display: none; }
+}
+
+/* the narrowest phones: "OneOs" drops under the wordmark instead of running into the contact button */
+@media (max-width: 359px) {
+  .brand { flex-wrap: wrap; row-gap: 0; }
 }

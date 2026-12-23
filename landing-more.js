@@ -87,6 +87,9 @@ window.ONEOS_MORE = {
     'seller.h': 'Kontakt',
     'footer.copy': '© IndieGoWeb Ltd',
     'footer.disclaimer': 'Die Demos verwenden erfundene Daten.',
+    'footer.legalAria': 'Rechtliches',
+    'footer.policy': 'Datenschutz (Englisch)',
+    'footer.terms': 'Nutzungsbedingungen (Englisch)',
     'footer.privacy': 'Keine Tracker und keine Cookies. Die Seite wird bei GitHub Pages gehostet, das Ihre IP-Adresse erhält. Die Karte von OpenStreetMap lädt erst, wenn Sie auf „Karte laden“ klicken oder eine Demo mit Karte öffnen. Ihr Browser speichert Sprache, Design, die Auswahl der Vorschau und die Einstellungen der Demo (oneos-branding, eingeklappte Seitenleiste).',
   },
   en: {
@@ -175,6 +178,9 @@ window.ONEOS_MORE = {
     'seller.h': 'Contact',
     'footer.copy': '© IndieGoWeb Ltd',
     'footer.disclaimer': 'The demos use made-up data.',
+    'footer.legalAria': 'Legal',
+    'footer.policy': 'Privacy',
+    'footer.terms': 'Terms',
     'footer.privacy': 'No trackers or cookies. The page is hosted on GitHub Pages, which receives your IP address. The OpenStreetMap map loads only after you click “Load the map” or open a demo with a map. Your browser keeps your language, theme, preview choices and the demo\'s settings (oneos-branding, collapsed sidebar).',
   },
 };
