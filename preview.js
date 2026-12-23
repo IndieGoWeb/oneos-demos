@@ -1,13 +1,10 @@
-// The sales sections: live preview, screen tour, offer (prices, seller), spec list and changelog.
-// Everything it shows comes from files beside the page: changelog.json (scripts/build-changelog.mjs), offer.json (the owner's),
-// screens/manifest.json (scripts/capture-screens.mjs) and each built demo's settings.json. It sets no cookies and sends nothing anywhere.
+// The sales sections: live preview and offer (prices, seller).
+// Everything it shows comes from files beside the page: changelog.json (scripts/build-changelog.mjs) and offer.json (the owner's).
+// It sets no cookies and sends nothing anywhere.
 (() => {
-  // each demo's name and pages, read from the settings.json its build serves (which demos there are is the page's own tabs)
-  const DEMOS = {};
-  const PAGES = {};
-  const { HEIGHT, matrixCell, spec, tour } = window.oneosRender;
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+  const HEIGHT = { 1440: 900, 1024: 768, 390: 844 }; // the frame's viewport for each width
   const t = (key) => (window.oneosT ? window.oneosT(key) : key);
   const el = (tag, attrs = {}, ...kids) => {
     const node = document.createElement(tag);
@@ -16,38 +13,11 @@
     return node;
   };
   const lang = () => window.oneosLang || 'el';
-  const theme = () => document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
   const getJson = (url) => fetch(url, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
   let data = null; // changelog.json
   let offer = null;
-  let screens = null; // screens/manifest.json
   const renderers = []; // run again when the language changes
-
-  // ---- spec list and changelog ----
-  function renderSpec() {
-    const list = $('#spec');
-    if (!list || !data) return;
-    const f = data.facts;
-    const nf = new Intl.NumberFormat(lang());
-    for (const node of $$('[data-fact]')) if (f[node.dataset.fact] != null) node.textContent = nf.format(f[node.dataset.fact]);
-    list.innerHTML = spec(f, t, lang());
-  }
-  renderers.push(renderSpec);
-
-  function renderChangelog() {
-    const main = $('#changelog-list');
-    const old = $('#changelog-old-list');
-    if (!main || !old) return;
-    if (!data) { main.replaceChildren(el('li', {}, t('chg.error'))); return; }
-    const fmt = new Intl.DateTimeFormat(lang(), { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
-    const item = (r) => el('li', {}, el('h3', {}, el('span', { class: 'ver' }, `v${r.version}`), ' ',
-      r.date ? el('time', { datetime: r.date }, fmt.format(new Date(`${r.date}T00:00:00Z`))) : el('span', {}, t('chg.nodate'))), el('p', { lang: 'en' }, r.notes));
-    main.replaceChildren(...data.releases.slice(0, 5).map(item));
-    old.replaceChildren(...data.releases.slice(5).map(item));
-    $('#changelog-older').hidden = data.releases.length <= 5;
-  }
-  renderers.push(renderChangelog);
 
   // ---- offer: prices, buy buttons, seller; never a price the owner has not set ----
   const httpsUrl = (u) => { try { return new URL(u).protocol === 'https:' ? u : null; } catch { return null; } };
@@ -59,10 +29,8 @@
       if (typeof p !== 'number' || !Number.isFinite(p) || p < 0 || !currencyOk(offer?.currency)) return null;
       try { return new Intl.NumberFormat(lang(), { style: 'currency', currency: offer.currency, maximumFractionDigits: 0 }).format(p); } catch { return null; }
     };
-    let anyPrice = false;
     for (const node of $$('[data-price]')) {
       const shown = money(node.dataset.price);
-      anyPrice ||= shown != null;
       node.textContent = shown ?? t('price.later');
       node.classList.toggle('later', shown == null);
     }
@@ -73,10 +41,6 @@
       buy.hidden = !show;
       if (show) buy.href = url;
     }
-    const status = $('#sales-status');
-    const open = anyPrice && Boolean(httpsUrl(offer?.checkoutUrl) || Object.values(tiers).some((x) => httpsUrl(x?.checkoutUrl)));
-    status.hidden = open;
-    status.textContent = open ? '' : t('sales.closed');
     // seller block: only what the owner filled in
     const s = offer?.seller;
     const lines = typeof s === 'string' ? [s] : s && typeof s === 'object' ? [s.name, s.address, s.registration, s.vat].filter((x) => typeof x === 'string' && x) : [];
@@ -86,27 +50,13 @@
     const a = $('#seller-mail');
     a.hidden = !mail;
     if (mail) { a.href = `mailto:${mail}`; a.textContent = mail; }
+    // the contact buttons open a draft in the page's language
+    for (const link of $$('[data-mail]')) {
+      link.hidden = !mail;
+      if (mail) link.href = `mailto:${mail}?subject=${encodeURIComponent(t('contact.subject'))}&body=${encodeURIComponent(t('contact.body'))}`;
+    }
   }
   renderers.push(renderOffer);
-
-  function renderMatrix() {
-    for (const cell of $$('td[data-mx]')) cell.innerHTML = matrixCell(cell.dataset.mx === 'y', t);
-  }
-  renderers.push(renderMatrix);
-
-  // ---- screen tour ----
-  let tourDemo = 'clinic';
-  function renderTour() {
-    const list = $('#tour-list');
-    if (!list) return;
-    const pdf = $('#tour-pdf');
-    if (pdf) { pdf.href = `./pdf/${tourDemo}.pdf`; pdf.textContent = `${t('tour.pdf')}: ${DEMOS[tourDemo]}`; }
-    for (const b of $$('#tour-tabs [data-demo]')) b.setAttribute('aria-pressed', String(b.dataset.demo === tourDemo));
-    list.innerHTML = tour({ demo: tourDemo, name: DEMOS[tourDemo], pages: PAGES[tourDemo] ?? [], screens, theme: theme(), t });
-  }
-  renderers.push(renderTour);
-  for (const b of $$('#tour-tabs [data-demo]')) b.addEventListener('click', () => { tourDemo = b.dataset.demo; renderTour(); });
-  new MutationObserver(renderTour).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
   // ---- live preview: write the demo's own browser storage, then reload its frame ----
   // Map tiles come from OpenStreetMap, which then sees the visitor's IP address, so none is asked for before "Load the map".
@@ -291,18 +241,11 @@
   function renderAll() { for (const r of renderers) r(); }
   document.addEventListener('oneos-lang', renderAll);
 
-  const readDemos = Promise.all($$('#tour-tabs [data-demo]').map(async ({ dataset: { demo } }) => {
-    const settings = await getJson(`./${demo}/settings.json`);
-    DEMOS[demo] = settings?.name ?? demo;
-    PAGES[demo] = (settings?.nav ?? []).flatMap(([, ids]) => ids);
-  }));
-
-  Promise.all([getJson('./changelog.json'), getJson('./offer.json'), getJson('./screens/manifest.json'), readDemos]).then(([d, o, s]) => {
+  Promise.all([getJson('./changelog.json'), getJson('./offer.json')]).then(([d, o]) => {
     data = d;
     offer = o;
-    screens = Array.isArray(s) ? s : null;
-    if (data) window.oneosFacts(data.facts); // fills the counts in the strings, then renders (oneos-lang)
     if (data) initPreview();
-    else { const pvEl = $('.pv'); if (pvEl) pvEl.hidden = true; renderAll(); }
+    else $('.pv').hidden = true;
+    renderAll();
   });
 })();
