@@ -535,3 +535,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (max-width: 359px) {
   .brand { flex-wrap: wrap; row-gap: 0; }
 }
+
+#faq .section-head { text-align: center; }
+.faq { margin-inline: auto; }
+
+/* the header stays: a band the width of the window behind it, and anchors stop below it */
+html { scroll-padding-top: 84px; }
+.wrap { padding-top: 0; }
+.nav { position: sticky; top: 0; z-index: 5; padding: 16px 0; margin-bottom: 8px; }
+.nav::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+/* below this the links would wrap onto a second row and make the header twice as tall */
+@media (max-width: 999px) { .nav-link { display: none; } }
+/* on phones the two menus are a row above the wordmark, which scrolls away; only the wordmark and Contact stay */
+@media (max-width: 640px) {
+  html { scroll-padding-top: 76px; }
+  .nav { row-gap: 10px; padding: 10px 0; top: -54px; } /* 54px: the menus' 44px and the gap */
+  .nav-select { grid-row: 1; height: 44px; }
+  .brand { grid-area: 2 / 1; }
+  .cta.small { grid-area: 2 / 2; }
+}
