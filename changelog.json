@@ -1,13 +1,13 @@
 {
   "facts": {
-    "version": "3.16.0",
+    "version": "3.17.0",
     "node": "24.x",
     "runtimeDependencies": 11,
     "modules": 11,
     "demos": 6,
     "lightDemos": 3,
     "darkDemos": 3,
-    "releases": 28,
+    "releases": 29,
     "firstRelease": "2026-12-01",
     "unitTestFiles": 96,
     "browserSpecFiles": 15
@@ -57,6 +57,11 @@
     }
   },
   "releases": [
+    {
+      "version": "3.17.0",
+      "date": "2026-12-25",
+      "notes": "The app now uses the Inter font in English, Greek and German, shipped with the app itself. Preferences is as wide as the other pages and its cards rearrange with the window. A patched dependency is included."
+    },
     {
       "version": "3.16.0",
       "date": "2026-12-25",
