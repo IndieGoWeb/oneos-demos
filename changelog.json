@@ -1,16 +1,16 @@
 {
   "facts": {
-    "version": "3.13.0",
+    "version": "3.16.0",
     "node": "24.x",
-    "runtimeDependencies": 9,
+    "runtimeDependencies": 11,
     "modules": 11,
     "demos": 6,
     "lightDemos": 3,
     "darkDemos": 3,
-    "releases": 25,
+    "releases": 28,
     "firstRelease": "2026-12-01",
-    "unitTestFiles": 87,
-    "browserSpecFiles": 13
+    "unitTestFiles": 96,
+    "browserSpecFiles": 15
   },
   "preview": {
     "prefsKey": "oneos-prefs",
@@ -57,6 +57,21 @@
     }
   },
   "releases": [
+    {
+      "version": "3.16.0",
+      "date": "2026-12-25",
+      "notes": "Security fix: opening a crafted email could freeze or crash the server or block mail, so please update. Also: both themes now have a neutral black, grey and white look (your accent colour is unchanged), HTML-only mail is easier to read, and Preferences lines up with the other pages."
+    },
+    {
+      "version": "3.15.0",
+      "date": "2026-12-25",
+      "notes": "New: an optional Data page shows webhook data as a table with figures and a chart, and kept data can be deleted. It stays off until you turn it on. Before updating: the app pauses for a moment while data is backed up, so a webhook sender that does not retry loses what it sends then. Amounts in a few currencies, such as HUF or IDR, may now show with two decimals (IQD three), so smaller than some browsers showed them; EUR, GBP and USD are unchanged."
+    },
+    {
+      "version": "3.14.0",
+      "date": "2026-12-24",
+      "notes": "OneOs now speaks Greek and German: the interface, messages, numbers and dates. Your install stays in English until you choose: add \"language\": \"el\" or \"de\" to config/settings.json and restart. New installs are asked at setup. No change to data/, and Update now installs it."
+    },
     {
       "version": "3.13.0",
       "date": "2026-12-22",
