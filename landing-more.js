@@ -4,7 +4,7 @@ window.ONEOS_MORE = {
   de: {
     'data.h2': 'Sehen, was Ihre Automatisierungen senden',
     'data.sub': 'Zahlungen, Anfragen, Buchungen und Bestellungen als Tabelle, Kennzahlen und Diagramm. Die Felder wählen Sie im Browser aus, ohne Code.',
-    'data.alt': 'Seite „Daten“: Anzahl und Summe der Zahlungen mit Veränderung zum Vorzeitraum, Balkendiagramm je Tag und Tabelle',
+    'data.alt': 'Seite „Daten“: Anzahl und Summe der Zahlungen mit Veränderung zum Vorzeitraum und Balkendiagramm je Tag',
     'data.note': 'Echte Seite des Programms mit erfundenen Daten. Dafür muss Ihre Software oder Automatisierung (zum Beispiel n8n) jeden Datensatz als einfaches (flaches) JSON mit Typ und ID an eine Adresse senden. Die unveränderten Webhooks von Diensten wie Stripe müssen vorher umgewandelt werden. Für OneOs brauchen Sie außerdem einen eigenen, dauerhaft laufenden Server mit Webadresse (HTTPS). Die Datensätze bleiben auf diesem Server.',
     'nav.skip': 'Zum Inhalt springen',
     'nav.sectionsAria': 'Abschnitte',
@@ -99,7 +99,7 @@ window.ONEOS_MORE = {
   en: {
     'data.h2': 'See what your automations send',
     'data.sub': 'Payments, enquiries, bookings and orders as a table, figures and a chart. You pick the fields in the browser, without code.',
-    'data.alt': 'The Data page: number and sum of payments with the change on the period before, a bar chart by day and a table',
+    'data.alt': 'The Data page: number and sum of payments with the change on the period before and a bar chart by day',
     'data.note': 'The program’s real page, with made-up data. It needs software or an automation (such as n8n) that sends each record to an address as simple (flat) JSON with a type and an id. The raw webhooks of services such as Stripe have to be converted first. OneOs also needs your own always-on server with a web address (HTTPS). The records stay on that server.',
     'nav.skip': 'Skip to content',
     'nav.sectionsAria': 'Sections',

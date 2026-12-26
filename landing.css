@@ -399,6 +399,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .fine { color: var(--mute); font-size: 13px; max-width: 80ch; margin: 12px 0 0; }
 
 /* the Data page picture, in the page's language */
+#data .fine { max-width: none; }
 .data-shot { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--solid); }
 .data-shot img { display: block; width: 100%; height: auto; }
 html:not([lang="en"]) .data-shot .shot-en, html[lang="en"] .data-shot .shot-de { display: none; }
