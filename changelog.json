@@ -1,13 +1,13 @@
 {
   "facts": {
-    "version": "3.19.0",
+    "version": "3.19.1",
     "node": "24.x",
     "runtimeDependencies": 11,
     "modules": 11,
     "demos": 6,
     "lightDemos": 3,
     "darkDemos": 3,
-    "releases": 31,
+    "releases": 32,
     "firstRelease": "2026-12-01",
     "unitTestFiles": 101,
     "browserSpecFiles": 16
@@ -57,6 +57,11 @@
     }
   },
   "releases": [
+    {
+      "version": "3.19.1",
+      "date": "2026-12-26",
+      "notes": "A corrected Greek heading on the Data page: the sum card now reads \"Σύνολο: {field name}\"."
+    },
     {
       "version": "3.19.0",
       "date": "2026-12-26",
