@@ -398,6 +398,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 #demos { scroll-margin-top: 16px; }
 .fine { color: var(--mute); font-size: 13px; max-width: 80ch; margin: 12px 0 0; }
 
+/* the Data page picture, in the page's language */
+.data-shot { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--solid); }
+.data-shot img { display: block; width: 100%; height: auto; }
+html:not([lang="en"]) .data-shot .shot-en, html[lang="en"] .data-shot .shot-de { display: none; }
+
 /* controls */
 .pv {
   background: var(--glass);
@@ -500,8 +505,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .foot-links { display: flex; flex-wrap: wrap; gap: 4px 24px; font: 13px var(--mono); }
 .foot-links a { color: var(--ink); text-decoration: none; }
 .foot-links a:hover { color: var(--link); }
-.footer p { margin: 0 0 10px; max-width: 92ch; line-height: 1.6; }
-.footer .foot-end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; max-width: none; margin: 16px 0 0; }
+.footer p { margin: 0 0 10px; line-height: 1.6; }
+.footer .foot-end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; margin: 16px 0 0; }
 
 @media (max-width: 640px) {
   .tiers { grid-template-columns: minmax(0, 1fr); }
@@ -525,7 +530,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .nav-link, .nav-select, .cta.small, .chip, .pv-more summary { min-height: 44px; }
   .nav-link, .pv-more summary { display: inline-flex; align-items: center; }
   .swatch-btn { width: 44px; height: 44px; }
-  .seller a, .foot-links a { min-height: 44px; }
+  .seller a, .foot-links a, .brand a { min-height: 44px; }
+  .foot-links a { min-width: 44px; }
 }
 @media (pointer: coarse) and (max-width: 760px) {
   .nav-link { display: none; }

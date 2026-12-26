@@ -1,16 +1,16 @@
 {
   "facts": {
-    "version": "3.17.0",
+    "version": "3.19.0",
     "node": "24.x",
     "runtimeDependencies": 11,
     "modules": 11,
     "demos": 6,
     "lightDemos": 3,
     "darkDemos": 3,
-    "releases": 29,
+    "releases": 31,
     "firstRelease": "2026-12-01",
-    "unitTestFiles": 96,
-    "browserSpecFiles": 15
+    "unitTestFiles": 101,
+    "browserSpecFiles": 16
   },
   "preview": {
     "prefsKey": "oneos-prefs",
@@ -57,6 +57,16 @@
     }
   },
   "releases": [
+    {
+      "version": "3.19.0",
+      "date": "2026-12-26",
+      "notes": "Mail now opens as plain text. Formatted mail and its internet images are off until an admin ticks them for a user: \"See formatted mail\" and \"Load internet images\". Admins have both. Other users and access tokens lose the formatted view until ticked."
+    },
+    {
+      "version": "3.18.0",
+      "date": "2026-12-25",
+      "notes": "HTML mail now opens formatted, with a switch to the text view; remote pictures load only when you press Load images. The server also refuses a picture that another site asks it for. A copy kept as source code runs npm install after updating; there is no new runtime dependency."
+    },
     {
       "version": "3.17.0",
       "date": "2026-12-25",
