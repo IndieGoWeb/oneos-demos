@@ -7,7 +7,7 @@
   const TRANSLATIONS = {
     de: {
       'meta.title': 'OneOs — Ihr Unternehmen auf einem Bildschirm, auf Ihrem eigenen Server',
-      'meta.description': 'Eine Steuerzentrale für Ihr Unternehmen, auf Ihrem eigenen Server. Testen Sie die Demos. Wir richten sie für Sie ein, oder Sie nehmen das Kit.',
+      'meta.description': 'Eine Steuerzentrale für Ihr Unternehmen, auf Ihrem eigenen Server. Testen Sie die Demos. Wir richten sie für Sie ein, oder Sie installieren die App selbst.',
       'nav.demos': 'Demos',
       'nav.langAria': 'Sprache',
       'nav.themeAria': 'Design',
@@ -47,7 +47,7 @@
     },
     en: {
       'meta.title': 'OneOs — your business on one screen, on your own server',
-      'meta.description': 'A control panel for your business, on your own server. Try the demos. We set it up for you, or you take the kit.',
+      'meta.description': 'A control panel for your business, on your own server. Try the demos. We set it up for you, or you install the app yourself.',
       'nav.demos': 'Demos',
       'nav.langAria': 'Language',
       'nav.themeAria': 'Theme',
