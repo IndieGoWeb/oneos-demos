@@ -9,7 +9,7 @@
   <script>
     try {
       // keyed as storageKey in src/ui/stored.ts: under a base path, the name and the path
-      var base = '/oneos-demos/commerce/';
+      var base = '/commerce/';
       var key = function (name) { return base === '/' ? name : name + ':' + base; };
       var saved = JSON.parse(localStorage.getItem(key('oneos-prefs')) || '{}') || {};
       var install = JSON.parse(localStorage.getItem(key('oneos-accent')) || '{}') || {};
@@ -20,8 +20,8 @@
       if (/^#[0-9a-f]{6}$/i.test(accent)) document.documentElement.style.setProperty('--accent', accent);
     } catch (e) { /* storage blocked: the app sets the theme when it starts */ }
   </script>
-  <script type="module" crossorigin src="/oneos-demos/commerce/assets/index-B9pUxs_o.js"></script>
-  <link rel="stylesheet" crossorigin href="/oneos-demos/commerce/assets/index-BXz_qeGL.css">
+  <script type="module" crossorigin src="/commerce/assets/index-Cg_zd0fM.js"></script>
+  <link rel="stylesheet" crossorigin href="/commerce/assets/index-DU2A9dQv.css">
 </head>
 <body>
   <div id="root"></div>
