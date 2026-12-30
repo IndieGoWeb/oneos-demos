@@ -2,28 +2,63 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Redirecting…</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>This page does not exist. — OneOs</title>
   <script>
+    // a demo's own address (/clinic/prefs) has no file here: hand it to that demo. Anything else is a real 404.
     (function () {
       var slugs = ['clinic', 'hospitality', 'real-estate', 'accounting', 'field-ops', 'commerce'];
-      var prefix = '/';
-      var p = location.pathname;
-      if (p.indexOf(prefix) === 0) {
-        var rest = p.slice(prefix.length);
-        var slash = rest.indexOf('/');
-        var slug = slash === -1 ? rest : rest.slice(0, slash);
-        if (slugs.indexOf(slug) !== -1) {
-          var sub = slash === -1 ? '/' : rest.slice(slash) || '/';
-          var q = location.search ? location.search.slice(1) : '';
-          var params = new URLSearchParams(q);
-          params.set('__p', sub);
-          location.replace(prefix + slug + '/?' + params.toString() + location.hash);
-          return;
-        }
-      }
-      location.replace(prefix);
+      var parts = location.pathname.split('/');
+      var slug = parts[1];
+      if (slugs.indexOf(slug) === -1) return;
+      var params = new URLSearchParams(location.search);
+      params.set('__p', '/' + parts.slice(2).join('/'));
+      location.replace('/' + slug + '/?' + params.toString() + location.hash);
     })();
   </script>
+  <link rel="icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/landing.css">
+  <style>
+    .lost { text-align: center; padding: 14vh 0 40px; }
+    .lost .code { margin: 0; font-size: clamp(88px, 22vw, 190px); font-weight: 700; line-height: 1; letter-spacing: -.04em; color: var(--accent); }
+    .lost h1 { margin: 8px 0; font-size: clamp(24px, 5vw, 36px); }
+    .lost p.why { margin: 0 auto 28px; max-width: 46ch; color: var(--mute); }
+    .lost .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    :root[lang="en"] span[lang="de"], :root[lang="de"] span[lang="en"] { display: none; }
+  </style>
+  <script>
+    try {
+      var t = localStorage.getItem('oneos-landing-theme');
+      if (t !== 'system' && t !== 'light' && t !== 'dark') t = 'system';
+      document.documentElement.dataset.theme = t === 'system'
+        ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+        : t;
+      if (localStorage.getItem('oneos-landing-lang') === 'de') {
+        document.documentElement.lang = 'de';
+        document.title = 'Diese Seite gibt es nicht.' + ' — OneOs';
+      }
+    } catch (e) {}
+  </script>
 </head>
-<body></body>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <a href="/"><img src="/logo.png" alt="" width="34" height="34">IndieGoWeb</a>
+        <span>OneOs</span>
+      </div>
+    </header>
+    <main class="lost">
+      <p class="code" aria-hidden="true">404</p>
+      <h1><span lang="en">This page does not exist.</span><span lang="de">Diese Seite gibt es nicht.</span></h1>
+      <p class="why"><span lang="en">The address may have changed, or the link has a typo.</span><span lang="de">Vielleicht hat sich die Adresse geändert, oder im Link steckt ein Tippfehler.</span></p>
+      <div class="row">
+        <a class="cta" href="/"><span lang="en">Back to the home page</span><span lang="de">Zur Startseite</span></a>
+        <a class="cta ghost" href="/#demos"><span lang="en">See the demos</span><span lang="de">Demos ansehen</span></a>
+      </div>
+    </main>
+  </div>
+</body>
 </html>
