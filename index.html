@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OneOs — your business on one screen, on your own server</title>
+  <title>OneOs — your business in one place, on your own server</title>
   <meta name="description" content="A control panel for your business, on your own server. Try the demos. We set it up and look after it.">
   <link rel="icon" href="./favicon.png">
   <link rel="apple-touch-icon" href="./favicon.png">
@@ -58,8 +58,8 @@
 
     <main id="main" tabindex="-1">
     <section class="hero">
-      <h1><span data-i18n="hero.h1">Your business on one screen.</span> <span class="accent" data-i18n="hero.h1b">On your own server.</span></h1>
-      <p data-i18n="hero.desc">OneOs puts the numbers from the tools you already use on one screen: payments, bookings, orders. Mix and match what your business needs. We install it, connect it and look after it.</p>
+      <h1><span data-i18n="hero.h1">Your business in one place.</span> <span class="accent" data-i18n="hero.h1b">On your own server.</span></h1>
+      <p data-i18n="hero.desc">OneOs puts the numbers from the tools you already use in one place: payments, bookings, orders. Mix and match what your business needs. We install it, connect it and look after it.</p>
       <div class="cta-row">
         <a class="cta" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20for%20my%20business&amp;body=What%20my%20business%20does%3A%0A%0AWhat%20I%20track%20today%3A%0A" data-i18n="contact.cta">Ask about your business</a>
         <a class="cta ghost" href="#demos" data-i18n="hero.cta">See the demos</a>
@@ -74,7 +74,7 @@
       </div>
       <div class="value">
         <b data-i18n="val.2.title">It stays with you</b>
-        <span data-i18n="val.2.desc">It runs on your own computer or server, not in our cloud.</span>
+        <span data-i18n="val.2.desc">It runs on your own cloud server, not in our cloud.</span>
       </div>
       <div class="value">
         <b data-i18n="val.3.title">Each person sees their part</b>
@@ -287,7 +287,7 @@
         <picture><source media="(max-width: 600px)" srcset="./previews/data-de-phone.png" width="780" height="1374"><img class="shot-de" src="./previews/data-de.png" alt="The Data page: number and sum of payments with the change on the period before and a bar chart by day" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
         <picture><source media="(max-width: 600px)" srcset="./previews/data-en-phone.png" width="780" height="1374"><img class="shot-en" src="./previews/data-en.png" alt="The Data page: number and sum of payments with the change on the period before and a bar chart by day" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
       </div>
-      <p class="fine" data-i18n="data.note">The program’s real page, with made-up data. It needs software or an automation (such as n8n) that sends each record to an address as simple (flat) JSON with a type and an id. The raw webhooks of services such as Stripe have to be converted first. Data sent by online services needs your own always-on cloud server with a web address (HTTPS), running Linux or macOS (not Windows yet) with Docker. An install in your office works without that data. The records stay on that server.</p>
+      <p class="fine" data-i18n="data.note">The program’s real page, with made-up data. It needs software or an automation (such as n8n) that sends each record to an address as simple (flat) JSON with a type and an id. The raw webhooks of services such as Stripe have to be converted first. It runs on your own always-on cloud server with a web address (HTTPS), where we install it. The records stay on that server.</p>
     </section>
 
     <section id="licences" class="block" aria-labelledby="lic-h">
@@ -300,14 +300,14 @@
           <h3 data-i18n="lic.setup.t">Set-up</h3>
           <p class="tier-for" data-i18n="lic.setup.d">For owners who want it working.</p>
           <ul class="ticks">
-            <li data-i18n="lic.setup.1">We install it and set it up</li>
+            <li data-i18n="lic.setup.1">We install it on your own cloud server and set it up</li>
             <li data-i18n="lic.setup.2">Connected to your systems</li>
             <li data-i18n="lic.setup.3">Pages and accounts for your team</li>
             <li data-i18n="lic.setup.4">Delivered in English or German</li>
             <li data-i18n="lic.setup.6">The connections covered, listed in writing</li>
           </ul>
           <p class="price" data-price="setup">€1,490</p>
-          <p class="fine" data-i18n="lic.setup.care">Then €99 a month for care: app updates and keeping the connections working. Excluding VAT.</p>
+          <p class="fine" data-i18n="lic.setup.care">Then €99 a month for care: app updates and keeping the connections working. Excluding VAT. Your cloud server is not included in either price: its provider bills you directly, in your own account.</p>
           <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Buy</a>
           <a class="cta" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20for%20my%20business&amp;body=What%20my%20business%20does%3A%0A%0AWhat%20I%20track%20today%3A%0A" data-i18n="contact.cta">Ask about your business</a>
         </article>
@@ -323,8 +323,8 @@
       <div class="faq">
         <details><summary data-i18n="faq.1.q">Do I need to be technical?</summary><p data-i18n="faq.1.a">No: we install it and look after it.</p></details>
         <details><summary data-i18n="faq.6.q">Does it work with the program I use?</summary><p data-i18n="faq.6.a">Tell us which one. We agree in writing what will be connected.</p></details>
-        <details><summary data-i18n="faq.2.q">What does it need to run?</summary><p data-i18n="faq.2.a">Data sent by online services needs your own always-on cloud server with a web address (HTTPS), running Linux or macOS (not Windows yet) with Docker. An install in your office works without that data.</p></details>
-        <details><summary data-i18n="faq.3.q">How do updates work?</summary><p data-i18n="faq.3.a">With an "Update now" button where your install allows it; otherwise the new version is installed on your server. Big version changes are installed separately. Updates are part of the monthly care.</p></details>
+        <details><summary data-i18n="faq.2.q">What does it need to run?</summary><p data-i18n="faq.2.a">Your own always-on cloud server with a web address (HTTPS), running Linux with Docker. We install it there; you type no commands.</p></details>
+        <details><summary data-i18n="faq.3.q">How do updates work?</summary><p data-i18n="faq.3.a">With an "Update now" button where your install allows it; otherwise we install the new version on your server. We install big version changes separately. Updates are part of the monthly care.</p></details>
         <details><summary data-i18n="faq.4.q">Refunds and support?</summary><p data-i18n="faq.4.a">Both are written in your contract.</p></details>
         <details><summary data-i18n="faq.5.q">What about data and GDPR?</summary><p data-i18n="faq.5.a">Your business data stays on your server. If you write to us, we use your email to answer you.</p></details>
       </div>

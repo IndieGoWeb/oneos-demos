@@ -6,7 +6,7 @@
 
   const TRANSLATIONS = {
     de: {
-      'meta.title': 'OneOs — Ihr Unternehmen auf einem Bildschirm, auf Ihrem eigenen Server',
+      'meta.title': 'OneOs — Ihr Unternehmen an einem Ort, auf Ihrem eigenen Server',
       'meta.description': 'Eine Steuerzentrale für Ihr Unternehmen, auf Ihrem eigenen Server. Testen Sie die Demos. Wir richten sie für Sie ein und kümmern uns darum.',
       'nav.demos': 'Demos',
       'nav.langAria': 'Sprache',
@@ -14,9 +14,9 @@
       'theme.system': 'System',
       'theme.light': 'Hell',
       'theme.dark': 'Dunkel',
-      'hero.h1': 'Ihr Unternehmen auf einem Bildschirm.',
+      'hero.h1': 'Ihr Unternehmen an einem Ort.',
       'hero.h1b': 'Auf Ihrem eigenen Server.',
-      'hero.desc': 'OneOs bringt die Zahlen aus den Programmen, die Sie schon nutzen, auf einen Bildschirm: Zahlungen, Buchungen, Bestellungen. Wählen und kombinieren Sie, was Ihr Betrieb braucht. Wir installieren es, binden es an und kümmern uns darum.',
+      'hero.desc': 'OneOs bringt die Zahlen aus den Programmen, die Sie schon nutzen, an einem Ort zusammen: Zahlungen, Buchungen, Bestellungen. Wählen und kombinieren Sie, was Ihr Betrieb braucht. Wir installieren es, binden es an und kümmern uns darum.',
       'demos.h2': 'Beispiele für Seiten, die wir für Sie bauen können',
       'demos.sub': 'Erfundene Daten. Diese Seiten gehören nicht zum Standardprogramm: Jede wird eigens gebaut und angeboten. Die Demos sind auf Englisch; das Programm gibt es auf Deutsch und Englisch, wählbar bei der Installation.',
       'card.cta': 'Demo öffnen',
@@ -46,7 +46,7 @@
       'card.commerce.desc': 'Bestellungen, Lager und Umsatz.',
     },
     en: {
-      'meta.title': 'OneOs — your business on one screen, on your own server',
+      'meta.title': 'OneOs — your business in one place, on your own server',
       'meta.description': 'A control panel for your business, on your own server. Try the demos. We set it up and look after it.',
       'nav.demos': 'Demos',
       'nav.langAria': 'Language',
@@ -54,9 +54,9 @@
       'theme.system': 'System',
       'theme.light': 'Light',
       'theme.dark': 'Dark',
-      'hero.h1': 'Your business on one screen.',
+      'hero.h1': 'Your business in one place.',
       'hero.h1b': 'On your own server.',
-      'hero.desc': 'OneOs puts the numbers from the tools you already use on one screen: payments, bookings, orders. Mix and match what your business needs. We install it, connect it and look after it.',
+      'hero.desc': 'OneOs puts the numbers from the tools you already use in one place: payments, bookings, orders. Mix and match what your business needs. We install it, connect it and look after it.',
       'demos.h2': 'Examples of pages we can build for you',
       'demos.sub': 'Made-up data. These pages are not in the standard program: each is built and quoted separately. The demos are in English; the program comes in English and German, chosen when it is installed.',
       'card.cta': 'Open the demo',
