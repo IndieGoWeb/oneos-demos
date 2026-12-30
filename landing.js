@@ -7,7 +7,7 @@
   const TRANSLATIONS = {
     de: {
       'meta.title': 'OneOs — Ihr Unternehmen auf einem Bildschirm, auf Ihrem eigenen Server',
-      'meta.description': 'Eine Steuerzentrale für Ihr Unternehmen, auf Ihrem eigenen Server. Testen Sie die Demos. Wir richten sie für Sie ein, oder Sie installieren die App selbst.',
+      'meta.description': 'Eine Steuerzentrale für Ihr Unternehmen, auf Ihrem eigenen Server. Testen Sie die Demos. Wir richten sie für Sie ein und kümmern uns darum.',
       'nav.demos': 'Demos',
       'nav.langAria': 'Sprache',
       'nav.themeAria': 'Design',
@@ -16,9 +16,9 @@
       'theme.dark': 'Dunkel',
       'hero.h1': 'Ihr Unternehmen auf einem Bildschirm.',
       'hero.h1b': 'Auf Ihrem eigenen Server.',
-      'hero.desc': 'OneOs ist Software für Ihren Arbeitsalltag: Termine oder Bestellungen, Geld und alles, was Aufmerksamkeit braucht. Wenn wir die Einrichtung übernehmen, verbinden wir es mit Ihren Systemen und installieren es für Sie.',
-      'demos.h2': 'Finden Sie, was Ihrem Betrieb am nächsten kommt',
-      'demos.sub': 'Beispiele mit erfundenen Daten. Die Demos sind auf Englisch; das Programm gibt es auf Deutsch und Englisch, wählbar bei der Installation.',
+      'hero.desc': 'OneOs bringt die Zahlen aus den Programmen, die Sie schon nutzen, auf einen Bildschirm: Zahlungen, Buchungen, Bestellungen. Wählen und kombinieren Sie, was Ihr Betrieb braucht. Wir installieren es, binden es an und kümmern uns darum.',
+      'demos.h2': 'Beispiele für Seiten, die wir für Sie bauen können',
+      'demos.sub': 'Erfundene Daten. Diese Seiten gehören nicht zum Standardprogramm: Jede wird eigens gebaut und angeboten. Die Demos sind auf Englisch; das Programm gibt es auf Deutsch und Englisch, wählbar bei der Installation.',
       'card.cta': 'Demo öffnen',
       'card.clinic.alt': 'Medora Clinic — Ansicht „Today“ mit Kennzahlen, Terminbalken je Tag und monatlichen Abrechnungsbalken',
       'card.clinic.open': 'Live-Demo Medora Clinic öffnen',
@@ -47,7 +47,7 @@
     },
     en: {
       'meta.title': 'OneOs — your business on one screen, on your own server',
-      'meta.description': 'A control panel for your business, on your own server. Try the demos. We set it up for you, or you install the app yourself.',
+      'meta.description': 'A control panel for your business, on your own server. Try the demos. We set it up and look after it.',
       'nav.demos': 'Demos',
       'nav.langAria': 'Language',
       'nav.themeAria': 'Theme',
@@ -56,9 +56,9 @@
       'theme.dark': 'Dark',
       'hero.h1': 'Your business on one screen.',
       'hero.h1b': 'On your own server.',
-      'hero.desc': 'OneOs is software for your daily work: appointments or orders, money, and what needs attention. With our set-up, we connect it to your systems and install it for you.',
-      'demos.h2': 'Find the one closest to your business',
-      'demos.sub': 'Examples with made-up data. The demos are in English; the program comes in English and German, chosen when it is installed.',
+      'hero.desc': 'OneOs puts the numbers from the tools you already use on one screen: payments, bookings, orders. Mix and match what your business needs. We install it, connect it and look after it.',
+      'demos.h2': 'Examples of pages we can build for you',
+      'demos.sub': 'Made-up data. These pages are not in the standard program: each is built and quoted separately. The demos are in English; the program comes in English and German, chosen when it is installed.',
       'card.cta': 'Open the demo',
       'card.clinic.alt': 'Medora Clinic — live Today dashboard with key figures, appointments-by-day bars, and monthly billing bars',
       'card.clinic.open': 'Open Medora Clinic live demo',
@@ -119,14 +119,14 @@
   function readLang() {
     try {
       const saved = localStorage.getItem(LANG_KEY);
-      return saved && VALID_LANGS.has(saved) ? saved : 'de';
+      return saved && VALID_LANGS.has(saved) ? saved : 'en';
     } catch {
-      return 'de';
+      return 'en';
     }
   }
 
   function applyLanguage(lang) {
-    const targetLang = VALID_LANGS.has(lang) ? lang : 'de';
+    const targetLang = VALID_LANGS.has(lang) ? lang : 'en';
     const dict = { ...TRANSLATIONS.en, ...TRANSLATIONS[targetLang] };
     root.lang = targetLang;
     if (dict['meta.title']) {

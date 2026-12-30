@@ -472,7 +472,7 @@ html:not([lang="en"]) .data-shot .shot-en, html[lang="en"] .data-shot .shot-de {
 }
 
 /* licences */
-.tiers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.tiers { display: grid; grid-template-columns: minmax(0, 560px); gap: 14px; margin-bottom: 18px; }
 .tier {
   display: flex; flex-direction: column; gap: 8px;
   background: var(--glass);
@@ -510,7 +510,6 @@ html:not([lang="en"]) .data-shot .shot-en, html[lang="en"] .data-shot .shot-de {
 .footer .foot-end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; margin: 16px 0 0; }
 
 @media (max-width: 640px) {
-  .tiers { grid-template-columns: minmax(0, 1fr); }
   #preview { display: none; }
   .pv { padding: 12px; }
   .pv-actions { margin-left: 0; }

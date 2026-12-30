@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OneOs — Ihr Unternehmen auf einem Bildschirm, auf Ihrem eigenen Server</title>
-  <meta name="description" content="Eine Steuerzentrale für Ihr Unternehmen, auf Ihrem eigenen Server. Testen Sie die Demos. Wir richten sie für Sie ein, oder Sie installieren die App selbst.">
+  <title>OneOs — your business on one screen, on your own server</title>
+  <meta name="description" content="A control panel for your business, on your own server. Try the demos. We set it up and look after it.">
   <link rel="icon" href="./favicon.png">
   <link rel="apple-touch-icon" href="./favicon.png">
   <link rel="preload" href="./fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,8 +20,8 @@
         ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
         : t;
       document.documentElement.dataset.theme = resolved;
-      // the page is written in German: with another language saved, nothing shows until landing.js has changed it, or it would jump
-      if (localStorage.getItem('oneos-landing-lang') === 'en') {
+      // the page is written in English: with another language saved, nothing shows until landing.js has changed it, or it would jump
+      if (localStorage.getItem('oneos-landing-lang') === 'de') {
         document.documentElement.classList.add('translating');
         setTimeout(function () { document.documentElement.classList.remove('translating'); }, 3000);
       }
@@ -29,7 +29,7 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#main" data-i18n="nav.skip">Zum Inhalt springen</a>
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
   <div class="wrap">
     <header class="nav">
       <div class="brand">
@@ -37,177 +37,177 @@
         <span>OneOs</span>
       </div>
       <div class="nav-actions">
-        <nav class="nav-links" aria-label="Abschnitte" data-i18n-aria="nav.sectionsAria">
+        <nav class="nav-links" aria-label="Sections" data-i18n-aria="nav.sectionsAria">
           <a class="nav-link" href="#demos" data-i18n="nav.demos">Demos</a>
-          <a class="nav-link" href="#preview" data-i18n="nav.preview">Ausprobieren</a>
-          <a class="nav-link" href="#licences" data-i18n="nav.licences">Preise</a>
-          <a class="nav-link" href="#faq" data-i18n="nav.faq">Fragen</a>
+          <a class="nav-link" href="#preview" data-i18n="nav.preview">Try it</a>
+          <a class="nav-link" href="#licences" data-i18n="nav.licences">Prices</a>
+          <a class="nav-link" href="#faq" data-i18n="nav.faq">Questions</a>
         </nav>
-        <a class="cta small" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20f%C3%BCr%20mein%20Unternehmen&amp;body=Was%20mein%20Unternehmen%20macht%3A%0A%0AWas%20ich%20heute%20im%20Blick%20behalte%3A%0A" data-i18n="contact.short">Kontakt</a>
-        <select class="nav-select" id="lang-select" aria-label="Sprache" data-i18n-aria="nav.langAria">
-          <option value="de">DE · Deutsch</option>
+        <a class="cta small" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20for%20my%20business&amp;body=What%20my%20business%20does%3A%0A%0AWhat%20I%20track%20today%3A%0A" data-i18n="contact.short">Contact</a>
+        <select class="nav-select" id="lang-select" aria-label="Language" data-i18n-aria="nav.langAria">
           <option value="en">EN · English</option>
+          <option value="de">DE · Deutsch</option>
         </select>
-        <select class="nav-select" id="theme-select" aria-label="Design" data-i18n-aria="nav.themeAria">
+        <select class="nav-select" id="theme-select" aria-label="Theme" data-i18n-aria="nav.themeAria">
           <option value="system" data-i18n="theme.system">System</option>
-          <option value="light" data-i18n="theme.light">Hell</option>
-          <option value="dark" data-i18n="theme.dark">Dunkel</option>
+          <option value="light" data-i18n="theme.light">Light</option>
+          <option value="dark" data-i18n="theme.dark">Dark</option>
         </select>
       </div>
     </header>
 
     <main id="main" tabindex="-1">
     <section class="hero">
-      <h1><span data-i18n="hero.h1">Ihr Unternehmen auf einem Bildschirm.</span> <span class="accent" data-i18n="hero.h1b">Auf Ihrem eigenen Server.</span></h1>
-      <p data-i18n="hero.desc">OneOs ist Software für Ihren Arbeitsalltag: Termine oder Bestellungen, Geld und alles, was Aufmerksamkeit braucht. Wenn wir die Einrichtung übernehmen, verbinden wir es mit Ihren Systemen und installieren es für Sie.</p>
+      <h1><span data-i18n="hero.h1">Your business on one screen.</span> <span class="accent" data-i18n="hero.h1b">On your own server.</span></h1>
+      <p data-i18n="hero.desc">OneOs puts the numbers from the tools you already use on one screen: payments, bookings, orders. Mix and match what your business needs. We install it, connect it and look after it.</p>
       <div class="cta-row">
-        <a class="cta" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20f%C3%BCr%20mein%20Unternehmen&amp;body=Was%20mein%20Unternehmen%20macht%3A%0A%0AWas%20ich%20heute%20im%20Blick%20behalte%3A%0A" data-i18n="contact.cta">Für Ihren Betrieb anfragen</a>
-        <a class="cta ghost" href="#demos" data-i18n="hero.cta">Demos ansehen</a>
-        <span class="cta-note" data-i18n="hero.ctaNote">Beispieldaten · ohne Anmeldung</span>
+        <a class="cta" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20for%20my%20business&amp;body=What%20my%20business%20does%3A%0A%0AWhat%20I%20track%20today%3A%0A" data-i18n="contact.cta">Ask about your business</a>
+        <a class="cta ghost" href="#demos" data-i18n="hero.cta">See the demos</a>
+        <span class="cta-note" data-i18n="hero.ctaNote">Sample data · no sign-up</span>
       </div>
     </section>
 
-    <section class="values" aria-label="Ihr Nutzen" data-i18n-aria="val.aria">
+    <section class="values" aria-label="What you gain" data-i18n-aria="val.aria">
       <div class="value">
-        <b data-i18n="val.1.title">Der Tag auf einen Blick</b>
-        <span data-i18n="val.1.desc">Öffnen und sehen, was heute ansteht, was eingegangen ist und was Aufmerksamkeit braucht.</span>
+        <b data-i18n="val.1.title">The day at a glance</b>
+        <span data-i18n="val.1.desc">Open it and see what is happening today, what came in and what needs attention.</span>
       </div>
       <div class="value">
-        <b data-i18n="val.2.title">Es bleibt bei Ihnen</b>
-        <span data-i18n="val.2.desc">Es läuft auf Ihrem eigenen Rechner oder Server, nicht in unserer Cloud.</span>
+        <b data-i18n="val.2.title">It stays with you</b>
+        <span data-i18n="val.2.desc">It runs on your own computer or server, not in our cloud.</span>
       </div>
       <div class="value">
-        <b data-i18n="val.3.title">Jeder sieht seinen Teil</b>
-        <span data-i18n="val.3.desc">Eigene Anmeldung, mit den Seiten und Aktionen, die Sie freigeben.</span>
+        <b data-i18n="val.3.title">Each person sees their part</b>
+        <span data-i18n="val.3.desc">Their own sign-in, with the pages and actions you allow.</span>
       </div>
     </section>
 
     <section id="demos">
       <div class="section-head">
         <div>
-          <h2 data-i18n="demos.h2">Finden Sie, was Ihrem Betrieb am nächsten kommt</h2>
-          <p data-i18n="demos.sub">Beispiele mit erfundenen Daten. Die Demos sind auf Englisch; das Programm gibt es auf Deutsch und Englisch, wählbar bei der Installation.</p>
+          <h2 data-i18n="demos.h2">Examples of pages we can build for you</h2>
+          <p data-i18n="demos.sub">Made-up data. These pages are not in the standard program: each is built and quoted separately. The demos are in English; the program comes in English and German, chosen when it is installed.</p>
         </div>
       </div>
 
       <div class="grid">
         <article class="card" style="--card-accent:#059669">
-          <a class="preview-frame" href="./clinic/" target="_blank" rel="noopener noreferrer" aria-label="Live-Demo Medora Clinic öffnen" data-i18n-aria="card.clinic.open">
+          <a class="preview-frame" href="./clinic/" target="_blank" rel="noopener noreferrer" aria-label="Open Medora Clinic live demo" data-i18n-aria="card.clinic.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">clinic.oneos · Medora Clinic</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/clinic.png" alt="Medora Clinic — Ansicht „Today“ mit Kennzahlen, Terminbalken je Tag und monatlichen Abrechnungsbalken" data-i18n-alt="card.clinic.alt" width="1440" height="960" loading="eager">
+              <img src="./previews/clinic.png" alt="Medora Clinic — live Today dashboard with key figures, appointments-by-day bars, and monthly billing bars" data-i18n-alt="card.clinic.alt" width="1440" height="960" loading="eager">
             </div>
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge" data-i18n="card.clinic.badge">Gesundheit</span>
+              <span class="badge" data-i18n="card.clinic.badge">Healthcare</span>
             </div>
             <h3>Medora Clinic</h3>
-            <p class="card-desc" data-i18n="card.clinic.desc">Die heutige Warteschlange, Termine und Abrechnung.</p>
-            <a class="card-link" href="./clinic/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Demo öffnen</span><span aria-hidden="true">→</span></a>
+            <p class="card-desc" data-i18n="card.clinic.desc">Today's queue, appointments and billing.</p>
+            <a class="card-link" href="./clinic/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Open the demo</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="card" style="--card-accent:#2563eb">
-          <a class="preview-frame" href="./hospitality/" target="_blank" rel="noopener noreferrer" aria-label="Live-Demo Aegean Stay Ops öffnen" data-i18n-aria="card.hospitality.open">
+          <a class="preview-frame" href="./hospitality/" target="_blank" rel="noopener noreferrer" aria-label="Open Aegean Stay Ops live demo" data-i18n-aria="card.hospitality.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">hospitality.oneos · Aegean Stay Ops</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/hospitality.png" alt="Aegean Stay Ops — Übersicht mit Kennzahlen, Ankunftsbalken je Tag, Umsatzbalken je Kanal und Ringdiagramm" data-i18n-alt="card.hospitality.alt" width="1440" height="960" loading="eager">
+              <img src="./previews/hospitality.png" alt="Aegean Stay Ops — live Overview dashboard with key figures, arrivals-by-day bars, channel revenue bars, and donut mix" data-i18n-alt="card.hospitality.alt" width="1440" height="960" loading="eager">
             </div>
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge" data-i18n="card.hospitality.badge">Gastgewerbe</span>
+              <span class="badge" data-i18n="card.hospitality.badge">Hospitality</span>
             </div>
             <h3>Aegean Stay Ops</h3>
-            <p class="card-desc" data-i18n="card.hospitality.desc">Buchungen, Reinigung und Umsatz für Zimmer und Villen.</p>
-            <a class="card-link" href="./hospitality/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Demo öffnen</span><span aria-hidden="true">→</span></a>
+            <p class="card-desc" data-i18n="card.hospitality.desc">Bookings, cleaning and revenue for rooms and villas.</p>
+            <a class="card-link" href="./hospitality/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Open the demo</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="card" style="--card-accent:#f59e0b">
-          <a class="preview-frame" href="./real-estate/" target="_blank" rel="noopener noreferrer" aria-label="Live-Demo Meridian Estates öffnen" data-i18n-aria="card.realEstate.open">
+          <a class="preview-frame" href="./real-estate/" target="_blank" rel="noopener noreferrer" aria-label="Open Meridian Estates live demo" data-i18n-aria="card.realEstate.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">real-estate.oneos · Meridian Estates</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/real-estate.png" alt="Meridian Estates — Übersicht mit Kennzahlen, Besichtigungsbalken je Tag, Balken von der Anfrage bis zum Abschluss und Ringdiagramm nach Region" data-i18n-alt="card.realEstate.alt" width="1440" height="960" loading="lazy">
+              <img src="./previews/real-estate.png" alt="Meridian Estates — live Overview dashboard with key figures, viewings-by-day bars, inquiries-to-closings bars, and regional donut" data-i18n-alt="card.realEstate.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge" data-i18n="card.realEstate.badge">Immobilien</span>
+              <span class="badge" data-i18n="card.realEstate.badge">Real Estate</span>
             </div>
             <h3>Meridian Estates</h3>
-            <p class="card-desc" data-i18n="card.realEstate.desc">Objekte, Kaufinteressenten und Besichtigungen.</p>
-            <a class="card-link" href="./real-estate/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Demo öffnen</span><span aria-hidden="true">→</span></a>
+            <p class="card-desc" data-i18n="card.realEstate.desc">Listings, buyers and viewings.</p>
+            <a class="card-link" href="./real-estate/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Open the demo</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="card" style="--card-accent:#7c3aed">
-          <a class="preview-frame" href="./accounting/" target="_blank" rel="noopener noreferrer" aria-label="Live-Demo Krono Advisory öffnen" data-i18n-aria="card.accounting.open">
+          <a class="preview-frame" href="./accounting/" target="_blank" rel="noopener noreferrer" aria-label="Open Krono Advisory live demo" data-i18n-aria="card.accounting.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">accounting.oneos · Krono Advisory</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/accounting.png" alt="Krono Advisory — Fristenansicht mit Einreichungen nach Fälligkeit und monatlichen Honorarbalken" data-i18n-alt="card.accounting.alt" width="1440" height="960" loading="lazy">
+              <img src="./previews/accounting.png" alt="Krono Advisory — deadlines screen with filings by due date and monthly retainer bars" data-i18n-alt="card.accounting.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge" data-i18n="card.accounting.badge">Buchhaltung</span>
+              <span class="badge" data-i18n="card.accounting.badge">Accounting</span>
             </div>
             <h3>Krono Advisory</h3>
-            <p class="card-desc" data-i18n="card.accounting.desc">Fristen, Mandantenunterlagen und Pauschalhonorare.</p>
-            <a class="card-link" href="./accounting/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Demo öffnen</span><span aria-hidden="true">→</span></a>
+            <p class="card-desc" data-i18n="card.accounting.desc">Deadlines, client documents and retainers.</p>
+            <a class="card-link" href="./accounting/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Open the demo</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="card" style="--card-accent:#06b6d4">
-          <a class="preview-frame" href="./field-ops/" target="_blank" rel="noopener noreferrer" aria-label="Live-Demo Helios Field Ops öffnen" data-i18n-aria="card.fieldOps.open">
+          <a class="preview-frame" href="./field-ops/" target="_blank" rel="noopener noreferrer" aria-label="Open Helios Field Ops live demo" data-i18n-aria="card.fieldOps.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">field-ops.oneos · Helios Field Ops</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/field-ops.png" alt="Helios Field Ops — Einsatzplanung mit Aufträgen je Tag und monatlichen SLA-Balken" data-i18n-alt="card.fieldOps.alt" width="1440" height="960" loading="lazy">
+              <img src="./previews/field-ops.png" alt="Helios Field Ops — dispatch screen with jobs by day and monthly SLA bars" data-i18n-alt="card.fieldOps.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge" data-i18n="card.fieldOps.badge">Außendienst</span>
+              <span class="badge" data-i18n="card.fieldOps.badge">Field Service</span>
             </div>
             <h3>Helios Field Ops</h3>
-            <p class="card-desc" data-i18n="card.fieldOps.desc">Aufträge, Teams und eine Karte der Standorte.</p>
-            <a class="card-link" href="./field-ops/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Demo öffnen</span><span aria-hidden="true">→</span></a>
+            <p class="card-desc" data-i18n="card.fieldOps.desc">Jobs, crews and a map of sites.</p>
+            <a class="card-link" href="./field-ops/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Open the demo</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="card" style="--card-accent:#ec4899">
-          <a class="preview-frame" href="./commerce/" target="_blank" rel="noopener noreferrer" aria-label="Live-Demo Veloce Commerce öffnen" data-i18n-aria="card.commerce.open">
+          <a class="preview-frame" href="./commerce/" target="_blank" rel="noopener noreferrer" aria-label="Open Veloce Commerce live demo" data-i18n-aria="card.commerce.open">
             <div class="frame-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="frame-url">commerce.oneos · Veloce Commerce</span>
             </div>
             <div class="frame-img">
-              <img src="./previews/commerce.png" alt="Veloce Commerce — Übersicht mit Kennzahlen, Bestellbalken je Tag und 30-Tage-Umsatzkurve" data-i18n-alt="card.commerce.alt" width="1440" height="960" loading="lazy">
+              <img src="./previews/commerce.png" alt="Veloce Commerce — live Overview dashboard with key figures, orders-by-day bars, and 30-day revenue curve" data-i18n-alt="card.commerce.alt" width="1440" height="960" loading="lazy">
             </div>
           </a>
           <div class="card-body">
             <div class="card-top">
-              <span class="badge" data-i18n="card.commerce.badge">Onlinehandel</span>
+              <span class="badge" data-i18n="card.commerce.badge">E-Commerce</span>
             </div>
             <h3>Veloce Commerce</h3>
-            <p class="card-desc" data-i18n="card.commerce.desc">Bestellungen, Lager und Umsatz.</p>
-            <a class="card-link" href="./commerce/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Demo öffnen</span><span aria-hidden="true">→</span></a>
+            <p class="card-desc" data-i18n="card.commerce.desc">Orders, stock and revenue.</p>
+            <a class="card-link" href="./commerce/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Open the demo</span><span aria-hidden="true">→</span></a>
           </div>
         </article>
       </div>
@@ -215,10 +215,10 @@
 
     <section id="preview" class="block" aria-labelledby="preview-h">
       <div class="section-head">
-        <h2 id="preview-h" data-i18n="preview.h2">Hier ausprobieren</h2>
-        <p data-i18n="preview.sub">Eine echte Demo mit Beispieldaten. Ihre Auswahl bleibt in Ihrem Browser.</p>
+        <h2 id="preview-h" data-i18n="preview.h2">Try it here</h2>
+        <p data-i18n="preview.sub">A real demo with sample data. Your choices stay in your browser.</p>
       </div>
-      <noscript><p class="pv-note" data-noscript="preview.noscript">Die Live-Vorschau benötigt JavaScript, ebenso die Demos. · The live preview needs JavaScript, and so do the demos.<br><a href="./clinic/">Medora Clinic</a> · <a href="./hospitality/">Aegean Stay Ops</a> · <a href="./real-estate/">Meridian Estates</a> · <a href="./accounting/">Krono Advisory</a> · <a href="./field-ops/">Helios Field Ops</a> · <a href="./commerce/">Veloce Commerce</a></p></noscript>
+      <noscript><p class="pv-note" data-noscript="preview.noscript">The live preview needs JavaScript, and so do the demos. · Die Live-Vorschau benötigt JavaScript, ebenso die Demos.<br><a href="./clinic/">Medora Clinic</a> · <a href="./hospitality/">Aegean Stay Ops</a> · <a href="./real-estate/">Meridian Estates</a> · <a href="./accounting/">Krono Advisory</a> · <a href="./field-ops/">Helios Field Ops</a> · <a href="./commerce/">Veloce Commerce</a></p></noscript>
       <div class="pv">
         <div class="pv-controls">
           <div class="pv-group" role="group" aria-labelledby="pv-l-demo">
@@ -233,46 +233,46 @@
             </div>
           </div>
           <div class="pv-group" role="group" aria-labelledby="pv-l-theme">
-            <span class="pv-label" id="pv-l-theme" data-i18n="preview.theme">Design</span>
+            <span class="pv-label" id="pv-l-theme" data-i18n="preview.theme">Theme</span>
             <div class="pv-row">
-              <button type="button" class="chip" data-theme-pick="dark" aria-pressed="false" data-i18n="theme.dark">Dunkel</button>
-              <button type="button" class="chip" data-theme-pick="light" aria-pressed="false" data-i18n="theme.light">Hell</button>
+              <button type="button" class="chip" data-theme-pick="dark" aria-pressed="false" data-i18n="theme.dark">Dark</button>
+              <button type="button" class="chip" data-theme-pick="light" aria-pressed="false" data-i18n="theme.light">Light</button>
             </div>
           </div>
           <div class="pv-row pv-actions">
-            <a class="chip" id="pv-open" href="./clinic/" target="_blank" rel="noopener" data-i18n="preview.open">In neuem Tab öffnen ↗</a>
+            <a class="chip" id="pv-open" href="./clinic/" target="_blank" rel="noopener" data-i18n="preview.open">Open in a new tab ↗</a>
           </div>
         </div>
         <details class="pv-more">
-          <summary data-i18n="preview.more">Aussehen ändern</summary>
+          <summary data-i18n="preview.more">Change the look</summary>
           <div class="pv-controls">
           <div class="pv-group" role="group" aria-labelledby="pv-l-accent">
-            <span class="pv-label" id="pv-l-accent" data-i18n="preview.accent">Akzentfarbe</span>
+            <span class="pv-label" id="pv-l-accent" data-i18n="preview.accent">Accent</span>
             <div class="pv-row" id="pv-accents"></div>
           </div>
           <div class="pv-group" role="group" aria-labelledby="pv-l-style">
-            <span class="pv-label" id="pv-l-style" data-i18n="preview.style">Diagrammstil</span>
+            <span class="pv-label" id="pv-l-style" data-i18n="preview.style">Chart style</span>
             <div class="pv-row" id="pv-styles"></div>
           </div>
           <div class="pv-group" role="group" aria-labelledby="pv-l-size">
-            <span class="pv-label" id="pv-l-size" data-i18n="preview.size">Bildschirmbreite</span>
+            <span class="pv-label" id="pv-l-size" data-i18n="preview.size">Screen width</span>
             <div class="pv-row">
               <button type="button" class="chip" data-size="1440" aria-pressed="true">1440</button>
               <button type="button" class="chip" data-size="1024" aria-pressed="false">1024</button>
               <button type="button" class="chip" data-size="390" aria-pressed="false">390</button>
             </div>
           </div>
-            <button type="button" class="chip" id="pv-reset" data-i18n="preview.reset">Demo zurücksetzen</button>
+            <button type="button" class="chip" id="pv-reset" data-i18n="preview.reset">Reset the demo</button>
           </div>
         </details>
         <p class="pv-note" id="pv-note" role="status"></p>
         <div class="pv-stage" id="pv-stage">
           <div class="pv-map" id="pv-map" hidden>
-            <p data-i18n="preview.map.notice">Die Karte kommt von OpenStreetMap: Beim Laden wird Ihre IP-Adresse an die Server von OpenStreetMap übertragen.</p>
-            <button type="button" class="chip" id="pv-map-load" data-i18n="preview.map.load">Karte laden</button>
+            <p data-i18n="preview.map.notice">The map comes from OpenStreetMap: loading it sends your IP address to OpenStreetMap's servers.</p>
+            <button type="button" class="chip" id="pv-map-load" data-i18n="preview.map.load">Load the map</button>
           </div>
           <div class="pv-frame" id="pv-frame-box">
-            <iframe id="pv-frame" title="OneOs Live-Demo" data-i18n-title="preview.frameTitle" loading="lazy"></iframe>
+            <iframe id="pv-frame" title="OneOs live demo" data-i18n-title="preview.frameTitle" loading="lazy"></iframe>
           </div>
         </div>
       </div>
@@ -280,82 +280,68 @@
 
     <section id="data" class="block" aria-labelledby="data-h">
       <div class="section-head">
-        <h2 id="data-h" data-i18n="data.h2">Sehen, was Ihre Automatisierungen senden</h2>
-        <p data-i18n="data.sub">Zahlungen, Anfragen, Buchungen und Bestellungen als Tabelle, Kennzahlen und Diagramm. Die Felder wählen Sie im Browser aus, ohne Code.</p>
+        <h2 id="data-h" data-i18n="data.h2">See what your automations send</h2>
+        <p data-i18n="data.sub">Payments, enquiries, bookings and orders as a table, figures and a chart. You pick the fields in the browser, without code.</p>
       </div>
       <div class="data-shot">
-        <picture><source media="(max-width: 600px)" srcset="./previews/data-de-phone.png" width="780" height="1374"><img class="shot-de" src="./previews/data-de.png" alt="Seite „Daten“: Anzahl und Summe der Zahlungen mit Veränderung zum Vorzeitraum und Balkendiagramm je Tag" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
-        <picture><source media="(max-width: 600px)" srcset="./previews/data-en-phone.png" width="780" height="1374"><img class="shot-en" src="./previews/data-en.png" alt="Seite „Daten“: Anzahl und Summe der Zahlungen mit Veränderung zum Vorzeitraum und Balkendiagramm je Tag" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
+        <picture><source media="(max-width: 600px)" srcset="./previews/data-de-phone.png" width="780" height="1374"><img class="shot-de" src="./previews/data-de.png" alt="The Data page: number and sum of payments with the change on the period before and a bar chart by day" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
+        <picture><source media="(max-width: 600px)" srcset="./previews/data-en-phone.png" width="780" height="1374"><img class="shot-en" src="./previews/data-en.png" alt="The Data page: number and sum of payments with the change on the period before and a bar chart by day" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
       </div>
-      <p class="fine" data-i18n="data.note">Echte Seite des Programms mit erfundenen Daten. Dafür muss Ihre Software oder Automatisierung (zum Beispiel n8n) jeden Datensatz als einfaches (flaches) JSON mit Typ und ID an eine Adresse senden. Die unveränderten Webhooks von Diensten wie Stripe müssen vorher umgewandelt werden. Für OneOs brauchen Sie außerdem einen eigenen, dauerhaft laufenden Server mit Webadresse (HTTPS). Die Datensätze bleiben auf diesem Server.</p>
+      <p class="fine" data-i18n="data.note">The program’s real page, with made-up data. It needs software or an automation (such as n8n) that sends each record to an address as simple (flat) JSON with a type and an id. The raw webhooks of services such as Stripe have to be converted first. OneOs also needs your own always-on server with a web address (HTTPS). The records stay on that server.</p>
     </section>
 
     <section id="licences" class="block" aria-labelledby="lic-h">
       <div class="section-head">
-        <h2 id="lic-h" data-i18n="lic.h2">Preise</h2>
-        <p data-i18n="lic.sub">Preise in Euro, zzgl. MwSt., mit schriftlichem Vertrag.</p>
+        <h2 id="lic-h" data-i18n="lic.h2">Prices</h2>
+        <p data-i18n="lic.sub">Prices in euros, excluding VAT, with a written contract.</p>
       </div>
       <div class="tiers">
         <article class="tier tier-setup">
-          <h3 data-i18n="lic.setup.t">Einrichtung</h3>
-          <p class="tier-for" data-i18n="lic.setup.d">Für alle, die wollen, dass es einfach läuft.</p>
+          <h3 data-i18n="lic.setup.t">Set-up</h3>
+          <p class="tier-for" data-i18n="lic.setup.d">For owners who want it working.</p>
           <ul class="ticks">
-            <li data-i18n="lic.setup.1">Wir installieren es und richten es ein</li>
-            <li data-i18n="lic.setup.2">Mit Ihren Systemen verbunden</li>
-            <li data-i18n="lic.setup.3">Seiten und Konten für Ihr Team</li>
-            <li data-i18n="lic.setup.4">Auf Deutsch geliefert</li>
-            <li data-i18n="lic.setup.6">Was Ihr Fall braucht, schriftlich vereinbart</li>
+            <li data-i18n="lic.setup.1">We install it and set it up</li>
+            <li data-i18n="lic.setup.2">Connected to your systems</li>
+            <li data-i18n="lic.setup.3">Pages and accounts for your team</li>
+            <li data-i18n="lic.setup.4">Delivered in English or German</li>
+            <li data-i18n="lic.setup.6">The connections covered, listed in writing</li>
           </ul>
-          <p class="price" data-price="setup">3.490 €</p>
-          <p class="fine" data-i18n="lic.setup.care">Danach 99 € im Monat für die Betreuung, zzgl. MwSt.</p>
-          <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Kaufen</a>
-          <a class="cta" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20f%C3%BCr%20mein%20Unternehmen&amp;body=Was%20mein%20Unternehmen%20macht%3A%0A%0AWas%20ich%20heute%20im%20Blick%20behalte%3A%0A" data-i18n="contact.cta">Für Ihren Betrieb anfragen</a>
-        </article>
-        <article class="tier">
-          <h3 data-i18n="lic.kit.t">App</h3>
-          <p class="tier-for" data-i18n="lic.kit.d">Haben Sie jemanden, der Docker bedienen kann?</p>
-          <ul class="ticks">
-            <li data-i18n="lic.kit.1">Die App, die Sie selbst installieren</li>
-            <li data-i18n="lic.kit.2">Dokumentation</li>
-            <li data-i18n="lic.kit.3">Zugang zu Updates</li>
-            <li data-i18n="lic.kit.4">Für Ihr eigenes Unternehmen</li>
-            <li data-i18n="lic.kit.5">Keine Monatsgebühr; Betreuung nur auf Wunsch</li>
-          </ul>
-          <p class="price" data-price="kit">490 €</p>
-          <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Kaufen</a>
-          <a class="cta ghost" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20f%C3%BCr%20mein%20Unternehmen&amp;body=Was%20mein%20Unternehmen%20macht%3A%0A%0AWas%20ich%20heute%20im%20Blick%20behalte%3A%0A" data-i18n="contact.cta">Für Ihren Betrieb anfragen</a>
+          <p class="price" data-price="setup">€1,490</p>
+          <p class="fine" data-i18n="lic.setup.care">Then €99 a month for care: app updates and keeping the connections working. Excluding VAT.</p>
+          <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Buy</a>
+          <a class="cta" data-mail href="mailto:contact@indiegoweb.com?subject=OneOs%20for%20my%20business&amp;body=What%20my%20business%20does%3A%0A%0AWhat%20I%20track%20today%3A%0A" data-i18n="contact.cta">Ask about your business</a>
         </article>
       </div>
-      <p class="fine" data-i18n="lic.task">Einzelne Wartungsaufgabe (bis etwa 3 Stunden): 150 € Festpreis, zzgl. MwSt.</p>
-      <p class="fine" data-i18n="contact.note">Schreiben Sie uns zwei Zeilen: was Sie tun und was Sie heute im Blick behalten.</p>
+      <p class="fine" data-i18n="lic.task">A single maintenance task (up to about 3 hours): €150 fixed, excluding VAT. Pages built for you are quoted separately.</p>
+      <p class="fine" data-i18n="contact.note">Send two lines: what you do and what you track today.</p>
     </section>
 
     <section id="faq" class="block" aria-labelledby="faq-h">
       <div class="section-head">
-        <h2 id="faq-h" data-i18n="faq.h2">Fragen</h2>
+        <h2 id="faq-h" data-i18n="faq.h2">Questions</h2>
       </div>
       <div class="faq">
-        <details><summary data-i18n="faq.1.q">Brauche ich technische Kenntnisse?</summary><p data-i18n="faq.1.a">Nicht, wenn wir die Einrichtung übernehmen: Wir installieren es für Sie. Für die App allein braucht es jemanden, der Docker bedienen kann.</p></details>
-        <details><summary data-i18n="faq.6.q">Funktioniert es mit meinem Programm?</summary><p data-i18n="faq.6.a">Sagen Sie uns, welches es ist. Was angebunden wird, vereinbaren wir schriftlich.</p></details>
-        <details><summary data-i18n="faq.2.q">Was braucht es zum Betrieb?</summary><p data-i18n="faq.2.a">Einen Rechner oder Server, der eingeschaltet bleibt, mit Linux oder macOS (noch nicht Windows) und Docker. Für den Zugriff über das Internet brauchen Sie außerdem eine Webadresse (Domain).</p></details>
-        <details><summary data-i18n="faq.3.q">Wie funktionieren Updates?</summary><p data-i18n="faq.3.a">Mit der Schaltfläche „Update now“, wenn Ihre Installation das erlaubt; sonst wird die neue Version auf Ihrem Server installiert. Große Versionssprünge werden gesondert installiert. Was künftige Versionen kosten, steht in Ihrem Vertrag.</p></details>
-        <details><summary data-i18n="faq.4.q">Rückerstattung und Support?</summary><p data-i18n="faq.4.a">Beides steht in Ihrem Vertrag.</p></details>
-        <details><summary data-i18n="faq.5.q">Was ist mit Daten und DSGVO?</summary><p data-i18n="faq.5.a">Ihre Geschäftsdaten bleiben auf Ihrem Server. Wenn Sie uns schreiben, verwenden wir Ihre E-Mail-Adresse, um Ihnen zu antworten.</p></details>
+        <details><summary data-i18n="faq.1.q">Do I need to be technical?</summary><p data-i18n="faq.1.a">No: we install it and look after it.</p></details>
+        <details><summary data-i18n="faq.6.q">Does it work with the program I use?</summary><p data-i18n="faq.6.a">Tell us which one. We agree in writing what will be connected.</p></details>
+        <details><summary data-i18n="faq.2.q">What does it need to run?</summary><p data-i18n="faq.2.a">A computer or server that stays on, with Linux or macOS (not Windows yet) and Docker. For access over the internet you also need a web address (domain).</p></details>
+        <details><summary data-i18n="faq.3.q">How do updates work?</summary><p data-i18n="faq.3.a">With an "Update now" button where your install allows it; otherwise the new version is installed on your server. Big version changes are installed separately. Updates are part of the monthly care.</p></details>
+        <details><summary data-i18n="faq.4.q">Refunds and support?</summary><p data-i18n="faq.4.a">Both are written in your contract.</p></details>
+        <details><summary data-i18n="faq.5.q">What about data and GDPR?</summary><p data-i18n="faq.5.a">Your business data stays on your server. If you write to us, we use your email to answer you.</p></details>
       </div>
     </section>
     </main>
 
     <footer class="footer">
       <div class="foot-top">
-        <div class="seller" id="seller"><b data-i18n="seller.h">Kontakt</b> <span id="seller-text"></span> <a id="seller-mail" href="mailto:contact@indiegoweb.com">contact@indiegoweb.com</a></div>
-        <nav class="foot-links" aria-label="Rechtliches" data-i18n-aria="footer.legalAria">
-          <a href="https://indiegoweb.com/privacy-policy" data-i18n="footer.policy">Datenschutz (Englisch)</a>
-          <a href="https://indiegoweb.com/terms-of-service" data-i18n="footer.terms">Nutzungsbedingungen (Englisch)</a>
+        <div class="seller" id="seller"><b data-i18n="seller.h">Contact</b> <span id="seller-text"></span> <a id="seller-mail" href="mailto:contact@indiegoweb.com">contact@indiegoweb.com</a></div>
+        <nav class="foot-links" aria-label="Legal" data-i18n-aria="footer.legalAria">
+          <a href="https://indiegoweb.com/privacy-policy" data-i18n="footer.policy">Privacy</a>
+          <a href="https://indiegoweb.com/terms-of-service" data-i18n="footer.terms">Terms</a>
         </nav>
       </div>
-      <p data-i18n="footer.privacy">Keine Tracker und keine Cookies. Die Seite wird bei GitHub Pages gehostet, das Ihre IP-Adresse erhält. Die Karte von OpenStreetMap lädt erst, wenn Sie auf „Karte laden“ klicken oder eine Demo mit Karte öffnen. Ihr Browser speichert Sprache, Design, die Auswahl der Vorschau und die Einstellungen der Demo (oneos-branding, eingeklappte Seitenleiste).</p>
-      <p data-i18n="lic.note">Alle Rechte vorbehalten: Nutzung nur mit schriftlichem Vertrag. Kundenprojekte und Weiterverkauf erfordern eine schriftliche Vereinbarung.</p>
-      <p class="foot-end"><span data-i18n="footer.copy">© 2026 IndieGoWeb Ltd</span><span data-i18n="footer.disclaimer">Die Demos verwenden erfundene Daten.</span></p>
+      <p data-i18n="footer.privacy">No trackers or cookies. The page is hosted on GitHub Pages, which receives your IP address. The OpenStreetMap map loads only after you click “Load the map” or open a demo with a map. Your browser keeps your language, theme, preview choices and the demo's settings (oneos-branding, collapsed sidebar).</p>
+      <p data-i18n="lic.note">All rights reserved: use is by written contract only.</p>
+      <p class="foot-end"><span data-i18n="footer.copy">© 2026 IndieGoWeb Ltd</span><span data-i18n="footer.disclaimer">The demos use made-up data.</span></p>
     </footer>
   </div>
 

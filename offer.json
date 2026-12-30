@@ -2,11 +2,8 @@
   "seller": null,
   "currency": "EUR",
   "tiers": {
-    "kit": {
-      "price": 490
-    },
     "setup": {
-      "price": 3490
+      "price": 1490
     }
   },
   "checkoutUrl": null,
