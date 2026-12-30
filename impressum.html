@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum — OneOs</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/landing.css">
+  <style>
+    .legal { max-width: 60ch; padding: 32px 0; }
+    .legal a:not(.cta) { color: var(--link); }
+    :root[lang="de"] section[lang="en"], :root[lang="en"] section[lang="de"] { display: none; }
+  </style>
+  <script>
+    try {
+      var t = localStorage.getItem('oneos-landing-theme');
+      if (t !== 'system' && t !== 'light' && t !== 'dark') t = 'system';
+      document.documentElement.dataset.theme = t === 'system'
+        ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+        : t;
+      if (localStorage.getItem('oneos-landing-lang') === 'en') {
+        document.documentElement.lang = 'en';
+        document.title = 'Legal notice — OneOs';
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <a href="./"><img src="/logo.png" alt="" width="34" height="34">IndieGoWeb</a>
+        <span>OneOs</span>
+      </div>
+    </header>
+    <main class="legal">
+      <section lang="de">
+        <h1>Impressum</h1>
+        <p>Angaben gemäß § 5 DDG</p>
+        <p>IndieGoWeb Ltd<br>86-90 Paul Street<br>London EC2A 4NE<br>Vereinigtes Königreich</p>
+        <p>Private Limited Company, eingetragen in England und Wales (Companies House)<br>Registernummer 16393762</p>
+        <h2>Kontakt</h2>
+        <p>E-Mail: <a href="mailto:contact@indiegoweb.com">contact@indiegoweb.com</a><br><a href="https://indiegoweb.com/#contact">Kontaktformular</a></p>
+        <p><a class="cta ghost" href="./">Zur Startseite</a></p>
+      </section>
+      <section lang="en">
+        <h1>Legal notice</h1>
+        <p>Information under section 5 of the German Digital Services Act (DDG)</p>
+        <p>IndieGoWeb Ltd<br>86-90 Paul Street<br>London EC2A 4NE<br>United Kingdom</p>
+        <p>Private limited company registered in England and Wales (Companies House)<br>Company number 16393762</p>
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:contact@indiegoweb.com">contact@indiegoweb.com</a><br><a href="https://indiegoweb.com/#contact">Contact form</a></p>
+        <p><a class="cta ghost" href="./">Back to the home page</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
