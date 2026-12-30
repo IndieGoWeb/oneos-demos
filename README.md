@@ -2,9 +2,11 @@
 
 By [IndieGoWeb](https://indiegoweb.com/).
 
-Software for your daily work: appointments or orders, money, and what needs attention. We install it, connect it to your systems and look after it.
+Software for your daily work: appointments or orders, and money. We install it, connect it to your systems and look after it.
 
 **[See it and try it →](https://indiegoweb.github.io/oneos-demos/)**
+
+These are examples of pages we can build. They are not part of the standard program and are quoted separately.
 
 | Business | Demo |
 | --- | --- |
